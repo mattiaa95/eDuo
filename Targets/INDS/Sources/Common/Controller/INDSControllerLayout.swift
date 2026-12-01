@@ -50,6 +50,10 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
     /// easy to keep down, but pinning a finger to the screen while both thumbs
     /// are already busy is not. Tap on, tap off.
     case fastForward
+    /// Analog Circle Pad. 3DS games only: the DS overlay never draws it (and the
+    /// HUD ignores it), but it lives in the same model so the layout editor can
+    /// move, resize and hide it like everything else.
+    case circlePad
 
     /// Menu, Layout and Fast Forward are HUD chrome, not engine inputs: they
     /// live in this model so the layout editor can move and hide them like
@@ -73,6 +77,7 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
         case .menu:   return NSLocalizedString("Menu", comment: "HUD button caption: opens the pause menu")
         case .layout: return NSLocalizedString("Layout", comment: "HUD button caption: cycles the screen layout")
         case .fastForward: return NSLocalizedString("Speed", comment: "HUD button caption: toggles fast forward")
+        case .circlePad: return NSLocalizedString("Circle Pad (3DS)", comment: "Layout editor name of the analog Circle Pad, shown only in 3DS games")
         }
     }
 
@@ -93,6 +98,7 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
         case .menu:   return NSLocalizedString("Menu", comment: "HUD button caption: opens the pause menu")
         case .layout: return NSLocalizedString("Layout", comment: "HUD button caption: cycles the screen layout")
         case .fastForward: return NSLocalizedString("Fast forward", comment: "VoiceOver label for the speed toggle")
+        case .circlePad: return NSLocalizedString("Circle Pad", comment: "VoiceOver label for the on-screen analog Circle Pad of 3DS games")
         }
     }
 
@@ -109,6 +115,8 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
             return isPhone ? CGSize(width: 84, height: 32) : CGSize(width: 120, height: 40)
         case .start, .select:
             return isPhone ? CGSize(width: 66, height: 28) : CGSize(width: 86, height: 34)
+        case .circlePad:
+            return isPhone ? CGSize(width: 88, height: 88) : CGSize(width: 130, height: 130)
         case .menu, .layout, .fastForward:
             // Matches what `NDSHUDView`'s configuration-based pills actually
             // measure (icon over a 9pt caption), so the editor's preview and
@@ -139,7 +147,7 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
         case .l: return INDSButton(rawValue: 9)
         case .x: return INDSButton(rawValue: 10)
         case .y: return INDSButton(rawValue: 11)
-        case .dpad, .menu, .layout, .fastForward: return nil
+        case .dpad, .menu, .layout, .fastForward, .circlePad: return nil
         }
     }
 }
@@ -468,6 +476,11 @@ public enum INDSControlBand {
             .layout: CGPoint(x: hudCX,                                y: top + rows.main - hudStep),
             .menu:   CGPoint(x: hudCX,                                y: top + rows.main),
             .fastForward: CGPoint(x: hudCX,                           y: top + rows.main + hudStep),
+            // 3DS only. The band has no room above the d-pad (that row is the
+            // shoulders), so the Circle Pad takes the free column between the
+            // thumb clusters, where the DS draws its HUD pills (the 3DS draws
+            // its own Menu/Speed elsewhere).
+            .circlePad: CGPoint(x: hudCX,                             y: top + rows.main),
         ]
     }
 
@@ -530,6 +543,13 @@ public enum INDSControlBand {
             // this chrome floats.
             .fastForward: CGPoint(x: containerSize.width / 2 + hudOffset,
                                   y: bottom - hudSize.height / 2 - hudSize.height - hudPairSpacing),
+            // 3DS only: above the d-pad like on the console, between the L
+            // pill and the d-pad (clamped so it never rides up onto L).
+            .circlePad: CGPoint(
+                x: s.margin + size(.dpad, idiom).width / 2,
+                y: max(lrY + lrSize.height / 2 + size(.circlePad, idiom).height / 2 + 2,
+                       containerSize.height - s.margin - size(.dpad, idiom).height
+                           - 4 - size(.circlePad, idiom).height / 2)),
         ]
     }
 

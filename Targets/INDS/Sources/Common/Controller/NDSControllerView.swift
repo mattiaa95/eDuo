@@ -20,6 +20,12 @@ import UIKit
 
 protocol NDSControllerViewDelegate: AnyObject {
     func controllerView(_ view: NDSControllerView, setButton button: INDSButton, pressed: Bool)
+    /// 3DS Circle Pad vector, x right / y up in -1...1; zero on release.
+    func controllerView(_ view: NDSControllerView, setCirclePad vector: CGPoint)
+}
+
+extension NDSControllerViewDelegate {
+    func controllerView(_ view: NDSControllerView, setCirclePad vector: CGPoint) {}
 }
 
 final class NDSControllerView: UIView {
@@ -28,6 +34,12 @@ final class NDSControllerView: UIView {
 
     var screenLayoutMode: DSScreenLayoutMode = .stacked {
         didSet { if oldValue != screenLayoutMode { setNeedsLayout() } }
+    }
+
+    /// 3DS games only: draws and hit-tests the analog Circle Pad. Off for DS, where the
+    /// layout's `circlePad` entry (shared model, shared editor) is simply ignored.
+    var showsCirclePad = false {
+        didSet { if oldValue != showsCirclePad { setNeedsLayout() } }
     }
 
     // MARK: - Configuration
@@ -59,6 +71,7 @@ final class NDSControllerView: UIView {
             .map { (String(describing: $0.key), $0.value.frame) })
     }
     private var joystickView: INDSVirtualJoystickView?
+    private var circlePadView: INDSVirtualJoystickView?
     private var touchButtons: [UITouch: Set<INDSButton>] = [:]
     /// The control each live touch landed on. A touch stays on it while it
     /// is still over it (plus `touchSlop`): see `buttonsForTouch`.
@@ -87,6 +100,23 @@ final class NDSControllerView: UIView {
     /// the control band is a fixed number of *points*, so its normalized
     /// position differs on every device (see `INDSControlBand`).
     private func layout(in containerSize: CGSize) -> INDSControllerLayout {
+        var result = baseLayout(in: containerSize)
+        // A saved layout from before the Circle Pad existed, or one of the DS
+        // foldable/console arrangements, only has the hidden decode-time
+        // placeholder for it (hidden at exactly 0.5/0.5; hiding it in the editor never
+        // moves it): use today's default spot. See `healed()` for the same rule.
+        if showsCirclePad, let entry = result.entry(for: .circlePad),
+           !entry.isVisible, entry.normalizedX == 0.5, entry.normalizedY == 0.5 {
+            let isPortrait = containerSize.height >= containerSize.width
+            let defaults = isPortrait
+                ? INDSCustomControllerLayout.defaultPortrait(containerSize: containerSize)
+                : INDSCustomControllerLayout.defaultLandscape(containerSize: containerSize)
+            if let def = defaults.entry(for: .circlePad) { result.updateEntry(for: .circlePad) { $0 = def } }
+        }
+        return result
+    }
+
+    private func baseLayout(in containerSize: CGSize) -> INDSControllerLayout {
         let isPortrait = containerSize.height >= containerSize.width
         if let custom = INDSControllerLayoutManager.shared.persistedLayout {
             return isPortrait ? custom.portrait : custom.landscape
@@ -198,6 +228,8 @@ final class NDSControllerView: UIView {
         buttonFrames.removeAll()
         joystickView?.removeFromSuperview()
         joystickView = nil
+        circlePadView?.removeFromSuperview()
+        circlePadView = nil
         currentLayout = layout
 
         for entry in layout.buttons {
@@ -206,7 +238,19 @@ final class NDSControllerView: UIView {
             // alive when a gamepad hides this overlay entirely.
             guard entry.isVisible, !entry.id.isHUDChrome else { continue }
 
-            if entry.id == .dpad && layout.directionalInputType == .joystick {
+            if entry.id == .circlePad {
+                guard showsCirclePad else { continue }
+                let pad = INDSVirtualJoystickView(frame: .zero)
+                pad.baseAlpha = skinOpacity * 0.5
+                pad.thumbAlpha = skinOpacity
+                pad.onVectorChanged = { [weak self] vector in
+                    guard let self else { return }
+                    self.delegate?.controllerView(self, setCirclePad: vector)
+                }
+                addSubview(pad)
+                circlePadView = pad
+                buttonViews[.circlePad] = pad
+            } else if entry.id == .dpad && layout.directionalInputType == .joystick {
                 let joy = INDSVirtualJoystickView(frame: .zero)
                 joy.baseAlpha = skinOpacity * 0.5
                 joy.thumbAlpha = skinOpacity
@@ -368,7 +412,7 @@ final class NDSControllerView: UIView {
 
     private func updateOpacity() {
         for (id, view) in buttonViews {
-            if id == .dpad, let joy = view as? INDSVirtualJoystickView {
+            if let joy = view as? INDSVirtualJoystickView {
                 joy.baseAlpha = skinOpacity * 0.5
                 joy.thumbAlpha = skinOpacity
             } else {
@@ -394,6 +438,7 @@ final class NDSControllerView: UIView {
         syncHeldButtons()
 
         joystickView?.cancelTracking()
+        circlePadView?.cancelTracking()
     }
 
     // MARK: - Joystick Directions Callback
@@ -557,10 +602,15 @@ final class NDSControllerView: UIView {
         if let joystickView, joystickView.point(inside: convert(point, to: joystickView), with: event) {
             return joystickView
         }
+        if let circlePadView, circlePadView.point(inside: convert(point, to: circlePadView), with: event) {
+            return circlePadView
+        }
 
         let layout = currentLayout
         for entry in layout.buttons {
-            guard entry.isVisible, let frame = buttonFrames[entry.id], frame.contains(point) else { continue }
+            // The Circle Pad only claims its round ring (above), not its square
+            // frame: the corners must still reach the touch screen underneath.
+            guard entry.isVisible, entry.id != .circlePad, let frame = buttonFrames[entry.id], frame.contains(point) else { continue }
             return self
         }
         return nil

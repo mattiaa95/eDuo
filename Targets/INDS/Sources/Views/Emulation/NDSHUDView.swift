@@ -329,7 +329,7 @@ final class NDSHUDView: UIView {
         // caption is whatever these leave free, see `fitPill`.
         let globalScale = CGFloat(max(0.5, min(2.0, UserDefaults.standard.object(forKey: "eNDSControllerScale") as? Double ?? 1.0)))
         let occupied: [(id: INDSControllerButtonID, frame: CGRect)] = layout.buttons
-            .filter(\.isVisible)
+            .filter { $0.isVisible && $0.id != .circlePad }   // 3DS-only, never drawn here
             .map { other in
                 var frame = other.clampedFrame(in: content.size)
                 if !other.id.isHUDChrome {

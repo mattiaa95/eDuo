@@ -259,7 +259,8 @@ struct INDSLayoutEditorView: View {
     private func buttonView(for entry: INDSButtonLayoutEntry, index: Int, in size: CGSize) -> some View {
         let frame = entry.clampedFrame(in: size)
         let isSelected = selectedButton == entry.id
-        let isJoystick = entry.id == .dpad && currentLayout.wrappedValue.directionalInputType == .joystick
+        let isJoystick = entry.id == .circlePad
+            || (entry.id == .dpad && currentLayout.wrappedValue.directionalInputType == .joystick)
 
         return ZStack {
             RoundedRectangle(cornerRadius: 8)
@@ -267,7 +268,7 @@ struct INDSLayoutEditorView: View {
             RoundedRectangle(cornerRadius: 8)
                 .stroke(isSelected ? Color.accentColor : Color.white.opacity(0.4), lineWidth: isSelected ? 2 : 1)
 
-            if entry.id == .dpad {
+            if entry.id == .dpad || entry.id == .circlePad {
                 if isJoystick {
                     INDSJoystickShapePreview().padding(4)
                 } else {
@@ -313,7 +314,7 @@ struct INDSLayoutEditorView: View {
             Divider().background(Color.gray)
 
             HStack(spacing: 16) {
-                Text(buttonID.rawValue.uppercased())
+                Text(buttonID == .circlePad ? buttonID.defaultStyleLabel.uppercased() : buttonID.rawValue.uppercased())
                     .font(.headline)
                     .foregroundColor(.white)
 
@@ -351,7 +352,7 @@ struct INDSLayoutEditorView: View {
                             .foregroundColor(.accentColor)
                     }
                     .accessibilityLabel(Text("Toggle D-Pad / Joystick"))
-                } else if !buttonID.isHUDChrome {
+                } else if !buttonID.isHUDChrome && buttonID != .circlePad {
                     // Menu/Layout are drawn by the HUD as blurred pills, which
                     // ignore the per-button style — offering the editor here
                     // would be a control that silently does nothing.

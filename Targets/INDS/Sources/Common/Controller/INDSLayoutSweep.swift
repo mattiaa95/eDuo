@@ -350,7 +350,7 @@ enum INDSLayoutSweep {
         // Same set production validates: visible and non-chrome (the HUD
         // draws Menu/Layout/FF with its own metrics).
         let frames: [(id: INDSControllerButtonID, frame: CGRect)] = layout.buttons
-            .filter { $0.isVisible && !$0.id.isHUDChrome }
+            .filter { $0.isVisible && !$0.id.isHUDChrome && $0.id != .circlePad }   // 3DS-only
             .map { ($0.id, $0.clampedFrame(in: size, userInterfaceIdiom: idiom)) }
             .sorted { $0.0.rawValue < $1.0.rawValue }
 

@@ -38,6 +38,13 @@ final class ThreeDSGameViewController: GCEventViewController {
     private static let saverLog = OSLog(subsystem: "com.eduo.3ds", category: "BatterySaver")
     private var emulationThread: Thread?
     private var lastStick = CGPoint.zero
+    /// ponytail: no real arbitration, the most recent mover wins. The physical stick
+    /// (polled) and the on-screen Circle Pad both feed the one Circle Pad; the
+    /// virtual one only takes over while it is deflected, and letting go of it
+    /// hands back to whatever the physical stick is doing instead of forcing 0.
+    private var physicalStick = CGPoint.zero
+    private var virtualStick = CGPoint.zero
+    private var virtualWins = false
     private lazy var programID = ThreeDSSaveTransfer.programID(for: rom) ?? E3DSProgramID(rom.fileURL.path)
     /// Picked save files, copied out of the picker's sandbox; they replace
     /// the game's save once the core has stopped (see `emulationEnded`).
@@ -76,6 +83,7 @@ final class ThreeDSGameViewController: GCEventViewController {
         [topView, bottomView].forEach(view.addSubview)
 
         controllerView.delegate = self
+        controllerView.showsCirclePad = true
         view.addSubview(controllerView)
         gamepadManager.delegate = self
         // The left stick is the Circle Pad (pollStick); don't also press the D-pad.
@@ -217,6 +225,15 @@ final class ThreeDSGameViewController: GCEventViewController {
         } else {
             p = .zero
         }
+        if p != physicalStick {
+            physicalStick = p
+            if p != .zero { virtualWins = false }
+        }
+        pushStick()
+    }
+
+    private func pushStick() {
+        let p = virtualWins ? virtualStick : physicalStick
         guard p != lastStick else { return }
         lastStick = p
         E3DSSetStick(Int32(E3DSStickCircle.rawValue), Float(p.x), Float(p.y))
@@ -690,6 +707,12 @@ extension ThreeDSGameViewController: UIDocumentPickerDelegate {
 extension ThreeDSGameViewController: NDSControllerViewDelegate {
     func controllerView(_ view: NDSControllerView, setButton button: INDSButton, pressed: Bool) {
         input(button, pressed: pressed, source: "touch", graced: false)
+    }
+
+    func controllerView(_ view: NDSControllerView, setCirclePad vector: CGPoint) {
+        virtualStick = vector
+        virtualWins = vector != .zero
+        pushStick()
     }
 }
 

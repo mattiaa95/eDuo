@@ -35,6 +35,26 @@ final class INDSVirtualJoystickView: UIView {
     /// Called whenever the pressed directions change.
     var onDirectionsChanged: ((Set<Int>) -> Void)?
 
+    /// Analog mode (3DS Circle Pad): instead of 8 digital directions, reports the
+    /// continuous stick vector, x right and y UP, each in -1...1 (zero when
+    /// released or cancelled). The dead zone is `analogDeadZone`.
+    var onVectorChanged: ((CGPoint) -> Void)?
+    var analogDeadZone: CGFloat = 0.1
+    private var lastVector = CGPoint.zero
+
+    /// Pure stick maths, kept apart so it can be tested. `offset` is the touch
+    /// relative to the centre in view coordinates (y DOWN), `travel` the offset
+    /// that means full deflection. Inside the dead zone → zero; past `travel` →
+    /// saturated on the unit circle; in between rescaled so there is no jump at
+    /// the dead-zone edge. y is flipped to point up, like a gamepad stick.
+    static func analogVector(offset: CGPoint, travel: CGFloat, deadZone: CGFloat) -> CGPoint {
+        guard travel > 0 else { return .zero }
+        let m = hypot(offset.x, offset.y) / travel
+        guard m > deadZone, deadZone < 1 else { return .zero }
+        let scaled = (min(m, 1) - deadZone) / (1 - deadZone)
+        return CGPoint(x: offset.x / (m * travel) * scaled, y: -offset.y / (m * travel) * scaled)
+    }
+
     // MARK: - Visual Layers
 
     private let baseLayer = CAShapeLayer()
@@ -145,6 +165,12 @@ final class INDSVirtualJoystickView: UIView {
             pressedDirections = newDirections
             onDirectionsChanged?(newDirections)
         }
+
+        if let onVectorChanged {
+            let v = Self.analogVector(offset: CGPoint(x: dx, y: dy), travel: radius - thumbRadius,
+                                      deadZone: analogDeadZone)
+            if v != lastVector { lastVector = v; onVectorChanged(v) }
+        }
     }
 
     private func releaseJoystick() {
@@ -154,6 +180,10 @@ final class INDSVirtualJoystickView: UIView {
         if !pressedDirections.isEmpty {
             pressedDirections = []
             onDirectionsChanged?([])
+        }
+        if lastVector != .zero {
+            lastVector = .zero
+            onVectorChanged?(.zero)
         }
     }
 
