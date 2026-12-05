@@ -61,3 +61,38 @@ struct INDSTurboSettingsSection: View {
         }
     }
 }
+
+/// «Hold (Toggle)» per button, plus the switch that puts the TURBO / HOLD keys on the pad. Hold here
+/// is the same thing as the per-button Toggle in Customize Layout (see `INDSHoldPreferences`).
+struct INDSHoldSettingsSection: View {
+    @State private var held = Set(INDSTurboPreferences.eligible.filter(INDSHoldPreferences.isHold))
+    @State private var showsKeys = INDSHoldPreferences.showsModifierKeys
+
+    var body: some View {
+        Section {
+            ForEach(INDSTurboPreferences.eligible, id: \.rawValue) { button in
+                Toggle(INDSTurboPreferences.displayName(button), isOn: Binding(
+                    get: { held.contains(button) },
+                    set: { isOn in
+                        INDSHoldPreferences.setHold(isOn, for: button)
+                        if isOn { held.insert(button) } else { held.remove(button) }
+                    }
+                ))
+            }
+        } header: {
+            Text("Hold (Toggle)")
+        } footer: {
+            Text(NSLocalizedString("A held button stays pressed after one tap and lets go on the next tap. Same as Toggle in Customize Layout.", comment: "Hold settings footer"))
+        }
+
+        Section {
+            Toggle(NSLocalizedString("Show Turbo/Hold buttons on pad", comment: "Settings switch: draws TURBO and HOLD keys on the on-screen controller"),
+                   isOn: $showsKeys)
+                .onChange(of: showsKeys) { _, newValue in
+                    INDSHoldPreferences.showsModifierKeys = newValue
+                }
+        } footer: {
+            Text(NSLocalizedString("Tap TURBO or HOLD, then A, B, X, Y, L or R, to switch that button on or off during a game. Move them in Customize Layout.", comment: "Modifier keys footer"))
+        }
+    }
+}

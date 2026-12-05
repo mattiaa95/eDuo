@@ -144,4 +144,59 @@ final class ToggleTurboTests: XCTestCase {
         XCTAssertTrue(r.engine.held.isEmpty)
         XCTAssertEqual(r.last, false)
     }
+
+    // MARK: - TURBO / HOLD modifier keys
+
+    func testTapModifierThenButtonFlipsOnceAndSwallowsThePress() {
+        var m = INDSPadModifier()
+        m.press(.turbo, now: 0)
+        m.release()                                           // finger lifts: still armed
+        XCTAssertTrue(m.isArmed(.turbo, now: 1))
+        XCTAssertEqual(m.buttonPressed(.A, now: 1), .turbo)   // tap A: flip turbo of A
+        XCTAssertNil(m.armed)
+        XCTAssertNil(m.buttonPressed(.A, now: 2))             // next tap on A is a normal press
+    }
+
+    func testHeldModifierStaysArmedForSeveralButtons() {
+        var m = INDSPadModifier()
+        m.press(.hold, now: 0)
+        XCTAssertEqual(m.buttonPressed(.A, now: 1), .hold)
+        XCTAssertEqual(m.buttonPressed(.B, now: 2), .hold)    // finger still on HOLD
+        m.release()
+        XCTAssertNil(m.armed)                                 // used while down: lifting puts it away
+        XCTAssertNil(m.buttonPressed(.X, now: 3))
+    }
+
+    func testModifierTimesOutAndSecondTapDisarms() {
+        var m = INDSPadModifier()
+        m.press(.turbo, now: 0)
+        m.release()
+        XCTAssertNil(m.buttonPressed(.A, now: INDSPadModifier.armedTimeout + 1))   // stale: plain press
+        m.press(.hold, now: 10)
+        m.release()
+        m.press(.hold, now: 11)                               // same key again: put away
+        XCTAssertNil(m.buttonPressed(.A, now: 12))
+    }
+
+    func testModifierIgnoresNonEligibleButtonsAndSwitchesKind() {
+        var m = INDSPadModifier()
+        m.press(.turbo, now: 0)
+        m.release()
+        XCTAssertNil(m.buttonPressed(.start, now: 1))         // not an A/B/X/Y/L/R: stays armed, press goes through
+        XCTAssertTrue(m.isArmed(.turbo, now: 1))
+        m.press(.hold, now: 2)                                // switching key re-arms the other one
+        m.release()
+        XCTAssertEqual(m.buttonPressed(.L, now: 3), .hold)
+    }
+
+    func testHoldPreferenceFlipsGlobalSetAndIsHold() {
+        let saved = INDSHoldPreferences.buttons
+        defer { INDSHoldPreferences.buttons = saved }
+        INDSHoldPreferences.buttons = []
+        XCTAssertFalse(INDSHoldPreferences.buttons.contains(.A))
+        INDSHoldPreferences.setHold(true, for: .A)
+        XCTAssertTrue(INDSHoldPreferences.isHold(.A))
+        INDSHoldPreferences.setHold(false, for: .A)
+        XCTAssertFalse(INDSHoldPreferences.buttons.contains(.A))
+    }
 }

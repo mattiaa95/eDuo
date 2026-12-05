@@ -156,11 +156,11 @@ final class ThreeDSGameViewController: GCEventViewController {
         controllerView.screenLayoutMode = landscape ? .sideBySide : .stacked
         hudView.frame = view.bounds
         hudView.setLayoutIcon(landscape ? .sideBySide : .stacked)
-        // The pills are landscape-only (see `hudView`); portrait uses the corner icons.
-        hudView.chromeInSystemBar = !landscape
-        let cornerIcons = !landscape && !(controllerView.isHidden && INDSControllerOverlayPreferences.hidesHUDWithGamepad)
-        menuButton.isHidden = !cornerIcons
-        speedButton.isHidden = !cornerIcons
+        // Pills in both orientations now (portrait default: shoulder row, see
+        // `INDSControlBand.threeDSPortraitCenters`); the corner icons are gone.
+        hudView.chromeInSystemBar = false
+        menuButton.isHidden = true
+        speedButton.isHidden = true
         menuButton.frame = CGRect(x: bounds.maxX - 44, y: bounds.minY + 4, width: 40, height: 40)
         speedButton.frame = CGRect(x: bounds.maxX - 44 - 64, y: bounds.minY + 4, width: 60, height: 40)
         pushLayers()

@@ -317,7 +317,7 @@ final class NDSHUDView: UIView {
             layout = row
         } else {
             layout = isPortrait
-                ? INDSCustomControllerLayout.defaultPortrait(containerSize: content.size)
+                ? INDSCustomControllerLayout.defaultPortrait(containerSize: content.size, threeDS: showsCirclePad)
                 : INDSCustomControllerLayout.defaultLandscape(containerSize: content.size)
         }
 
@@ -326,7 +326,7 @@ final class NDSHUDView: UIView {
         // editor did). Without this they'd render as the decode-time
         // placeholder: hidden, at dead centre.
         let defaults = isPortrait
-            ? INDSCustomControllerLayout.defaultPortrait(containerSize: content.size)
+            ? INDSCustomControllerLayout.defaultPortrait(containerSize: content.size, threeDS: showsCirclePad)
             : INDSCustomControllerLayout.defaultLandscape(containerSize: content.size)
 
         // Every other visible control, as the overlay will draw it (its
@@ -374,7 +374,7 @@ final class NDSHUDView: UIView {
     /// lands on the touch screen wherever less than its height is left under
     /// them. A row in the leftover strip instead — nil when the column fits.
     private func gamepadHUDRow(in size: CGSize) -> INDSControllerLayout? {
-        guard !controlsReserved, size.height >= size.width,
+        guard !showsCirclePad, !controlsReserved, size.height >= size.width,
               INDSControllerLayoutManager.shared.persistedLayout == nil,
               DSFoldableLayout.current(in: size, mode: screenLayoutMode, controlsReserved: false,
                                        hinge: DSHingeState.resolve(for: self, content: bounds.inset(by: safeAreaInsets))) == nil

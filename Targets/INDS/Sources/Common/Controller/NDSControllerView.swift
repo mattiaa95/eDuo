@@ -87,9 +87,19 @@ final class NDSControllerView: UIView {
     /// Buttons currently in toggle mode, from the layout being shown.
     private var toggleButtons: Set<INDSButton> {
         Set(currentLayout.buttons.compactMap { entry in
-            entry.isVisible && entry.isToggle && entry.id.supportsToggle ? entry.id.indsButton : nil
+            guard entry.isVisible, entry.id.supportsToggle, let button = entry.id.indsButton else { return nil }
+            // The layout's own flag or the global «Hold» switch in Settings > Controls.
+            return entry.isToggle || INDSHoldPreferences.buttons.contains(button) ? button : nil
         })
     }
+    /// TURBO / HOLD keys: which one is armed, waiting for a button.
+    private var padModifier = INDSPadModifier()
+    /// Touches that landed on a modifier key.
+    private var modifierTouches: [UITouch: INDSModifierKind] = [:]
+    /// Touches that only applied an armed modifier: they press nothing, however long they last.
+    private var swallowedTouches: Set<UITouch> = []
+    /// Drawn only when Settings > Controls > «Show Turbo/Hold buttons on pad» is on.
+    private var showsModifierKeys: Bool { INDSHoldPreferences.showsModifierKeys }
     private var currentJoystickDirections: Set<INDSButton> = []
 
     /// Last layout actually laid out, kept so touch handling reads exactly the
@@ -113,13 +123,22 @@ final class NDSControllerView: UIView {
         // foldable/console arrangements, only has the hidden decode-time
         // placeholder for it (hidden at exactly 0.5/0.5; hiding it in the editor never
         // moves it): use today's default spot. See `healed()` for the same rule.
-        if showsCirclePad, let entry = result.entry(for: .circlePad),
-           !entry.isVisible, entry.normalizedX == 0.5, entry.normalizedY == 0.5 {
+        // The TURBO / HOLD keys came later still: same rule.
+        var rescued: [INDSControllerButtonID] = []
+        if showsCirclePad { rescued.append(.circlePad) }
+        if showsModifierKeys { rescued += [.turboKey, .holdKey] }
+        let placeholders = rescued.filter { id in
+            guard let entry = result.entry(for: id) else { return false }
+            return !entry.isVisible && entry.normalizedX == 0.5 && entry.normalizedY == 0.5
+        }
+        if !placeholders.isEmpty {
             let isPortrait = containerSize.height >= containerSize.width
             let defaults = isPortrait
-                ? INDSCustomControllerLayout.defaultPortrait(containerSize: containerSize)
+                ? INDSCustomControllerLayout.defaultPortrait(containerSize: containerSize, threeDS: self.showsCirclePad)
                 : INDSCustomControllerLayout.defaultLandscape(containerSize: containerSize)
-            if let def = defaults.entry(for: .circlePad) { result.updateEntry(for: .circlePad) { $0 = def } }
+            for id in placeholders {
+                if let def = defaults.entry(for: id) { result.updateEntry(for: id) { $0 = def } }
+            }
         }
         return result
     }
@@ -131,7 +150,7 @@ final class NDSControllerView: UIView {
         }
         let defaults = {
             isPortrait
-                ? INDSCustomControllerLayout.defaultPortrait(containerSize: containerSize)
+                ? INDSCustomControllerLayout.defaultPortrait(containerSize: containerSize, threeDS: self.showsCirclePad)
                 : INDSCustomControllerLayout.defaultLandscape(containerSize: containerSize)
         }
         // An unfolded folding iPhone decides before the classic DS layout
@@ -245,6 +264,7 @@ final class NDSControllerView: UIView {
             // hide them, but `NDSHUDView` owns their views — it keeps them
             // alive when a gamepad hides this overlay entirely.
             guard entry.isVisible, !entry.id.isHUDChrome else { continue }
+            if entry.id.isModifierKey && !showsModifierKeys { continue }
 
             if entry.id == .circlePad {
                 guard showsCirclePad else { continue }
@@ -360,6 +380,8 @@ final class NDSControllerView: UIView {
             }
         }
 
+        updateLatchedLook()
+
         #if DEBUG
         // Once the layout settles, not now: while it rotates, the iPhone Duo
         // reports its 84 pt system rail on BOTH sides (folded, landscape →
@@ -444,6 +466,9 @@ final class NDSControllerView: UIView {
 
         touchButtons.removeAll()
         touchControls.removeAll()
+        modifierTouches.removeAll()
+        swallowedTouches.removeAll()
+        padModifier.reset()
         toggleLatch.reset()
         syncHeldButtons()
 
@@ -492,8 +517,35 @@ final class NDSControllerView: UIView {
                 if joystickView.point(inside: joyPoint, with: nil) { continue }
             }
             touchButtons[touch] = buttonsForTouch(touch)
+            beginModifierHandling(for: touch)
         }
         syncHeldButtons()
+    }
+
+    /// A fresh touch: on a TURBO/HOLD key it arms it; on a button while one is armed it flips that
+    /// button's setting and presses nothing.
+    private func beginModifierHandling(for touch: UITouch) {
+        let now = ProcessInfo.processInfo.systemUptime
+        if let id = touchControls[touch], id.isModifierKey {
+            let kind: INDSModifierKind = id == .turboKey ? .turbo : .hold
+            padModifier.press(kind, now: now)
+            modifierTouches[touch] = kind
+            INDSHaptics.light()
+            // The ring goes out by itself when the arming times out.
+            DispatchQueue.main.asyncAfter(deadline: .now() + INDSPadModifier.armedTimeout + 0.1) { [weak self] in
+                self?.updateLatchedLook()
+            }
+        } else if let button = touchButtons[touch]?.first, touchButtons[touch]?.count == 1,
+                  let kind = padModifier.buttonPressed(button, now: now) {
+            switch kind {
+            case .turbo: INDSTurboPreferences.setTurbo(!INDSTurboPreferences.isTurbo(button), for: button)
+            case .hold: INDSHoldPreferences.setHold(!toggleButtons.contains(button), for: button)
+            }
+            swallowedTouches.insert(touch)
+            touchButtons[touch] = []
+            INDSHaptics.medium()
+        }
+        updateLatchedLook()
     }
 
     private func updateButtons(for touches: Set<UITouch>) {
@@ -506,6 +558,8 @@ final class NDSControllerView: UIView {
                     continue
                 }
             }
+            // A modifier key or a touch that only applied one never presses anything.
+            if modifierTouches[touch] != nil || swallowedTouches.contains(touch) { continue }
             touchButtons[touch] = buttonsForTouch(touch)
         }
         syncHeldButtons()
@@ -515,6 +569,8 @@ final class NDSControllerView: UIView {
         for touch in touches {
             touchButtons[touch] = nil
             touchControls[touch] = nil
+            swallowedTouches.remove(touch)
+            if modifierTouches.removeValue(forKey: touch) != nil { padModifier.release() }
         }
         syncHeldButtons()
     }
@@ -544,6 +600,19 @@ final class NDSControllerView: UIView {
     private func updateLatchedLook() {
         for (id, view) in buttonViews {
             guard let styled = view as? INDSStyledButtonView else { continue }
+            if id.isModifierKey {
+                // Armed = ringed, and brighter like a latched button.
+                let kind: INDSModifierKind = id == .turboKey ? .turbo : .hold
+                let armed = padModifier.isArmed(kind, now: ProcessInfo.processInfo.systemUptime)
+                styled.setLatched(armed)
+                styled.alpha = armed ? min(1, skinOpacity + 0.35) : skinOpacity
+                continue
+            }
+            // Which of turbo / hold is switched on for this button: a «T» / «H» tag, visible
+            // whenever the keys are, so the state is never a guess.
+            if showsModifierKeys, let button = id.indsButton, INDSTurboPreferences.eligible.contains(button) {
+                styled.setModeBadge((INDSTurboPreferences.isTurbo(button) ? "T" : "") + (toggleButtons.contains(button) ? "H" : ""))
+            }
             let on = id.indsButton.map { toggleLatch.latched.contains($0) } ?? false
             styled.setLatched(on)
             styled.alpha = on ? min(1, skinOpacity + 0.35) : skinOpacity
@@ -582,7 +651,7 @@ final class NDSControllerView: UIView {
         for entry in layout.buttons {
             guard entry.isVisible, let frame = buttonFrames[entry.id], frame.contains(point) else { continue }
             if entry.id == .dpad && layout.directionalInputType == .joystick { continue }
-            guard entry.id == .dpad || entry.id.indsButton != nil else { continue }
+            guard entry.id == .dpad || entry.id.indsButton != nil || entry.id.isModifierKey else { continue }
 
             let distance = hypot(point.x - frame.midX, point.y - frame.midY)
             if winner == nil || distance < winner!.distance {

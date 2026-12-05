@@ -29,6 +29,8 @@ enum INDSLaunchFlags {
     /// `-eNDSEditorToggle a,b` turns Toggle on for those buttons, `-eNDSEditorSelect a` selects one.
     #if DEBUG
     static let openLayoutEditor = ProcessInfo.processInfo.arguments.contains("-eNDSOpenLayoutEditor")
+    /// `-eNDSOpenControlsSettings`: starts on Settings > Controls (captures only).
+    static let openControlsSettings = ProcessInfo.processInfo.arguments.contains("-eNDSOpenControlsSettings")
     static func argument(after flag: String) -> String? {
         let args = ProcessInfo.processInfo.arguments
         guard let i = args.firstIndex(of: flag), i + 1 < args.count else { return nil }
@@ -39,6 +41,7 @@ enum INDSLaunchFlags {
     static let no3DSCore = ProcessInfo.processInfo.arguments.contains("-eNDSNo3DSCore")
     #else
     static let openLayoutEditor = false
+    static let openControlsSettings = false
     static let no3DSCore = false
     static func argument(after flag: String) -> String? { nil }
     #endif

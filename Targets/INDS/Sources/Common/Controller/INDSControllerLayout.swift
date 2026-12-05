@@ -54,6 +54,14 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
     /// HUD ignores it), but it lives in the same model so the layout editor can
     /// move, resize and hide it like everything else.
     case circlePad
+    /// Pad modifiers, hidden unless Settings > Controls > «Show Turbo/Hold buttons on pad» is on:
+    /// tap TURBO (or HOLD), then tap A/B/X/Y/L/R to switch that button's rapid fire (or hold) on or off.
+    /// They send nothing to the game; `NDSControllerView` handles them (see `INDSPadModifier`).
+    case turboKey
+    case holdKey
+
+    /// TURBO / HOLD: drawn by the controller overlay but not engine inputs.
+    public var isModifierKey: Bool { self == .turboKey || self == .holdKey }
 
     /// Buttons that can be latched with a tap: the face buttons and shoulders. Not the
     /// d-pad / Circle Pad (analog or multi-direction) and not START/SELECT (a latched
@@ -88,6 +96,8 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
         case .layout: return NSLocalizedString("Layout", comment: "HUD button caption: cycles the screen layout")
         case .fastForward: return NSLocalizedString("Speed", comment: "HUD button caption: toggles fast forward")
         case .circlePad: return NSLocalizedString("Circle Pad (3DS)", comment: "Layout editor name of the analog Circle Pad, shown only in 3DS games")
+        case .turboKey: return NSLocalizedString("TURBO", comment: "On-screen modifier key: press it, then a button, to toggle that button's rapid fire")
+        case .holdKey: return NSLocalizedString("HOLD", comment: "On-screen modifier key: press it, then a button, to toggle that button's tap-to-hold")
         }
     }
 
@@ -109,6 +119,8 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
         case .layout: return NSLocalizedString("Layout", comment: "HUD button caption: cycles the screen layout")
         case .fastForward: return NSLocalizedString("Fast forward", comment: "VoiceOver label for the speed toggle")
         case .circlePad: return NSLocalizedString("Circle Pad", comment: "VoiceOver label for the on-screen analog Circle Pad of 3DS games")
+        case .turboKey: return NSLocalizedString("Turbo modifier", comment: "VoiceOver label: press, then a button, to toggle its rapid fire")
+        case .holdKey: return NSLocalizedString("Hold modifier", comment: "VoiceOver label: press, then a button, to toggle its tap-to-hold")
         }
     }
 
@@ -127,6 +139,8 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
             return isPhone ? CGSize(width: 66, height: 28) : CGSize(width: 86, height: 34)
         case .circlePad:
             return isPhone ? CGSize(width: 88, height: 88) : CGSize(width: 130, height: 130)
+        case .turboKey, .holdKey:
+            return isPhone ? CGSize(width: 50, height: 26) : CGSize(width: 70, height: 34)
         case .menu, .layout, .fastForward:
             // Matches what `NDSHUDView`'s configuration-based pills actually
             // measure (icon over a 9pt caption), so the editor's preview and
@@ -157,7 +171,7 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
         case .l: return INDSButton(rawValue: 9)
         case .x: return INDSButton(rawValue: 10)
         case .y: return INDSButton(rawValue: 11)
-        case .dpad, .menu, .layout, .fastForward, .circlePad: return nil
+        case .dpad, .menu, .layout, .fastForward, .circlePad, .turboKey, .holdKey: return nil
         }
     }
 }
@@ -300,14 +314,15 @@ public struct INDSControllerLayout: Codable, Equatable {
     /// gets frames that match its own measurements.
     static func entries(from centers: [INDSControllerButtonID: CGPoint],
                         in containerSize: CGSize,
-                        scale: CGFloat = 1) -> [INDSButtonLayoutEntry] {
+                        scale: CGFloat = 1,
+                        scales: [INDSControllerButtonID: CGFloat] = [:]) -> [INDSButtonLayoutEntry] {
         guard containerSize.width > 1, containerSize.height > 1 else { return [] }
         return INDSControllerButtonID.allCases.compactMap { id in
             guard let center = centers[id] else { return nil }
             return INDSButtonLayoutEntry(id: id,
                                          normalizedX: max(0, min(1, center.x / containerSize.width)),
                                          normalizedY: max(0, min(1, center.y / containerSize.height)),
-                                         scale: scale)
+                                         scale: scales[id] ?? scale)
         }
     }
 
@@ -456,7 +471,8 @@ public enum INDSControlBand {
 
     /// Button centers in points inside a portrait content rect of `size`.
     fileprivate static func portraitCenters(in containerSize: CGSize,
-                                            idiom: UIUserInterfaceIdiom) -> [INDSControllerButtonID: CGPoint] {
+                                            idiom: UIUserInterfaceIdiom,
+                                            threeDS: Bool = false) -> [INDSControllerButtonID: CGPoint] {
         let s = spacing(for: idiom)
         let rows = rowCenters(for: idiom)
         let top = containerSize.height - height(for: idiom)
@@ -481,7 +497,20 @@ public enum INDSControlBand {
         // pair centred and hung the third one underneath, which put it outside
         // the band.
         let hudStep = size(.menu, idiom).height + hudPairSpacing
-        return [
+        // TURBO / HOLD sit just above the band, in its corners (the band itself is full); they
+        // are off unless the user turns them on, and they move like any other button.
+        let modKey = size(.turboKey, idiom)
+        let modY = top - modKey.height / 2 - 2
+        let modifiers: [INDSControllerButtonID: CGPoint] = [
+            .turboKey: CGPoint(x: s.margin + modKey.width / 2, y: modY),
+            .holdKey:  CGPoint(x: containerSize.width - s.margin - modKey.width / 2, y: modY),
+        ]
+        if threeDS {
+            return threeDSPortraitCenters(containerSize: containerSize, idiom: idiom, top: top, rows: rows,
+                                          spread: spread, dpadCX: dpadCX, faceCX: faceCX, hudCX: hudCX)
+                .merging(modifiers) { $1 }
+        }
+        var centers: [INDSControllerButtonID: CGPoint] = [
             .l:      CGPoint(x: s.margin + lrHalf,                    y: top + rows.top),
             .r:      CGPoint(x: containerSize.width - s.margin - lrHalf, y: top + rows.top),
             .select: CGPoint(x: containerSize.width / 2 - startOffset, y: top + rows.top),
@@ -499,6 +528,48 @@ public enum INDSControlBand {
             // thumb clusters, where the DS draws its HUD pills (the 3DS draws
             // its own Menu/Speed elsewhere).
             .circlePad: CGPoint(x: hudCX,                             y: top + rows.main),
+        ]
+        centers.merge(modifiers) { $1 }
+        return centers
+    }
+
+    /// How much the 3DS portrait default shrinks SELECT/START so the pair fits under the Circle Pad.
+    static let threeDSSelectStartScale: CGFloat = 0.7
+
+    /// 3DS portrait default. The DS puts Menu/Layout/Speed in the column between the thumb
+    /// clusters; on the 3DS that column is where the Circle Pad has to go, and the two together
+    /// do not fit there. So: the three pills take the middle of the shoulder row (the DS leaves
+    /// it empty), SELECT/START shrink into a row under the Circle Pad, and the Circle Pad has
+    /// the column. Nothing overlaps; same band height, so the screens do not move.
+    fileprivate static func threeDSPortraitCenters(containerSize: CGSize, idiom: UIUserInterfaceIdiom,
+                                                   top: CGFloat, rows: (top: CGFloat, main: CGFloat),
+                                                   spread: CGFloat, dpadCX: CGFloat, faceCX: CGFloat,
+                                                   hudCX: CGFloat) -> [INDSControllerButtonID: CGPoint] {
+        let s = spacing(for: idiom)
+        let lrHalf = size(.l, idiom).width / 2
+        let pill = size(.menu, idiom)
+        let pillStep = pill.width + hudPairSpacing
+        let midX = containerSize.width / 2
+        let padH = size(.circlePad, idiom).height
+        let ssH = size(.select, idiom).height * threeDSSelectStartScale
+        let ssHalf = size(.select, idiom).width * threeDSSelectStartScale / 2
+        let gap: CGFloat = 4
+        let stack = padH + gap + ssH
+        let stackTop = top + rows.main - stack / 2
+        return [
+            .l:      CGPoint(x: s.margin + lrHalf,                       y: top + rows.top),
+            .r:      CGPoint(x: containerSize.width - s.margin - lrHalf, y: top + rows.top),
+            .layout: CGPoint(x: midX - pillStep, y: top + rows.top),
+            .menu:   CGPoint(x: midX,            y: top + rows.top),
+            .fastForward: CGPoint(x: midX + pillStep, y: top + rows.top),
+            .dpad:   CGPoint(x: dpadCX,          y: top + rows.main),
+            .y:      CGPoint(x: faceCX - spread, y: top + rows.main),
+            .a:      CGPoint(x: faceCX + spread, y: top + rows.main),
+            .x:      CGPoint(x: faceCX,          y: top + rows.main - spread),
+            .b:      CGPoint(x: faceCX,          y: top + rows.main + spread),
+            .circlePad: CGPoint(x: hudCX,                 y: stackTop + padH / 2),
+            .select: CGPoint(x: hudCX - ssHalf - 1,       y: stackTop + stack - ssH / 2),
+            .start:  CGPoint(x: hudCX + ssHalf + 1,       y: stackTop + stack - ssH / 2),
         ]
     }
 
@@ -542,6 +613,7 @@ public enum INDSControlBand {
                                   * DSScreenGeometry.aspectHeight / DSScreenGeometry.aspectWidth)
         let screensTop = (containerSize.height - sideScreenH) / 2
         let lrY = max(s.margin, screensTop + s.margin) + lrSize.height / 2
+        let modKey = size(.turboKey, idiom)
         return [
             .l:      CGPoint(x: s.margin + lrSize.width / 2,                     y: lrY),
             .r:      CGPoint(x: containerSize.width - s.margin - lrSize.width / 2, y: lrY),
@@ -568,6 +640,12 @@ public enum INDSControlBand {
                 y: max(lrY + lrSize.height / 2 + size(.circlePad, idiom).height / 2 + 2,
                        containerSize.height - s.margin - size(.dpad, idiom).height
                            - 4 - size(.circlePad, idiom).height / 2)),
+            // TURBO / HOLD: stacked under R, clear of the diamond (bottom right) and the
+            // Circle Pad (left). Off unless turned on in Settings.
+            .turboKey: CGPoint(x: containerSize.width - s.margin - lrSize.width / 2,
+                               y: lrY + lrSize.height / 2 + 6 + modKey.height / 2),
+            .holdKey:  CGPoint(x: containerSize.width - s.margin - lrSize.width / 2,
+                               y: lrY + lrSize.height / 2 + 12 + modKey.height * 1.5),
         ]
     }
 
@@ -615,9 +693,10 @@ public extension INDSCustomControllerLayout {
     /// "Reset to Defaults", `healed()`).
     static func defaultLayout(portraitContainer: CGSize,
                               landscapeContainer: CGSize,
-                              idiom: UIUserInterfaceIdiom = UIDevice.current.userInterfaceIdiom) -> INDSCustomControllerLayout {
+                              idiom: UIUserInterfaceIdiom = UIDevice.current.userInterfaceIdiom,
+                              threeDS: Bool = false) -> INDSCustomControllerLayout {
         INDSCustomControllerLayout(name: "Default",
-                                   portrait: defaultPortrait(containerSize: portraitContainer, idiom: idiom),
+                                   portrait: defaultPortrait(containerSize: portraitContainer, idiom: idiom, threeDS: threeDS),
                                    landscape: defaultLandscape(containerSize: landscapeContainer, idiom: idiom))
     }
 
@@ -636,10 +715,14 @@ public extension INDSCustomControllerLayout {
     /// the phone; v1.0(8) moved them into the strip but, with no strip
     /// actually reserved, they overlapped both the touch screen and the d-pad.
     static func defaultPortrait(containerSize: CGSize,
-                                idiom: UIUserInterfaceIdiom = UIDevice.current.userInterfaceIdiom) -> INDSControllerLayout {
+                                idiom: UIUserInterfaceIdiom = UIDevice.current.userInterfaceIdiom,
+                                threeDS: Bool = false) -> INDSControllerLayout {
         let idiom = INDSControlBand.effectiveIdiom(for: containerSize, device: idiom)
+        let scales: [INDSControllerButtonID: CGFloat] = threeDS
+            ? [.select: INDSControlBand.threeDSSelectStartScale, .start: INDSControlBand.threeDSSelectStartScale] : [:]
         return ControllerLayout(buttons: INDSControllerLayout.entries(
-            from: INDSControlBand.portraitCenters(in: containerSize, idiom: idiom), in: containerSize))
+            from: INDSControlBand.portraitCenters(in: containerSize, idiom: idiom, threeDS: threeDS),
+            in: containerSize, scales: scales))
     }
 
     /// Landscape: screens sit side by side, spanning the full width with

@@ -156,3 +156,115 @@ final class INDSTurboEngine {
 
     deinit { timer?.invalidate() }
 }
+
+// MARK: - Hold (tap to hold) preference
+
+/// «Hold (Toggle)»: which buttons latch down with one tap and let go with the next. It is the
+/// global twin of the per-button `isToggle` in the layout editor, and the two are OR'd: a button
+/// holds if either says so. Turning it off here also clears the layout's flag, or the switch
+/// would look off while the button still latched.
+enum INDSHoldPreferences {
+    private static let key = "eNDSHoldButtons"
+
+    static var buttons: Set<INDSButton> {
+        get {
+            let raw = UserDefaults.standard.array(forKey: key) as? [Int] ?? []
+            return Set(raw.compactMap(INDSButton.init(rawValue:)))
+        }
+        set { UserDefaults.standard.set(newValue.map(\.rawValue).sorted(), forKey: key) }
+    }
+
+    /// Hold as the player sees it: the global switch or the layout's own flag.
+    static func isHold(_ button: INDSButton) -> Bool {
+        buttons.contains(button) || layoutHolds(button)
+    }
+
+    private static func layoutHolds(_ button: INDSButton) -> Bool {
+        guard let custom = INDSControllerLayoutManager.shared.persistedLayout else { return false }
+        return [custom.portrait, custom.landscape].contains { layout in
+            layout.buttons.contains { $0.isToggle && $0.id.supportsToggle && $0.id.indsButton == button }
+        }
+    }
+
+    static func setHold(_ on: Bool, for button: INDSButton) {
+        var set = buttons
+        if on { set.insert(button) } else { set.remove(button) }
+        buttons = set
+        guard !on, layoutHolds(button), var custom = INDSControllerLayoutManager.shared.persistedLayout else { return }
+        for id in INDSControllerButtonID.allCases where id.indsButton == button {
+            custom.portrait.updateEntry(for: id) { $0.isToggle = false }
+            custom.landscape.updateEntry(for: id) { $0.isToggle = false }
+        }
+        INDSControllerLayoutManager.shared.activeLayout = custom
+    }
+
+    private static let showKey = "eNDSShowModifierKeys"
+
+    /// «Show Turbo/Hold buttons on pad». Off by default so no current layout gets covered.
+    static var showsModifierKeys: Bool {
+        get { UserDefaults.standard.bool(forKey: showKey) }
+        set { UserDefaults.standard.set(newValue, forKey: showKey) }
+    }
+}
+
+// MARK: - On-screen TURBO / HOLD modifier keys
+
+enum INDSModifierKind { case turbo, hold }
+
+/// The bookkeeping behind the TURBO and HOLD keys, free of UIKit so it can be tested. Press a key,
+/// then a button: the button's turbo (or hold) flips and the button press itself is not sent.
+/// Works both ways, like a real modifier:
+/// - tap the key, let go, then tap the button (the key stays armed until used, pressed again, or
+///   `armedTimeout` seconds pass), or
+/// - keep a finger on the key and tap several buttons (it stays armed until that finger lifts).
+struct INDSPadModifier {
+    static let armedTimeout: TimeInterval = 4
+
+    private(set) var armed: INDSModifierKind?
+    private var armedAt: TimeInterval = 0
+    private var fingerDown = false
+    private var usedWhileDown = false
+
+    func isArmed(_ kind: INDSModifierKind, now: TimeInterval) -> Bool {
+        armed == kind && now - armedAt <= Self.armedTimeout
+    }
+
+    /// A finger lands on a modifier key.
+    mutating func press(_ kind: INDSModifierKind, now: TimeInterval) {
+        if isArmed(kind, now: now) {          // second tap puts it away
+            armed = nil
+            fingerDown = false
+            return
+        }
+        armed = kind
+        armedAt = now
+        fingerDown = true
+        usedWhileDown = false
+    }
+
+    /// The finger on the modifier key lifts.
+    mutating func release() {
+        if fingerDown, usedWhileDown { armed = nil }
+        fingerDown = false
+    }
+
+    /// A finger lands on `button`. Returns what to flip when a modifier is armed (and the press
+    /// must be swallowed), nil when the button is just a button.
+    mutating func buttonPressed(_ button: INDSButton, now: TimeInterval) -> INDSModifierKind? {
+        guard let kind = armed, now - armedAt <= Self.armedTimeout else { armed = nil; return nil }
+        guard INDSTurboPreferences.eligible.contains(button) else { return nil }
+        if fingerDown {
+            usedWhileDown = true
+            armedAt = now
+        } else {
+            armed = nil
+        }
+        return kind
+    }
+
+    mutating func reset() {
+        armed = nil
+        fingerDown = false
+        usedWhileDown = false
+    }
+}

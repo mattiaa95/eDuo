@@ -74,6 +74,27 @@ final class INDSStyledButtonView: UIView {
     }
 
     /// «Toggle» buttons that are latched down: a bright ring (the controller view also lifts its opacity).
+    private let badge = UILabel()
+
+    /// Small corner tag for what is switched on for this button: T (turbo), H (hold). Empty hides it.
+    func setModeBadge(_ text: String) {
+        if badge.superview == nil {
+            badge.font = .systemFont(ofSize: 9, weight: .heavy)
+            badge.textColor = .black
+            badge.textAlignment = .center
+            badge.backgroundColor = UIColor.systemYellow
+            badge.layer.cornerRadius = 4
+            badge.clipsToBounds = true
+            badge.isUserInteractionEnabled = false
+            addSubview(badge)
+        }
+        guard badge.text != text else { return }
+        badge.text = text
+        badge.isHidden = text.isEmpty
+        let w = max(14, CGFloat(text.count) * 8 + 6)
+        badge.frame = CGRect(x: bounds.maxX - w - 2, y: 2, width: w, height: 13)
+    }
+
     private(set) var isLatched = false
     private var restingBorder: (color: CGColor?, width: CGFloat)?
 
@@ -105,6 +126,10 @@ final class INDSStyledButtonView: UIView {
             label.frame = bounds.insetBy(dx: max(2, CGFloat(style.borderWidth)),
                                          dy: max(2, CGFloat(style.borderWidth)))
             label.font = style.uiFont(forSize: size)
+        }
+        if let text = badge.text, !text.isEmpty {
+            let w = max(14, CGFloat(text.count) * 8 + 6)
+            badge.frame = CGRect(x: bounds.maxX - w - 2, y: 2, width: w, height: 13)
         }
     }
 }

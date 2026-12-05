@@ -129,6 +129,7 @@ struct ControlsSettingsView: View {
             }
 
             INDSTurboSettingsSection()
+            INDSHoldSettingsSection()
 
             Section {
                 Picker("Speed", selection: $fastForwardSpeed) {

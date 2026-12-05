@@ -33,15 +33,31 @@ import UIKit
 struct INDSLayoutEditorView: View {
     @Environment(\.dismiss) private var dismiss
 
-    @State private var layout = INDSControllerLayoutManager.shared.activeLayout
-    @State private var initialLayout = INDSControllerLayoutManager.shared.activeLayout
+    @State private var layout = INDSLayoutEditorView.startingLayout()
+    @State private var initialLayout = INDSLayoutEditorView.startingLayout()
     @State private var referenceSizes = INDSControllerLayout.referenceContainerSizes()
     @State private var isPortrait = INDSLaunchFlags.argument(after: "-eNDSEditorOrientation") != "landscape"
     @State private var selectedButton: INDSControllerButtonID? =
         INDSLaunchFlags.argument(after: "-eNDSEditorSelect").flatMap(INDSControllerButtonID.init(rawValue:))
     /// The Circle Pad is 3DS-only: with no 3DS game in the library it is neither drawn nor listed
     /// (a DS-only player was editing a control no game draws).
-    @State private var showsCirclePad = ((try? ROMStorageManager.listROMs()) ?? []).contains(where: \.isThreeDS)
+    @State private var showsCirclePad = INDSLayoutEditorView.hasThreeDSGames()
+    private static func hasThreeDSGames() -> Bool {
+        ((try? ROMStorageManager.listROMs()) ?? []).contains(where: \.isThreeDS)
+    }
+
+    /// Saved layouts open as they are. With none saved, the editor shows what a game would draw:
+    /// the 3DS default when there are 3DS games (the pad and the pills share the band differently).
+    private static func startingLayout() -> INDSCustomControllerLayout {
+        if INDSControllerLayoutManager.shared.persistedLayout == nil, hasThreeDSGames() {
+            let ref = INDSControllerLayout.referenceContainerSizes()
+            return .defaultLayout(portraitContainer: ref.portrait, landscapeContainer: ref.landscape, threeDS: true)
+        }
+        return INDSControllerLayoutManager.shared.activeLayout
+    }
+
+    /// TURBO / HOLD are listed only while Settings > Controls shows them on the pad.
+    private let showsModifierKeys = INDSHoldPreferences.showsModifierKeys
     @State private var showResetAlert = false
     @State private var showStyleSheet = false
     /// Set by "Reset to Defaults" so `save()` can tell a reset apart from a
@@ -74,7 +90,7 @@ struct INDSLayoutEditorView: View {
 
                     ForEach(currentLayout.wrappedValue.buttons.indices, id: \.self) { index in
                         let entry = currentLayout.wrappedValue.buttons[index]
-                        if entry.isVisible, entry.id != .circlePad || showsCirclePad {
+                        if entry.isVisible, entry.id != .circlePad || showsCirclePad, !entry.id.isModifierKey || showsModifierKeys {
                             buttonView(for: entry, index: index, in: size)
                         }
                     }
@@ -118,7 +134,7 @@ struct INDSLayoutEditorView: View {
                     Section("Buttons") {
                         ForEach(currentLayout.wrappedValue.buttons.indices, id: \.self) { idx in
                             let entry = currentLayout.wrappedValue.buttons[idx]
-                            if entry.id != .circlePad || showsCirclePad {
+                            if (entry.id != .circlePad || showsCirclePad), !entry.id.isModifierKey || showsModifierKeys {
                             Button {
                                 toggleVisibility(of: entry.id)
                             } label: {
@@ -141,7 +157,8 @@ struct INDSLayoutEditorView: View {
         .alert("Reset Layout?", isPresented: $showResetAlert) {
             Button("Reset", role: .destructive) {
                 layout = .defaultLayout(portraitContainer: referenceSizes.portrait,
-                                        landscapeContainer: referenceSizes.landscape)
+                                        landscapeContainer: referenceSizes.landscape,
+                                        threeDS: showsCirclePad)
                 didReset = true
                 selectedButton = nil
                 INDSHaptics.medium()
@@ -176,7 +193,8 @@ struct INDSLayoutEditorView: View {
         // Opening and saving an untouched preview must preserve Automatic.
         if layout != initialLayout {
             let defaults = INDSCustomControllerLayout.defaultLayout(portraitContainer: referenceSizes.portrait,
-                                                                    landscapeContainer: referenceSizes.landscape)
+                                                                    landscapeContainer: referenceSizes.landscape,
+                                                                    threeDS: showsCirclePad)
             if didReset && layout == defaults {
                 // A reset left untouched means "back to Automatic": drop the
                 // saved file rather than freezing today's defaults into one,

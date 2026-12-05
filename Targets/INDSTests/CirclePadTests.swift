@@ -55,4 +55,30 @@ final class CirclePadTests: XCTestCase {
             }
         }
     }
+
+    /// 3DS portrait default: pills, Circle Pad, SELECT/START and the rest share the band, touching nothing.
+    func testThreeDSPortraitDefaultHasNoOverlapIncludingPills() {
+        let face: Set<INDSControllerButtonID> = [.a, .b, .x, .y]   // the diamond overlaps by design
+        for size in [CGSize(width: 375, height: 560), CGSize(width: 390, height: 700),
+                     CGSize(width: 430, height: 800), CGSize(width: 768, height: 900)] {
+            let layout = INDSCustomControllerLayout.defaultPortrait(containerSize: size, threeDS: true)
+            let drawn = layout.buttons.filter { $0.isVisible }
+            XCTAssertTrue(Set(drawn.map(\.id)).isSuperset(of: [.layout, .menu, .fastForward, .circlePad, .select, .start]))
+            for (i, a) in drawn.enumerated() {
+                let fa = a.clampedFrame(in: size)
+                for b in drawn[(i + 1)...] where !(face.contains(a.id) && face.contains(b.id)) {
+                    XCTAssertFalse(fa.intersects(b.clampedFrame(in: size)), "\(a.id) vs \(b.id) in \(size)")
+                }
+            }
+        }
+    }
+
+    /// The DS default must not change.
+    func testDSPortraitDefaultUnchangedByThreeDSFlagDefault() {
+        let size = CGSize(width: 390, height: 700)
+        XCTAssertEqual(INDSCustomControllerLayout.defaultPortrait(containerSize: size),
+                       INDSCustomControllerLayout.defaultPortrait(containerSize: size, threeDS: false))
+        XCTAssertNotEqual(INDSCustomControllerLayout.defaultPortrait(containerSize: size),
+                          INDSCustomControllerLayout.defaultPortrait(containerSize: size, threeDS: true))
+    }
 }
