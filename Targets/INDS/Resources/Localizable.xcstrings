@@ -598,60 +598,60 @@
         }
       }
     },
-    "1. Download a game file (.nds, .3ds, .zip…) in Safari — it goes to Files > Downloads.\n2. Tap Import ROMs.\n3. Pick the file. Or open the file in Files and share it to eDuo." : {
+    "1. Download a game file (.nds, .3ds, .zip…) in Safari — it goes to Files > Downloads.\n2. Tap Import ROMs.\n3. Pick the file. Or open the file in Files and share it to Nostalgo." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. Lade in Safari eine Spieldatei (.nds, .3ds, .zip …) herunter – sie landet in Dateien > Downloads.\n2. Tippe auf „ROMs importieren“.\n3. Wähle die Datei aus. Oder öffne sie in Dateien und teile sie mit eDuo."
+            "value" : "1. Lade in Safari eine Spieldatei (.nds, .3ds, .zip …) herunter – sie landet in Dateien > Downloads.\n2. Tippe auf „ROMs importieren“.\n3. Wähle die Datei aus. Oder öffne sie in Dateien und teile sie mit Nostalgo."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. Descarga un archivo de juego (.nds, .3ds, .zip…) en Safari; irá a Archivos > Descargas.\n2. Toca Importar ROMs.\n3. Elige el archivo. O ábrelo en Archivos y compártelo con eDuo."
+            "value" : "1. Descarga un archivo de juego (.nds, .3ds, .zip…) en Safari; irá a Archivos > Descargas.\n2. Toca Importar ROMs.\n3. Elige el archivo. O ábrelo en Archivos y compártelo con Nostalgo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. Téléchargez un fichier de jeu (.nds, .3ds, .zip…) dans Safari : il arrive dans Fichiers > Téléchargements.\n2. Touchez Importer des ROMs.\n3. Choisissez le fichier. Ou ouvrez-le dans Fichiers et partagez-le avec eDuo."
+            "value" : "1. Téléchargez un fichier de jeu (.nds, .3ds, .zip…) dans Safari : il arrive dans Fichiers > Téléchargements.\n2. Touchez Importer des ROMs.\n3. Choisissez le fichier. Ou ouvrez-le dans Fichiers et partagez-le avec Nostalgo."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. Scarica un file di gioco (.nds, .3ds, .zip…) in Safari: finisce in File > Download.\n2. Tocca Importa ROM.\n3. Scegli il file. Oppure aprilo in File e condividilo con eDuo."
+            "value" : "1. Scarica un file di gioco (.nds, .3ds, .zip…) in Safari: finisce in File > Download.\n2. Tocca Importa ROM.\n3. Scegli il file. Oppure aprilo in File e condividilo con Nostalgo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. Safariでゲームファイル(.nds、.3ds、.zip など)をダウンロードします。「ファイル」>「ダウンロード」に保存されます。\n2. 「ROMを読み込む」をタップします。\n3. ファイルを選びます。または「ファイル」でファイルを開き、eDuoに共有します。"
+            "value" : "1. Safariでゲームファイル(.nds、.3ds、.zip など)をダウンロードします。「ファイル」>「ダウンロード」に保存されます。\n2. 「ROMを読み込む」をタップします。\n3. ファイルを選びます。または「ファイル」でファイルを開き、Nostalgoに共有します。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. Safari에서 게임 파일(.nds, .3ds, .zip 등)을 다운로드하세요. 파일 앱 > 다운로드에 저장됩니다.\n2. ROM 가져오기를 탭하세요.\n3. 파일을 선택하세요. 또는 파일 앱에서 파일을 열어 eDuo로 공유하세요."
+            "value" : "1. Safari에서 게임 파일(.nds, .3ds, .zip 등)을 다운로드하세요. 파일 앱 > 다운로드에 저장됩니다.\n2. ROM 가져오기를 탭하세요.\n3. 파일을 선택하세요. 또는 파일 앱에서 파일을 열어 Nostalgo로 공유하세요."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. Transfira um ficheiro de jogo (.nds, .3ds, .zip…) no Safari; fica em Ficheiros > Transferências.\n2. Toque em Importar ROMs.\n3. Escolha o ficheiro. Ou abra-o em Ficheiros e partilhe-o com o eDuo."
+            "value" : "1. Transfira um ficheiro de jogo (.nds, .3ds, .zip…) no Safari; fica em Ficheiros > Transferências.\n2. Toque em Importar ROMs.\n3. Escolha o ficheiro. Ou abra-o em Ficheiros e partilhe-o com o Nostalgo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. Скачайте файл игры (.nds, .3ds, .zip…) в Safari — он попадёт в «Файлы» > «Загрузки».\n2. Нажмите «Импорт ROM».\n3. Выберите файл. Или откройте файл в «Файлах» и отправьте его в eDuo."
+            "value" : "1. Скачайте файл игры (.nds, .3ds, .zip…) в Safari — он попадёт в «Файлы» > «Загрузки».\n2. Нажмите «Импорт ROM».\n3. Выберите файл. Или откройте файл в «Файлах» и отправьте его в Nostalgo."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1. 在 Safari 中下载游戏文件(.nds、.3ds、.zip…),它会保存到“文件”>“下载”。\n2. 点按“导入 ROM”。\n3. 选择该文件。也可以在“文件”中打开文件并分享给 eDuo。"
+            "value" : "1. 在 Safari 中下载游戏文件(.nds、.3ds、.zip…),它会保存到“文件”>“下载”。\n2. 点按“导入 ROM”。\n3. 选择该文件。也可以在“文件”中打开文件并分享给 Nostalgo。"
           }
         }
       }
@@ -2711,60 +2711,60 @@
         }
       }
     },
-    "BIOS/firmware files are optional. eDuo can boot and run almost any game using a built-in compatibility BIOS. Importing real dumps from your own console can improve compatibility for a few games. eDuo does not include or download BIOS files." : {
+    "BIOS/firmware files are optional. Nostalgo can boot and run almost any game using a built-in compatibility BIOS. Importing real dumps from your own console can improve compatibility for a few games. Nostalgo does not include or download BIOS files." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BIOS-/Firmware-Dateien sind optional. eDuo kann mithilfe eines integrierten Kompatibilitäts-BIOS fast jedes Spiel starten und ausführen. Das Importieren echter Dumps von deiner eigenen Konsole kann die Kompatibilität für einige Spiele verbessern. eDuo enthält keine BIOS-Dateien und lädt diese auch nicht herunter."
+            "value" : "BIOS-/Firmware-Dateien sind optional. Nostalgo kann mithilfe eines integrierten Kompatibilitäts-BIOS fast jedes Spiel starten und ausführen. Das Importieren echter Dumps von deiner eigenen Konsole kann die Kompatibilität für einige Spiele verbessern. Nostalgo enthält keine BIOS-Dateien und lädt diese auch nicht herunter."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Los archivos de BIOS/firmware son opcionales. eDuo puede arrancar y ejecutar casi cualquier juego utilizando una BIOS de compatibilidad integrada. Importar volcados reales desde tu propia consola puede mejorar la compatibilidad con algunos juegos. eDuo no incluye ni descarga archivos de BIOS."
+            "value" : "Los archivos de BIOS/firmware son opcionales. Nostalgo puede arrancar y ejecutar casi cualquier juego utilizando una BIOS de compatibilidad integrada. Importar volcados reales desde tu propia consola puede mejorar la compatibilidad con algunos juegos. Nostalgo no incluye ni descarga archivos de BIOS."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les fichiers BIOS/firmware sont facultatifs. eDuo peut démarrer et exécuter presque tous les jeux grâce à un BIOS de compatibilité intégré. L'importation de vrais dumps de votre propre console peut améliorer la compatibilité pour certains jeux. eDuo n'inclut ni ne télécharge de fichiers BIOS."
+            "value" : "Les fichiers BIOS/firmware sont facultatifs. Nostalgo peut démarrer et exécuter presque tous les jeux grâce à un BIOS de compatibilité intégré. L'importation de vrais dumps de votre propre console peut améliorer la compatibilité pour certains jeux. Nostalgo n'inclut ni ne télécharge de fichiers BIOS."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I file BIOS/firmware sono facoltativi. eDuo è in grado di avviare ed eseguire quasi tutti i giochi grazie a un BIOS di compatibilità integrato. L'importazione di dump originali dalla tua console può migliorare la compatibilità per alcuni giochi. eDuo non include né scarica file BIOS."
+            "value" : "I file BIOS/firmware sono facoltativi. Nostalgo è in grado di avviare ed eseguire quasi tutti i giochi grazie a un BIOS di compatibilità integrato. L'importazione di dump originali dalla tua console può migliorare la compatibilità per alcuni giochi. Nostalgo non include né scarica file BIOS."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BIOS/ファームウェアファイルは任意です。eDuoは、内蔵の互換BIOSを使用して、ほぼすべてのゲームを起動・実行できます。お手持ちのコンソールから実際のダンプデータを読み込むことで、一部のゲームの互換性が向上する場合があります。eDuoにはBIOSファイルは含まれておらず、BIOSファイルのダウンロードも行いません。"
+            "value" : "BIOS/ファームウェアファイルは任意です。Nostalgoは、内蔵の互換BIOSを使用して、ほぼすべてのゲームを起動・実行できます。お手持ちのコンソールから実際のダンプデータを読み込むことで、一部のゲームの互換性が向上する場合があります。NostalgoにはBIOSファイルは含まれておらず、BIOSファイルのダウンロードも行いません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BIOS/펌웨어 파일은 선택 사항입니다. eDuo는 내장된 호환성 BIOS를 사용하여 거의 모든 게임을 부팅하고 실행할 수 있습니다. 본인의 콘솔에서 실제 덤프 파일을 가져오면 일부 게임의 호환성이 향상될 수 있습니다. eDuo는 BIOS 파일을 포함하거나 다운로드하지 않습니다."
+            "value" : "BIOS/펌웨어 파일은 선택 사항입니다. Nostalgo는 내장된 호환성 BIOS를 사용하여 거의 모든 게임을 부팅하고 실행할 수 있습니다. 본인의 콘솔에서 실제 덤프 파일을 가져오면 일부 게임의 호환성이 향상될 수 있습니다. Nostalgo는 BIOS 파일을 포함하거나 다운로드하지 않습니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Os ficheiros de BIOS/firmware são opcionais. O eDuo consegue arrancar e executar praticamente qualquer jogo utilizando uma BIOS de compatibilidade integrada. A importação de dumps reais da sua própria consola pode melhorar a compatibilidade com alguns jogos. O eDuo não inclui nem descarrega ficheiros de BIOS."
+            "value" : "Os ficheiros de BIOS/firmware são opcionais. O Nostalgo consegue arrancar e executar praticamente qualquer jogo utilizando uma BIOS de compatibilidade integrada. A importação de dumps reais da sua própria consola pode melhorar a compatibilidade com alguns jogos. O Nostalgo não inclui nem descarrega ficheiros de BIOS."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Файлы BIOS/прошивки не являются обязательными. eDuo может загружать и запускать практически любую игру с помощью встроенного BIOS-модуля, обеспечивающего совместимость. Импорт реальных дампов с вашей собственной консоли может улучшить совместимость с некоторыми играми. eDuo не содержит и не загружает файлы BIOS."
+            "value" : "Файлы BIOS/прошивки не являются обязательными. Nostalgo может загружать и запускать практически любую игру с помощью встроенного BIOS-модуля, обеспечивающего совместимость. Импорт реальных дампов с вашей собственной консоли может улучшить совместимость с некоторыми играми. Nostalgo не содержит и не загружает файлы BIOS."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BIOS/固件文件为可选。eDuo 可以利用内置的兼容性 BIOS 启动并运行几乎所有游戏。从你自己的游戏机导入真实的转储文件，可以提高部分游戏的兼容性。eDuo 不包含也不下载 BIOS 文件。"
+            "value" : "BIOS/固件文件为可选。Nostalgo 可以利用内置的兼容性 BIOS 启动并运行几乎所有游戏。从你自己的游戏机导入真实的转储文件，可以提高部分游戏的兼容性。Nostalgo 不包含也不下载 BIOS 文件。"
           }
         }
       }
@@ -4475,61 +4475,61 @@
         }
       }
     },
-    "Built with care by an independent developer.\nYour support keeps eDuo moving forward." : {
+    "Built with care by an independent developer.\nYour support keeps Nostalgo moving forward." : {
       "comment" : "Paywall personal message",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mit Sorgfalt von einem unabhängigen Entwickler gebaut.\nDeine Unterstützung bringt eDuo voran."
+            "value" : "Mit Sorgfalt von einem unabhängigen Entwickler gebaut.\nDeine Unterstützung bringt Nostalgo voran."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Creada con esmero por un desarrollador independiente.\nTu apoyo hace que eDuo siga avanzando."
+            "value" : "Creada con esmero por un desarrollador independiente.\nTu apoyo hace que Nostalgo siga avanzando."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conçu avec soin par un développeur indépendant.\nVotre soutien fait avancer eDuo."
+            "value" : "Conçu avec soin par un développeur indépendant.\nVotre soutien fait avancer Nostalgo."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Creato con cura da uno sviluppatore indipendente.\nIl tuo supporto fa crescere eDuo."
+            "value" : "Creato con cura da uno sviluppatore indipendente.\nIl tuo supporto fa crescere Nostalgo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "個人開発者が丹精込めて作っています。\nあなたのサポートが eDuo を前へ進めます。"
+            "value" : "個人開発者が丹精込めて作っています。\nあなたのサポートが Nostalgo を前へ進めます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "독립 개발자가 정성껏 만들었습니다.\n여러분의 지원이 eDuo를 발전시킵니다."
+            "value" : "독립 개발자가 정성껏 만들었습니다.\n여러분의 지원이 Nostalgo를 발전시킵니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Criada com cuidado por um programador independente.\nO seu apoio faz o eDuo avançar."
+            "value" : "Criada com cuidado por um programador independente.\nO seu apoio faz o Nostalgo avançar."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сделано с заботой независимым разработчиком.\nВаша поддержка помогает eDuo развиваться."
+            "value" : "Сделано с заботой независимым разработчиком.\nВаша поддержка помогает Nostalgo развиваться."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "由独立开发者用心打造。\n你的支持让 eDuo 不断前进。"
+            "value" : "由独立开发者用心打造。\n你的支持让 Nostalgo 不断前进。"
           }
         }
       }
@@ -8227,61 +8227,61 @@
         }
       }
     },
-    "Files › eDuo › Saves" : {
+    "Files › Nostalgo › Saves" : {
       "comment" : "ROM preview: where the save file is, in the Files app",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dateien › eDuo › Saves"
+            "value" : "Dateien › Nostalgo › Saves"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Archivos › eDuo › Saves"
+            "value" : "Archivos › Nostalgo › Saves"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fichiers › eDuo › Saves"
+            "value" : "Fichiers › Nostalgo › Saves"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "File › eDuo › Saves"
+            "value" : "File › Nostalgo › Saves"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ファイル › eDuo › Saves"
+            "value" : "ファイル › Nostalgo › Saves"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "파일 › eDuo › Saves"
+            "value" : "파일 › Nostalgo › Saves"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ficheiros › eDuo › Saves"
+            "value" : "Ficheiros › Nostalgo › Saves"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Файлы › eDuo › Saves"
+            "value" : "Файлы › Nostalgo › Saves"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "文件 › eDuo › Saves"
+            "value" : "文件 › Nostalgo › Saves"
           }
         }
       }
@@ -9473,60 +9473,60 @@
         }
       }
     },
-    "If your device starts running hot, eDuo automatically caps speed at 1x. If it keeps heating up, eDuo also lowers the screen's refresh rate to help it cool down." : {
+    "If your device starts running hot, Nostalgo automatically caps speed at 1x. If it keeps heating up, Nostalgo also lowers the screen's refresh rate to help it cool down." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sollte sich dein Gerät überhitzen, begrenzt eDuo die Geschwindigkeit automatisch auf 1x. Sollte sich das Gerät weiterhin überhitzen, senkt eDuo zudem die Bildwiederholfrequenz des Bildschirms, um die Abkühlung zu unterstützen."
+            "value" : "Sollte sich dein Gerät überhitzen, begrenzt Nostalgo die Geschwindigkeit automatisch auf 1x. Sollte sich das Gerät weiterhin überhitzen, senkt Nostalgo zudem die Bildwiederholfrequenz des Bildschirms, um die Abkühlung zu unterstützen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si tu dispositivo empieza a calentarse, eDuo limita automáticamente la velocidad a 1x. Si sigue calentándose, eDuo también reduce la frecuencia de actualización de la pantalla para ayudar a que se enfríe."
+            "value" : "Si tu dispositivo empieza a calentarse, Nostalgo limita automáticamente la velocidad a 1x. Si sigue calentándose, Nostalgo también reduce la frecuencia de actualización de la pantalla para ayudar a que se enfríe."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si votre appareil commence à chauffer, eDuo limite automatiquement la vitesse à 1x. S'il continue à chauffer, eDuo réduit également la fréquence de rafraîchissement de l'écran pour faciliter son refroidissement."
+            "value" : "Si votre appareil commence à chauffer, Nostalgo limite automatiquement la vitesse à 1x. S'il continue à chauffer, Nostalgo réduit également la fréquence de rafraîchissement de l'écran pour faciliter son refroidissement."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se il dispositivo inizia a surriscaldarsi, eDuo limita automaticamente la velocità a 1x. Se il surriscaldamento persiste, eDuo riduce anche la frequenza di aggiornamento dello schermo per favorire il raffreddamento."
+            "value" : "Se il dispositivo inizia a surriscaldarsi, Nostalgo limita automaticamente la velocità a 1x. Se il surriscaldamento persiste, Nostalgo riduce anche la frequenza di aggiornamento dello schermo per favorire il raffreddamento."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "端末の温度が上昇し始めた場合、eDuoは自動的に速度を1xに制限します。それでも温度が上がり続ける場合は、eDuoは冷却を助けるために画面のリフレッシュレートも下げます。"
+            "value" : "端末の温度が上昇し始めた場合、Nostalgoは自動的に速度を1xに制限します。それでも温度が上がり続ける場合は、Nostalgoは冷却を助けるために画面のリフレッシュレートも下げます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "기기가 과열되기 시작하면, eDuo는 자동으로 속도를 1x로 제한합니다. 과열 현상이 계속되면, eDuo는 기기가 식을 수 있도록 화면의 주사율도 낮춥니다."
+            "value" : "기기가 과열되기 시작하면, Nostalgo는 자동으로 속도를 1x로 제한합니다. 과열 현상이 계속되면, Nostalgo는 기기가 식을 수 있도록 화면의 주사율도 낮춥니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se o seu dispositivo começar a aquecer, o eDuo limita automaticamente a velocidade para 1x. Se continuar a aquecer, o eDuo também reduz a taxa de atualização do ecrã para ajudar a arrefecê-lo."
+            "value" : "Se o seu dispositivo começar a aquecer, o Nostalgo limita automaticamente a velocidade para 1x. Se continuar a aquecer, o Nostalgo também reduz a taxa de atualização do ecrã para ajudar a arrefecê-lo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Если ваше устройство начнёт перегреваться, eDuo автоматически ограничит скорость до 1x. Если перегрев продолжается, eDuo также снизит частоту обновления экрана, чтобы помочь устройству остыть."
+            "value" : "Если ваше устройство начнёт перегреваться, Nostalgo автоматически ограничит скорость до 1x. Если перегрев продолжается, Nostalgo также снизит частоту обновления экрана, чтобы помочь устройству остыть."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "如果你的设备开始发热，eDuo 会自动将运行速度限制在 1x。如果设备持续发热，eDuo 还会降低屏幕刷新率，以帮助设备散热。"
+            "value" : "如果你的设备开始发热，Nostalgo 会自动将运行速度限制在 1x。如果设备持续发热，Nostalgo 还会降低屏幕刷新率，以帮助设备散热。"
           }
         }
       }
@@ -9825,7 +9825,7 @@
         }
       }
     },
-    "Import your own legal game backups — or .zip/.7z archives containing them — from the Files app to start building your eDuo library." : {
+    "Import your own legal game backups — or .zip/.7z archives containing them — from the Files app to start building your Nostalgo library." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -9836,49 +9836,49 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Importa tus propias copias de seguridad legales — o archivos .zip/.7z que las contengan — desde la app Archivos para empezar tu biblioteca eDuo."
+            "value" : "Importa tus propias copias de seguridad legales — o archivos .zip/.7z que las contengan — desde la app Archivos para empezar tu biblioteca Nostalgo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Importez des copies de sauvegarde légales de vos propres jeux — ou des archives .zip/.7z — depuis l'app Fichiers pour créer votre bibliothèque eDuo."
+            "value" : "Importez des copies de sauvegarde légales de vos propres jeux — ou des archives .zip/.7z — depuis l'app Fichiers pour créer votre bibliothèque Nostalgo."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Importa i backup legali dei tuoi giochi — o archivi .zip/.7z — dall'app File per iniziare la tua libreria eDuo."
+            "value" : "Importa i backup legali dei tuoi giochi — o archivi .zip/.7z — dall'app File per iniziare la tua libreria Nostalgo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "合法的なバックアップ（.zip/.7z も可）をファイルアプリから読み込んで、eDuo ライブラリを作りましょう。"
+            "value" : "合法的なバックアップ（.zip/.7z も可）をファイルアプリから読み込んで、Nostalgo ライブラリを作りましょう。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "합법적인 백업(또는 .zip/.7z 아카이브)을 파일 앱에서 가져와 eDuo 라이브러리를 시작하세요."
+            "value" : "합법적인 백업(또는 .zip/.7z 아카이브)을 파일 앱에서 가져와 Nostalgo 라이브러리를 시작하세요."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Importe as suas próprias cópias de segurança legais — ou arquivos .zip/.7z — da app Ficheiros para começar a sua biblioteca eDuo."
+            "value" : "Importe as suas próprias cópias de segurança legais — ou arquivos .zip/.7z — da app Ficheiros para começar a sua biblioteca Nostalgo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Импортируйте свои легальные резервные копии игр — или архивы .zip/.7z — из «Файлов», чтобы собрать свою библиотеку eDuo."
+            "value" : "Импортируйте свои легальные резервные копии игр — или архивы .zip/.7z — из «Файлов», чтобы собрать свою библиотеку Nostalgo."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "从“文件”App 导入你合法拥有的游戏备份（或 .zip/.7z 压缩包），开始搭建你的 eDuo 游戏库。"
+            "value" : "从“文件”App 导入你合法拥有的游戏备份（或 .zip/.7z 压缩包），开始搭建你的 Nostalgo 游戏库。"
           }
         }
       }
@@ -10118,60 +10118,60 @@
         }
       }
     },
-    "Keep eDuo independent" : {
+    "Keep Nostalgo independent" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Halte eDuo unabhängig"
+            "value" : "Halte Nostalgo unabhängig"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantén eDuo independiente"
+            "value" : "Mantén Nostalgo independiente"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gardez eDuo indépendant"
+            "value" : "Gardez Nostalgo indépendant"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantieni eDuo indipendente"
+            "value" : "Mantieni Nostalgo indipendente"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo の独立を支える"
+            "value" : "Nostalgo の独立を支える"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo의 독립을 지켜주세요"
+            "value" : "Nostalgo의 독립을 지켜주세요"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mantenha o eDuo independente"
+            "value" : "Mantenha o Nostalgo independente"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поддержите независимость eDuo"
+            "value" : "Поддержите независимость Nostalgo"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "让 eDuo 保持独立"
+            "value" : "让 Nostalgo 保持独立"
           }
         }
       }
@@ -10645,60 +10645,60 @@
         }
       }
     },
-    "Lets games listen — blowing into the mic in some games, or speaking in others. eDuo only asks for microphone access the first time a game actually needs it, never at launch, and audio never leaves your device. Turn this off to keep the mic silent." : {
+    "Lets games listen — blowing into the mic in some games, or speaking in others. Nostalgo only asks for microphone access the first time a game actually needs it, never at launch, and audio never leaves your device. Turn this off to keep the mic silent." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lässt Spiele zuhören – in manchen Spielen pustet man ins Mikrofon, in anderen spricht man. eDuo fragt erst dann nach Mikrofonzugriff, wenn ein Spiel ihn wirklich braucht, nie beim Start, und Audio verlässt dein Gerät nie. Schalte dies aus, um das Mikrofon stumm zu halten."
+            "value" : "Lässt Spiele zuhören – in manchen Spielen pustet man ins Mikrofon, in anderen spricht man. Nostalgo fragt erst dann nach Mikrofonzugriff, wenn ein Spiel ihn wirklich braucht, nie beim Start, und Audio verlässt dein Gerät nie. Schalte dies aus, um das Mikrofon stumm zu halten."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permite que los juegos escuchen: soplar al micrófono en algunos juegos, o hablar en otros. eDuo solo pide acceso al micrófono la primera vez que un juego lo necesita de verdad, nunca al arrancar, y el audio nunca sale de tu dispositivo. Desactívalo para mantener el micrófono en silencio."
+            "value" : "Permite que los juegos escuchen: soplar al micrófono en algunos juegos, o hablar en otros. Nostalgo solo pide acceso al micrófono la primera vez que un juego lo necesita de verdad, nunca al arrancar, y el audio nunca sale de tu dispositivo. Desactívalo para mantener el micrófono en silencio."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permet aux jeux d'écouter — souffler dans le micro dans certains jeux, ou parler dans d'autres. eDuo ne demande l'accès au micro que la première fois qu'un jeu en a vraiment besoin, jamais au lancement, et l'audio ne quitte jamais votre appareil. Désactivez cette option pour garder le micro silencieux."
+            "value" : "Permet aux jeux d'écouter — souffler dans le micro dans certains jeux, ou parler dans d'autres. Nostalgo ne demande l'accès au micro que la première fois qu'un jeu en a vraiment besoin, jamais au lancement, et l'audio ne quitte jamais votre appareil. Désactivez cette option pour garder le micro silencieux."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permette ai giochi di ascoltare: soffiare nel microfono in alcuni giochi o parlare in altri. eDuo chiede l'accesso al microfono solo la prima volta che un gioco ne ha davvero bisogno, mai all'avvio, e l'audio non lascia mai il tuo dispositivo. Disattivalo per tenere in silenzio il microfono."
+            "value" : "Permette ai giochi di ascoltare: soffiare nel microfono in alcuni giochi o parlare in altri. Nostalgo chiede l'accesso al microfono solo la prima volta che un gioco ne ha davvero bisogno, mai all'avvio, e l'audio non lascia mai il tuo dispositivo. Disattivalo per tenere in silenzio il microfono."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ゲームが音を聞けるようになります。ゲームによってはマイクに息を吹きかけたり、話しかけたりします。eDuoがマイクへのアクセスを求めるのは、ゲームが実際に必要とする最初の時だけで、起動時には求めません。音声が端末の外に出ることはありません。オフにするとマイクは無音になります。"
+            "value" : "ゲームが音を聞けるようになります。ゲームによってはマイクに息を吹きかけたり、話しかけたりします。Nostalgoがマイクへのアクセスを求めるのは、ゲームが実際に必要とする最初の時だけで、起動時には求めません。音声が端末の外に出ることはありません。オフにするとマイクは無音になります。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "게임이 소리를 들을 수 있게 합니다. 어떤 게임에서는 마이크에 숨을 불고, 다른 게임에서는 말을 합니다. eDuo는 게임이 실제로 필요로 하는 첫 순간에만 마이크 접근을 요청하며, 실행 시에는 요청하지 않습니다. 오디오는 절대 기기를 떠나지 않습니다. 끄면 마이크가 무음이 됩니다."
+            "value" : "게임이 소리를 들을 수 있게 합니다. 어떤 게임에서는 마이크에 숨을 불고, 다른 게임에서는 말을 합니다. Nostalgo는 게임이 실제로 필요로 하는 첫 순간에만 마이크 접근을 요청하며, 실행 시에는 요청하지 않습니다. 오디오는 절대 기기를 떠나지 않습니다. 끄면 마이크가 무음이 됩니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permite que os jogos ouçam — soprar para o microfone nalguns jogos, ou falar noutros. O eDuo só pede acesso ao microfone na primeira vez que um jogo precisa mesmo dele, nunca no arranque, e o áudio nunca sai do seu dispositivo. Desative para manter o microfone em silêncio."
+            "value" : "Permite que os jogos ouçam — soprar para o microfone nalguns jogos, ou falar noutros. O Nostalgo só pede acesso ao microfone na primeira vez que um jogo precisa mesmo dele, nunca no arranque, e o áudio nunca sai do seu dispositivo. Desative para manter o microfone em silêncio."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Позволяет играм слышать вас: в одних играх нужно дуть в микрофон, в других — говорить. eDuo запрашивает доступ к микрофону только тогда, когда игра впервые действительно в нём нуждается, никогда при запуске, и звук никогда не покидает ваше устройство. Отключите, чтобы микрофон молчал."
+            "value" : "Позволяет играм слышать вас: в одних играх нужно дуть в микрофон, в других — говорить. Nostalgo запрашивает доступ к микрофону только тогда, когда игра впервые действительно в нём нуждается, никогда при запуске, и звук никогда не покидает ваше устройство. Отключите, чтобы микрофон молчал."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "让游戏能听到你——有的游戏对麦克风吹气，有的游戏对它说话。eDuo 只会在游戏第一次真正需要时请求麦克风权限，绝不会在启动时请求，音频也绝不会离开你的设备。关闭后麦克风将保持静音。"
+            "value" : "让游戏能听到你——有的游戏对麦克风吹气，有的游戏对它说话。Nostalgo 只会在游戏第一次真正需要时请求麦克风权限，绝不会在启动时请求，音频也绝不会离开你的设备。关闭后麦克风将保持静音。"
           }
         }
       }
@@ -13578,60 +13578,60 @@
         }
       }
     },
-    "Optional — eDuo boots games without BIOS files; add them only if a specific game needs them." : {
+    "Optional — Nostalgo boots games without BIOS files; add them only if a specific game needs them." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Optional – eDuo startet Spiele ohne BIOS-Dateien; füge diese nur hinzu, wenn ein bestimmtes Spiel sie benötigt."
+            "value" : "Optional – Nostalgo startet Spiele ohne BIOS-Dateien; füge diese nur hinzu, wenn ein bestimmtes Spiel sie benötigt."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opcional: eDuo inicia los juegos sin archivos BIOS; añádelos solo si un juego concreto los necesita."
+            "value" : "Opcional: Nostalgo inicia los juegos sin archivos BIOS; añádelos solo si un juego concreto los necesita."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Facultatif — eDuo lance les jeux sans fichiers BIOS ; n'ajoutez-les que si un jeu spécifique en a besoin."
+            "value" : "Facultatif — Nostalgo lance les jeux sans fichiers BIOS ; n'ajoutez-les que si un jeu spécifique en a besoin."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opzionale — eDuo avvia i giochi senza i file BIOS; aggiungili solo se un gioco specifico ne ha bisogno."
+            "value" : "Opzionale — Nostalgo avvia i giochi senza i file BIOS; aggiungili solo se un gioco specifico ne ha bisogno."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "オプション — eDuoはBIOSファイルがなくてもゲームを起動します。特定のゲームでBIOSファイルが必要な場合にのみ、それらを追加してください。"
+            "value" : "オプション — NostalgoはBIOSファイルがなくてもゲームを起動します。特定のゲームでBIOSファイルが必要な場合にのみ、それらを追加してください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "선택 사항 — eDuo는 BIOS 파일 없이도 게임을 실행합니다. 특정 게임에서 BIOS 파일이 필요한 경우에만 추가하세요."
+            "value" : "선택 사항 — Nostalgo는 BIOS 파일 없이도 게임을 실행합니다. 특정 게임에서 BIOS 파일이 필요한 경우에만 추가하세요."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opcional — o eDuo inicia jogos sem ficheiros BIOS; adicione-os apenas se um jogo específico os necessitar."
+            "value" : "Opcional — o Nostalgo inicia jogos sem ficheiros BIOS; adicione-os apenas se um jogo específico os necessitar."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Необязательно — eDuo запускает игры без файлов BIOS; добавляйте их только в том случае, если они требуются для конкретной игры."
+            "value" : "Необязательно — Nostalgo запускает игры без файлов BIOS; добавляйте их только в том случае, если они требуются для конкретной игры."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "可选 — eDuo 可在不使用 BIOS 文件的情况下启动游戏；仅当特定游戏需要时才添加这些文件。"
+            "value" : "可选 — Nostalgo 可在不使用 BIOS 文件的情况下启动游戏；仅当特定游戏需要时才添加这些文件。"
           }
         }
       }
@@ -15220,61 +15220,61 @@
         }
       }
     },
-    "Rate eDuo" : {
+    "Rate Nostalgo" : {
       "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo bewerten"
+            "value" : "Nostalgo bewerten"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Valorar eDuo"
+            "value" : "Valorar Nostalgo"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noter eDuo"
+            "value" : "Noter Nostalgo"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Valuta eDuo"
+            "value" : "Valuta Nostalgo"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuoを評価する"
+            "value" : "Nostalgoを評価する"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo 평가하기"
+            "value" : "Nostalgo 평가하기"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avaliar o eDuo"
+            "value" : "Avaliar o Nostalgo"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Оценить eDuo"
+            "value" : "Оценить Nostalgo"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "为 eDuo 评分"
+            "value" : "为 Nostalgo 评分"
           }
         }
       }
@@ -18324,119 +18324,119 @@
         }
       }
     },
-    "Set your own photo behind the screens and the controls, with a separate image for portrait and landscape. Included in eDuo PRO." : {
+    "Set your own photo behind the screens and the controls, with a separate image for portrait and landscape. Included in Nostalgo PRO." : {
       "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lege ein eigenes Foto hinter die Bildschirme und die Bedienelemente – mit getrennten Bildern für Hoch- und Querformat. In eDuo PRO enthalten."
+            "value" : "Lege ein eigenes Foto hinter die Bildschirme und die Bedienelemente – mit getrennten Bildern für Hoch- und Querformat. In Nostalgo PRO enthalten."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pon tu propia foto detrás de las pantallas y de los controles, con una imagen distinta para vertical y horizontal. Incluido en eDuo PRO."
+            "value" : "Pon tu propia foto detrás de las pantallas y de los controles, con una imagen distinta para vertical y horizontal. Incluido en Nostalgo PRO."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Placez votre propre photo derrière les écrans et les commandes, avec une image distincte en portrait et en paysage. Inclus dans eDuo PRO."
+            "value" : "Placez votre propre photo derrière les écrans et les commandes, avec une image distincte en portrait et en paysage. Inclus dans Nostalgo PRO."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Metti una tua foto dietro agli schermi e ai comandi, con un'immagine separata per verticale e orizzontale. Incluso in eDuo PRO."
+            "value" : "Metti una tua foto dietro agli schermi e ai comandi, con un'immagine separata per verticale e orizzontale. Incluso in Nostalgo PRO."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "画面とコントローラーの後ろに好きな写真を設定できます。縦向きと横向きで別々の画像を使えます。eDuo PROに含まれます。"
+            "value" : "画面とコントローラーの後ろに好きな写真を設定できます。縦向きと横向きで別々の画像を使えます。Nostalgo PROに含まれます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "화면과 컨트롤 뒤에 원하는 사진을 설정하고, 세로와 가로에 각각 다른 이미지를 사용할 수 있습니다. eDuo PRO에 포함됩니다."
+            "value" : "화면과 컨트롤 뒤에 원하는 사진을 설정하고, 세로와 가로에 각각 다른 이미지를 사용할 수 있습니다. Nostalgo PRO에 포함됩니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Coloque a sua própria fotografia por trás dos ecrãs e dos controlos, com uma imagem diferente para vertical e horizontal. Incluído no eDuo PRO."
+            "value" : "Coloque a sua própria fotografia por trás dos ecrãs e dos controlos, com uma imagem diferente para vertical e horizontal. Incluído no Nostalgo PRO."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поставьте свою фотографию за экранами и элементами управления — с отдельным изображением для вертикальной и горизонтальной ориентации. Входит в eDuo PRO."
+            "value" : "Поставьте свою фотографию за экранами и элементами управления — с отдельным изображением для вертикальной и горизонтальной ориентации. Входит в Nostalgo PRO."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将自己的照片设置在屏幕和操作按键的后方，竖屏和横屏可使用不同的图片。eDuo PRO 已包含此功能。"
+            "value" : "将自己的照片设置在屏幕和操作按键的后方，竖屏和横屏可使用不同的图片。Nostalgo PRO 已包含此功能。"
           }
         }
       }
     },
-    "Sets the tint used for buttons, links and highlights across eDuo." : {
+    "Sets the tint used for buttons, links and highlights across Nostalgo." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Legt die Farbnuance fest, die in eDuo für Schaltflächen, Links und Hervorhebungen verwendet wird."
+            "value" : "Legt die Farbnuance fest, die in Nostalgo für Schaltflächen, Links und Hervorhebungen verwendet wird."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Establece el tono que se utiliza para los botones, los enlaces y los elementos resaltados en todo eDuo."
+            "value" : "Establece el tono que se utiliza para los botones, los enlaces y los elementos resaltados en todo Nostalgo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Définit la teinte utilisée pour les boutons, les liens et les éléments mis en évidence dans eDuo."
+            "value" : "Définit la teinte utilisée pour les boutons, les liens et les éléments mis en évidence dans Nostalgo."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Imposta la tonalità utilizzata per i pulsanti, i link e gli elementi in evidenza in tutto eDuo."
+            "value" : "Imposta la tonalità utilizzata per i pulsanti, i link e gli elementi in evidenza in tutto Nostalgo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo全体で、ボタン、リンク、およびハイライトに使用される色合いを設定します。"
+            "value" : "Nostalgo全体で、ボタン、リンク、およびハイライトに使用される色合いを設定します。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo 전반에 걸쳐 버튼, 링크 및 강조 표시 부분에 사용되는 색조를 설정합니다."
+            "value" : "Nostalgo 전반에 걸쳐 버튼, 링크 및 강조 표시 부분에 사용되는 색조를 설정합니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Define a tonalidade utilizada nos botões, links e destaques em todo o eDuo."
+            "value" : "Define a tonalidade utilizada nos botões, links e destaques em todo o Nostalgo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Устанавливает оттенок, используемый для кнопок, ссылок и выделенных элементов во всем приложении eDuo."
+            "value" : "Устанавливает оттенок, используемый для кнопок, ссылок и выделенных элементов во всем приложении Nostalgo."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "设置 eDuo 中按钮、链接和高亮显示所使用的色调。"
+            "value" : "设置 Nostalgo 中按钮、链接和高亮显示所使用的色调。"
           }
         }
       }
@@ -20611,61 +20611,61 @@
         }
       }
     },
-    "Textures live in Files › eDuo › System › load › textures › %@. Edit them there and start the game again." : {
-      "comment" : "Footer of the texture packs sheet. %@ is the game's ID (16 hex digits). Files, eDuo, System, load, textures are folder names",
+    "Textures live in Files › Nostalgo › System › load › textures › %@. Edit them there and start the game again." : {
+      "comment" : "Footer of the texture packs sheet. %@ is the game's ID (16 hex digits). Files, Nostalgo, System, load, textures are folder names",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Texturen liegen in Dateien › eDuo › System › load › textures › %@. Bearbeite sie dort und starte das Spiel danach neu."
+            "value" : "Texturen liegen in Dateien › Nostalgo › System › load › textures › %@. Bearbeite sie dort und starte das Spiel danach neu."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las texturas están en Archivos › eDuo › System › load › textures › %@. Edítalas ahí y vuelve a iniciar el juego."
+            "value" : "Las texturas están en Archivos › Nostalgo › System › load › textures › %@. Edítalas ahí y vuelve a iniciar el juego."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les textures sont dans Fichiers › eDuo › System › load › textures › %@. Modifie-les là, puis relance le jeu."
+            "value" : "Les textures sont dans Fichiers › Nostalgo › System › load › textures › %@. Modifie-les là, puis relance le jeu."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le texture sono in File › eDuo › System › load › textures › %@. Modificale lì e riavvia il gioco."
+            "value" : "Le texture sono in File › Nostalgo › System › load › textures › %@. Modificale lì e riavvia il gioco."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "テクスチャは「ファイル」› eDuo › System › load › textures › %@ にあります。そこで編集して、ゲームを起動し直してください。"
+            "value" : "テクスチャは「ファイル」› Nostalgo › System › load › textures › %@ にあります。そこで編集して、ゲームを起動し直してください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "텍스처는 파일 › eDuo › System › load › textures › %@ 에 있습니다. 거기서 편집한 다음 게임을 다시 시작하세요."
+            "value" : "텍스처는 파일 › Nostalgo › System › load › textures › %@ 에 있습니다. 거기서 편집한 다음 게임을 다시 시작하세요."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "As texturas ficam em Ficheiros › eDuo › System › load › textures › %@. Edita-as aí e volta a iniciar o jogo."
+            "value" : "As texturas ficam em Ficheiros › Nostalgo › System › load › textures › %@. Edita-as aí e volta a iniciar o jogo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Текстуры лежат в Файлы › eDuo › System › load › textures › %@. Редактируйте их там и запустите игру заново."
+            "value" : "Текстуры лежат в Файлы › Nostalgo › System › load › textures › %@. Редактируйте их там и запустите игру заново."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "纹理位于“文件”› eDuo › System › load › textures › %@。在那里编辑，然后重新启动游戏。"
+            "value" : "纹理位于“文件”› Nostalgo › System › load › textures › %@。在那里编辑，然后重新启动游戏。"
           }
         }
       }
@@ -22075,60 +22075,60 @@
         }
       }
     },
-    "These are the defaults used the next time you open a game that has no layout of its own yet. You can always change the layout in-game from the pause menu or the HUD's layout button — eDuo remembers your choice per game." : {
+    "These are the defaults used the next time you open a game that has no layout of its own yet. You can always change the layout in-game from the pause menu or the HUD's layout button — Nostalgo remembers your choice per game." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dies sind die Standardeinstellungen, die beim nächsten Öffnen eines Spiels verwendet werden, für das noch kein eigenes Layout festgelegt wurde. Du kannst das Layout jederzeit während des Spiels über das Pausenmenü oder die Layout-Schaltfläche im HUD ändern – eDuo speichert deine Auswahl für jedes einzelne Spiel."
+            "value" : "Dies sind die Standardeinstellungen, die beim nächsten Öffnen eines Spiels verwendet werden, für das noch kein eigenes Layout festgelegt wurde. Du kannst das Layout jederzeit während des Spiels über das Pausenmenü oder die Layout-Schaltfläche im HUD ändern – Nostalgo speichert deine Auswahl für jedes einzelne Spiel."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estos son los ajustes predeterminados que se utilizarán la próxima vez que abras un juego que aún no tenga su propia disposición. Siempre puedes cambiar la disposición dentro del juego desde el menú de pausa o con el botón Diseño del HUD; eDuo recuerda tu elección para cada juego."
+            "value" : "Estos son los ajustes predeterminados que se utilizarán la próxima vez que abras un juego que aún no tenga su propia disposición. Siempre puedes cambiar la disposición dentro del juego desde el menú de pausa o con el botón Diseño del HUD; Nostalgo recuerda tu elección para cada juego."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce sont les paramètres par défaut qui seront utilisés la prochaine fois que vous lancerez un jeu qui n'a pas encore sa propre disposition. Vous pouvez à tout moment modifier la disposition en cours de jeu depuis le menu de pause ou via le bouton Disposition du HUD — eDuo mémorise votre choix pour chaque jeu."
+            "value" : "Ce sont les paramètres par défaut qui seront utilisés la prochaine fois que vous lancerez un jeu qui n'a pas encore sa propre disposition. Vous pouvez à tout moment modifier la disposition en cours de jeu depuis le menu de pause ou via le bouton Disposition du HUD — Nostalgo mémorise votre choix pour chaque jeu."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Queste sono le impostazioni predefinite che verranno utilizzate la prossima volta che aprirai un gioco che non dispone ancora di un proprio layout. Puoi sempre modificare il layout durante il gioco dal menu di pausa o dal pulsante “Layout” dell'HUD: eDuo memorizza la tua scelta per ogni singolo gioco."
+            "value" : "Queste sono le impostazioni predefinite che verranno utilizzate la prossima volta che aprirai un gioco che non dispone ancora di un proprio layout. Puoi sempre modificare il layout durante il gioco dal menu di pausa o dal pulsante “Layout” dell'HUD: Nostalgo memorizza la tua scelta per ogni singolo gioco."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "これらは、独自のレイアウトがまだ設定されていないゲームを次に起動した際に使用されるデフォルト設定です。ゲーム内では、いつでもポーズメニューやHUDのレイアウトボタンからレイアウトを変更できます。eDuoはゲームごとに設定を記憶しています。"
+            "value" : "これらは、独自のレイアウトがまだ設定されていないゲームを次に起動した際に使用されるデフォルト設定です。ゲーム内では、いつでもポーズメニューやHUDのレイアウトボタンからレイアウトを変更できます。Nostalgoはゲームごとに設定を記憶しています。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 설정들은 아직 자체 레이아웃이 없는 게임을 다음에 실행할 때 적용되는 기본값입니다. 게임 내 일시 정지 메뉴나 HUD의 레이아웃 버튼을 통해 언제든지 레이아웃을 변경할 수 있으며, eDuo는 게임별로 사용자가 선택한 설정을 기억합니다."
+            "value" : "이 설정들은 아직 자체 레이아웃이 없는 게임을 다음에 실행할 때 적용되는 기본값입니다. 게임 내 일시 정지 메뉴나 HUD의 레이아웃 버튼을 통해 언제든지 레이아웃을 변경할 수 있으며, Nostalgo는 게임별로 사용자가 선택한 설정을 기억합니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estas são as predefinições utilizadas na próxima vez que abrir um jogo que ainda não tenha um layout próprio. Pode sempre alterar o layout durante o jogo a partir do menu de pausa ou do botão de layout do HUD — o eDuo guarda a sua escolha para cada jogo."
+            "value" : "Estas são as predefinições utilizadas na próxima vez que abrir um jogo que ainda não tenha um layout próprio. Pode sempre alterar o layout durante o jogo a partir do menu de pausa ou do botão de layout do HUD — o Nostalgo guarda a sua escolha para cada jogo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эти настройки будут использоваться по умолчанию при следующем запуске игры, для которой ещё не задано собственное расположение экранов. Вы всегда можете изменить расположение прямо в игре через меню паузы или кнопкой «Макет» на экране — eDuo запоминает ваш выбор для каждой игры."
+            "value" : "Эти настройки будут использоваться по умолчанию при следующем запуске игры, для которой ещё не задано собственное расположение экранов. Вы всегда можете изменить расположение прямо в игре через меню паузы или кнопкой «Макет» на экране — Nostalgo запоминает ваш выбор для каждой игры."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这些是你下次打开尚未设置自定义布局的游戏时将采用的默认设置。你随时可以通过暂停菜单或HUD中的布局按钮在游戏中更改布局——eDuo会为每款游戏记住你的选择。"
+            "value" : "这些是你下次打开尚未设置自定义布局的游戏时将采用的默认设置。你随时可以通过暂停菜单或HUD中的布局按钮在游戏中更改布局——Nostalgo会为每款游戏记住你的选择。"
           }
         }
       }
@@ -22249,60 +22249,60 @@
         }
       }
     },
-    "This CodeBreaker/CodeFreak code uses a code type eDuo can't convert to Action Replay." : {
+    "This CodeBreaker/CodeFreak code uses a code type Nostalgo can't convert to Action Replay." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieser CodeBreaker/CodeFreak-Code verwendet einen Codetyp, den eDuo nicht in Action Replay umwandeln kann."
+            "value" : "Dieser CodeBreaker/CodeFreak-Code verwendet einen Codetyp, den Nostalgo nicht in Action Replay umwandeln kann."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este código CodeBreaker/CodeFreak usa un tipo de código que eDuo no puede convertir a Action Replay."
+            "value" : "Este código CodeBreaker/CodeFreak usa un tipo de código que Nostalgo no puede convertir a Action Replay."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce code CodeBreaker/CodeFreak utilise un type de code qu'eDuo ne peut pas convertir en Action Replay."
+            "value" : "Ce code CodeBreaker/CodeFreak utilise un type de code qu'Nostalgo ne peut pas convertir en Action Replay."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Questo codice CodeBreaker/CodeFreak usa un tipo di codice che eDuo non può convertire in Action Replay."
+            "value" : "Questo codice CodeBreaker/CodeFreak usa un tipo di codice che Nostalgo non può convertire in Action Replay."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このCodeBreaker/コードフリークのコードには、eDuoがアクションリプレイに変換できないコードタイプが含まれています。"
+            "value" : "このCodeBreaker/コードフリークのコードには、Nostalgoがアクションリプレイに変換できないコードタイプが含まれています。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 CodeBreaker/CodeFreak 코드에는 eDuo가 Action Replay로 변환할 수 없는 코드 유형이 포함되어 있습니다."
+            "value" : "이 CodeBreaker/CodeFreak 코드에는 Nostalgo가 Action Replay로 변환할 수 없는 코드 유형이 포함되어 있습니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este código CodeBreaker/CodeFreak usa um tipo de código que o eDuo não consegue converter para Action Replay."
+            "value" : "Este código CodeBreaker/CodeFreak usa um tipo de código que o Nostalgo não consegue converter para Action Replay."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В этом коде CodeBreaker/CodeFreak используется тип кода, который eDuo не может преобразовать в Action Replay."
+            "value" : "В этом коде CodeBreaker/CodeFreak используется тип кода, который Nostalgo не может преобразовать в Action Replay."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此 CodeBreaker/CodeFreak 代码使用了 eDuo 无法转换为 Action Replay 的代码类型。"
+            "value" : "此 CodeBreaker/CodeFreak 代码使用了 Nostalgo 无法转换为 Action Replay 的代码类型。"
           }
         }
       }
@@ -23657,61 +23657,61 @@
         }
       }
     },
-    "Unlock eDuo PRO" : {
+    "Unlock Nostalgo PRO" : {
       "comment" : "Purchase CTA button",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO freischalten"
+            "value" : "Nostalgo PRO freischalten"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desbloquear eDuo PRO"
+            "value" : "Desbloquear Nostalgo PRO"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Débloquer eDuo PRO"
+            "value" : "Débloquer Nostalgo PRO"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sblocca eDuo PRO"
+            "value" : "Sblocca Nostalgo PRO"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PROのロックを解除する"
+            "value" : "Nostalgo PROのロックを解除する"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO 잠금 해제"
+            "value" : "Nostalgo PRO 잠금 해제"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desbloquear o eDuo PRO"
+            "value" : "Desbloquear o Nostalgo PRO"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разблокировать eDuo PRO"
+            "value" : "Разблокировать Nostalgo PRO"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "解锁 eDuo PRO"
+            "value" : "解锁 Nostalgo PRO"
           }
         }
       }
@@ -24303,294 +24303,294 @@
         }
       }
     },
-    "Welcome to eDuo" : {
+    "Welcome to Nostalgo" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Willkommen bei eDuo"
+            "value" : "Willkommen bei Nostalgo"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bienvenido a eDuo"
+            "value" : "Bienvenido a Nostalgo"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bienvenue sur eDuo"
+            "value" : "Bienvenue sur Nostalgo"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Benvenuto su eDuo"
+            "value" : "Benvenuto su Nostalgo"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuoへようこそ"
+            "value" : "Nostalgoへようこそ"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo에 오신 것을 환영합니다"
+            "value" : "Nostalgo에 오신 것을 환영합니다"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bem-vindo ao eDuo"
+            "value" : "Bem-vindo ao Nostalgo"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добро пожаловать в eDuo"
+            "value" : "Добро пожаловать в Nostalgo"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "欢迎来到 eDuo"
+            "value" : "欢迎来到 Nostalgo"
           }
         }
       }
     },
-    "Welcome to eDuo PRO!" : {
+    "Welcome to Nostalgo PRO!" : {
       "comment" : "Purchase success title",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Willkommen bei eDuo PRO!"
+            "value" : "Willkommen bei Nostalgo PRO!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¡Bienvenido a eDuo PRO!"
+            "value" : "¡Bienvenido a Nostalgo PRO!"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bienvenue sur eDuo PRO !"
+            "value" : "Bienvenue sur Nostalgo PRO !"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Benvenuto su eDuo PRO!"
+            "value" : "Benvenuto su Nostalgo PRO!"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PROへようこそ！"
+            "value" : "Nostalgo PROへようこそ！"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO에 오신 것을 환영합니다!"
+            "value" : "Nostalgo PRO에 오신 것을 환영합니다!"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bem-vindo ao eDuo PRO!"
+            "value" : "Bem-vindo ao Nostalgo PRO!"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добро пожаловать в eDuo PRO!"
+            "value" : "Добро пожаловать в Nostalgo PRO!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "欢迎使用 eDuo PRO！"
+            "value" : "欢迎使用 Nostalgo PRO！"
           }
         }
       }
     },
-    "What eDuo detects" : {
+    "What Nostalgo detects" : {
       "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Was eDuo erkennt"
+            "value" : "Was Nostalgo erkennt"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Qué detecta eDuo"
+            "value" : "Qué detecta Nostalgo"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce qu'eDuo détecte"
+            "value" : "Ce qu'Nostalgo détecte"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cosa rileva eDuo"
+            "value" : "Cosa rileva Nostalgo"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuoが検出した内容"
+            "value" : "Nostalgoが検出した内容"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo가 감지한 항목"
+            "value" : "Nostalgo가 감지한 항목"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O que o eDuo deteta"
+            "value" : "O que o Nostalgo deteta"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Что видит eDuo"
+            "value" : "Что видит Nostalgo"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo 检测到的内容"
+            "value" : "Nostalgo 检测到的内容"
           }
         }
       }
     },
-    "When on, eDuo saves a snapshot automatically whenever you leave a game or the app goes to the background, and offers to resume from it next time. The save indicator briefly shows \"Auto-saved\" on screen whenever that happens; turn it off to save silently.\n\nThis is separate from a game's own battery save (.sav) — the in-game save system, written when you save inside the game itself, exactly like a real cartridge. Save states are manual snapshots you create anytime from the pause menu and can return to instantly, even mid-level; autosave is just one save state eDuo keeps up to date for you automatically." : {
+    "When on, Nostalgo saves a snapshot automatically whenever you leave a game or the app goes to the background, and offers to resume from it next time. The save indicator briefly shows \"Auto-saved\" on screen whenever that happens; turn it off to save silently.\n\nThis is separate from a game's own battery save (.sav) — the in-game save system, written when you save inside the game itself, exactly like a real cartridge. Save states are manual snapshots you create anytime from the pause menu and can return to instantly, even mid-level; autosave is just one save state Nostalgo keeps up to date for you automatically." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wenn diese Funktion aktiviert ist, speichert eDuo automatisch einen Schnappschuss, sobald du ein Spiel verlässt oder die App in den Hintergrund wechselt, und bietet dir an, das Spiel beim nächsten Mal von diesem Punkt aus fortzusetzen. Die Speicheranzeige zeigt in diesem Fall kurz „Automatisch gespeichert“ auf dem Bildschirm an; deaktiviere die Funktion, um unauffällig zu speichern.\n\nDies ist unabhängig vom Batteriespeicher (.sav) des Spiels – dem spieleigenen Speichersystem, das beim Speichern im Spiel selbst geschrieben wird, genau wie bei einem echten Modul. Spielstände sind manuelle Momentaufnahmen, die du jederzeit über das Pausenmenü erstellen kannst und zu denen du sofort zurückkehren kannst, sogar mitten im Level; die automatische Speicherung ist lediglich ein Spielstand, den eDuo automatisch für dich auf dem neuesten Stand hält."
+            "value" : "Wenn diese Funktion aktiviert ist, speichert Nostalgo automatisch einen Schnappschuss, sobald du ein Spiel verlässt oder die App in den Hintergrund wechselt, und bietet dir an, das Spiel beim nächsten Mal von diesem Punkt aus fortzusetzen. Die Speicheranzeige zeigt in diesem Fall kurz „Automatisch gespeichert“ auf dem Bildschirm an; deaktiviere die Funktion, um unauffällig zu speichern.\n\nDies ist unabhängig vom Batteriespeicher (.sav) des Spiels – dem spieleigenen Speichersystem, das beim Speichern im Spiel selbst geschrieben wird, genau wie bei einem echten Modul. Spielstände sind manuelle Momentaufnahmen, die du jederzeit über das Pausenmenü erstellen kannst und zu denen du sofort zurückkehren kannst, sogar mitten im Level; die automatische Speicherung ist lediglich ein Spielstand, den Nostalgo automatisch für dich auf dem neuesten Stand hält."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cuando está activado, eDuo guarda automáticamente una instantánea cada vez que sales de un juego o la aplicación pasa a segundo plano, y te ofrece la opción de reanudar desde ese punto la próxima vez. El indicador de guardado muestra brevemente «Guardado automáticamente» en pantalla cada vez que esto ocurre; desactívalo para guardar de forma silenciosa.\n\nEsto es independiente del archivo de guardado del juego (.sav), es decir, el sistema de guardado integrado en el juego, que se graba cuando guardas desde dentro del propio juego, exactamente igual que en un cartucho real. Los estados guardados son instantáneas manuales que puedes crear en cualquier momento desde el menú de pausa y a las que puedes volver al instante, incluso en mitad de un nivel; el guardado automático es simplemente un estado guardado que eDuo mantiene actualizado automáticamente por ti."
+            "value" : "Cuando está activado, Nostalgo guarda automáticamente una instantánea cada vez que sales de un juego o la aplicación pasa a segundo plano, y te ofrece la opción de reanudar desde ese punto la próxima vez. El indicador de guardado muestra brevemente «Guardado automáticamente» en pantalla cada vez que esto ocurre; desactívalo para guardar de forma silenciosa.\n\nEsto es independiente del archivo de guardado del juego (.sav), es decir, el sistema de guardado integrado en el juego, que se graba cuando guardas desde dentro del propio juego, exactamente igual que en un cartucho real. Los estados guardados son instantáneas manuales que puedes crear en cualquier momento desde el menú de pausa y a las que puedes volver al instante, incluso en mitad de un nivel; el guardado automático es simplemente un estado guardado que Nostalgo mantiene actualizado automáticamente por ti."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lorsqu'il est activé, eDuo enregistre automatiquement un instantané chaque fois que vous quittez un jeu ou que l'application passe en arrière-plan, et vous propose de reprendre à partir de cet instantané la prochaine fois. L'indicateur de sauvegarde affiche brièvement « Enregistré automatiquement » à l'écran chaque fois que cela se produit ; désactivez-le pour sauvegarder en silence.\n\nCette fonctionnalité est distincte de la sauvegarde sur batterie (.sav) propre au jeu — le système de sauvegarde intégré au jeu, qui s'enregistre lorsque vous sauvegardez depuis le jeu lui-même, exactement comme sur une vraie cartouche. Les états de sauvegarde sont des instantanés manuels que vous créez à tout moment depuis le menu de pause et auxquels vous pouvez revenir instantanément, même en cours de niveau ; la sauvegarde automatique n’est qu’un état de sauvegarde parmi d’autres qu’eDuo met à jour automatiquement pour vous."
+            "value" : "Lorsqu'il est activé, Nostalgo enregistre automatiquement un instantané chaque fois que vous quittez un jeu ou que l'application passe en arrière-plan, et vous propose de reprendre à partir de cet instantané la prochaine fois. L'indicateur de sauvegarde affiche brièvement « Enregistré automatiquement » à l'écran chaque fois que cela se produit ; désactivez-le pour sauvegarder en silence.\n\nCette fonctionnalité est distincte de la sauvegarde sur batterie (.sav) propre au jeu — le système de sauvegarde intégré au jeu, qui s'enregistre lorsque vous sauvegardez depuis le jeu lui-même, exactement comme sur une vraie cartouche. Les états de sauvegarde sont des instantanés manuels que vous créez à tout moment depuis le menu de pause et auxquels vous pouvez revenir instantanément, même en cours de niveau ; la sauvegarde automatique n’est qu’un état de sauvegarde parmi d’autres qu’Nostalgo met à jour automatiquement pour vous."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando è attivo, eDuo salva automaticamente un'istantanea ogni volta che esci da un gioco o l'app passa in secondo piano, e ti propone di riprendere da lì la prossima volta. L'indicatore di salvataggio mostra brevemente la scritta “Salvataggio automatico” sullo schermo ogni volta che ciò accade; disattivalo per salvare in modo silenzioso.\n\nQuesto è distinto dal salvataggio su batteria (.sav) proprio del gioco — il sistema di salvataggio integrato nel gioco, che viene scritto quando salvi all'interno del gioco stesso, esattamente come su una vera cartuccia. Gli stati di salvataggio sono istantanee manuali che puoi creare in qualsiasi momento dal menu di pausa e a cui puoi tornare all'istante, anche nel bel mezzo di un livello; il salvataggio automatico è semplicemente uno stato di salvataggio che eDuo mantiene aggiornato automaticamente per te."
+            "value" : "Quando è attivo, Nostalgo salva automaticamente un'istantanea ogni volta che esci da un gioco o l'app passa in secondo piano, e ti propone di riprendere da lì la prossima volta. L'indicatore di salvataggio mostra brevemente la scritta “Salvataggio automatico” sullo schermo ogni volta che ciò accade; disattivalo per salvare in modo silenzioso.\n\nQuesto è distinto dal salvataggio su batteria (.sav) proprio del gioco — il sistema di salvataggio integrato nel gioco, che viene scritto quando salvi all'interno del gioco stesso, esattamente come su una vera cartuccia. Gli stati di salvataggio sono istantanee manuali che puoi creare in qualsiasi momento dal menu di pausa e a cui puoi tornare all'istante, anche nel bel mezzo di un livello; il salvataggio automatico è semplicemente uno stato di salvataggio che Nostalgo mantiene aggiornato automaticamente per te."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この機能がオンになっていると、eDuoはゲームを終了したりアプリがバックグラウンドに移行したりするたびに自動的にスナップショットを保存し、次回その時点から再開するよう提案します。その際、画面に「自動セーブしました」という表示が一時的に表示されます。保存を通知せずに実行したい場合は、この機能をオフにしてください。\n\nこれは、ゲーム独自のバッテリーセーブ（.sav）とは別物です。バッテリーセーブとは、ゲーム内でセーブ操作を行った際に記録される、本物のカートリッジと全く同じ仕組みのセーブシステムのことです。セーブステートは、ポーズメニューからいつでも手動で作成できるスナップショットであり、ステージの途中であっても即座にその状態に戻ることができます。自動セーブは、eDuoが自動的に最新の状態に保ってくれるセーブステートの一つに過ぎません。"
+            "value" : "この機能がオンになっていると、Nostalgoはゲームを終了したりアプリがバックグラウンドに移行したりするたびに自動的にスナップショットを保存し、次回その時点から再開するよう提案します。その際、画面に「自動セーブしました」という表示が一時的に表示されます。保存を通知せずに実行したい場合は、この機能をオフにしてください。\n\nこれは、ゲーム独自のバッテリーセーブ（.sav）とは別物です。バッテリーセーブとは、ゲーム内でセーブ操作を行った際に記録される、本物のカートリッジと全く同じ仕組みのセーブシステムのことです。セーブステートは、ポーズメニューからいつでも手動で作成できるスナップショットであり、ステージの途中であっても即座にその状態に戻ることができます。自動セーブは、Nostalgoが自動的に最新の状態に保ってくれるセーブステートの一つに過ぎません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 기능이 켜져 있으면, 게임을 종료하거나 앱이 백그라운드로 이동할 때마다 eDuo가 자동으로 스냅샷을 저장하며, 다음에 해당 지점부터 게임을 재개할 수 있도록 제안합니다. 이러한 상황이 발생할 때마다 화면에 잠시 “자동 저장됨”이라는 저장 표시가 나타납니다. 조용히 저장하려면 이 기능을 끄세요.\n\n이는 게임 자체의 배터리 저장(.sav) 기능과는 별개입니다. 배터리 저장 기능은 실제 카트리지와 똑같이 게임 내에서 직접 저장할 때 생성되는 게임 내 저장 시스템입니다. 세이브 스테이트는 일시 정지 메뉴에서 언제든지 직접 생성할 수 있는 수동 스냅샷으로, 레벨 도중이라도 즉시 해당 지점으로 돌아갈 수 있습니다. 자동 저장은 eDuo가 사용자를 위해 자동으로 최신 상태로 유지해 주는 하나의 세이브 스테이트일 뿐입니다."
+            "value" : "이 기능이 켜져 있으면, 게임을 종료하거나 앱이 백그라운드로 이동할 때마다 Nostalgo가 자동으로 스냅샷을 저장하며, 다음에 해당 지점부터 게임을 재개할 수 있도록 제안합니다. 이러한 상황이 발생할 때마다 화면에 잠시 “자동 저장됨”이라는 저장 표시가 나타납니다. 조용히 저장하려면 이 기능을 끄세요.\n\n이는 게임 자체의 배터리 저장(.sav) 기능과는 별개입니다. 배터리 저장 기능은 실제 카트리지와 똑같이 게임 내에서 직접 저장할 때 생성되는 게임 내 저장 시스템입니다. 세이브 스테이트는 일시 정지 메뉴에서 언제든지 직접 생성할 수 있는 수동 스냅샷으로, 레벨 도중이라도 즉시 해당 지점으로 돌아갈 수 있습니다. 자동 저장은 Nostalgo가 사용자를 위해 자동으로 최신 상태로 유지해 주는 하나의 세이브 스테이트일 뿐입니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando está ativado, o eDuo guarda automaticamente um instantâneo sempre que sair de um jogo ou a aplicação passar para segundo plano, e oferece a possibilidade de retomar a partir desse ponto na próxima vez. O indicador de gravação mostra brevemente «Guardado automaticamente» no ecrã sempre que isso acontece; desative-o para guardar em silêncio.\n\nIsto é diferente do próprio ficheiro de gravação do jogo (.sav) — o sistema de gravação do jogo, que é gravado quando guarda dentro do próprio jogo, exatamente como num cartucho real. Os estados guardados são instantâneos manuais que cria a qualquer momento a partir do menu de pausa e aos quais pode regressar instantaneamente, mesmo a meio de um nível; a gravação automática é apenas um estado guardado que o eDuo mantém atualizado automaticamente por si."
+            "value" : "Quando está ativado, o Nostalgo guarda automaticamente um instantâneo sempre que sair de um jogo ou a aplicação passar para segundo plano, e oferece a possibilidade de retomar a partir desse ponto na próxima vez. O indicador de gravação mostra brevemente «Guardado automaticamente» no ecrã sempre que isso acontece; desative-o para guardar em silêncio.\n\nIsto é diferente do próprio ficheiro de gravação do jogo (.sav) — o sistema de gravação do jogo, que é gravado quando guarda dentro do próprio jogo, exatamente como num cartucho real. Os estados guardados são instantâneos manuais que cria a qualquer momento a partir do menu de pausa e aos quais pode regressar instantaneamente, mesmo a meio de um nível; a gravação automática é apenas um estado guardado que o Nostalgo mantém atualizado automaticamente por si."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Когда функция включена, eDuo автоматически сохраняет моментальный снимок при выходе из игры или переходе приложения в фоновый режим и предлагает возобновить игру с этого момента в следующий раз. При каждом таком событии на экране на короткое время появляется надпись «Сохранено автоматически»; отключите эту функцию, чтобы сохранение происходило незаметно.\n\nЭто отличается от собственного файла сохранения игры (.sav) — встроенной системы сохранения, которая записывается при сохранении непосредственно в самой игре, точно так же, как на настоящем картридже. Сохранённые состояния — это ручные снимки, которые вы можете создавать в любое время из меню паузы и к которым можно мгновенно вернуться даже посреди уровня; автосохранение — это всего лишь одно из сохранённых состояний, которое eDuo автоматически обновляет для вас."
+            "value" : "Когда функция включена, Nostalgo автоматически сохраняет моментальный снимок при выходе из игры или переходе приложения в фоновый режим и предлагает возобновить игру с этого момента в следующий раз. При каждом таком событии на экране на короткое время появляется надпись «Сохранено автоматически»; отключите эту функцию, чтобы сохранение происходило незаметно.\n\nЭто отличается от собственного файла сохранения игры (.sav) — встроенной системы сохранения, которая записывается при сохранении непосредственно в самой игре, точно так же, как на настоящем картридже. Сохранённые состояния — это ручные снимки, которые вы можете создавать в любое время из меню паузы и к которым можно мгновенно вернуться даже посреди уровня; автосохранение — это всего лишь одно из сохранённых состояний, которое Nostalgo автоматически обновляет для вас."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "启用该功能后，每当你退出游戏或应用进入后台时，eDuo 会自动保存一个快照，并会在下次使用时提示你从中继续。每次发生这种情况时，屏幕上都会短暂显示“已自动存档”的提示；若需静默保存，请关闭此功能。\n\n这与游戏自身的电池存档（.sav）不同——后者是游戏内的存档系统，当你在游戏内进行保存时生成，与真实的卡带完全相同。保存状态是你随时可通过暂停菜单手动创建的快照，即使在关卡进行中也能立即返回；而自动存档只是 eDuo 为你自动保持最新状态的一个保存状态。"
+            "value" : "启用该功能后，每当你退出游戏或应用进入后台时，Nostalgo 会自动保存一个快照，并会在下次使用时提示你从中继续。每次发生这种情况时，屏幕上都会短暂显示“已自动存档”的提示；若需静默保存，请关闭此功能。\n\n这与游戏自身的电池存档（.sav）不同——后者是游戏内的存档系统，当你在游戏内进行保存时生成，与真实的卡带完全相同。保存状态是你随时可通过暂停菜单手动创建的快照，即使在关卡进行中也能立即返回；而自动存档只是 Nostalgo 为你自动保持最新状态的一个保存状态。"
           }
         }
       }
     },
-    "When on, eDuo silences itself while music or another app's audio is playing, instead of mixing with it. Takes effect immediately, even in an open game. Yields to the microphone whenever a game is actively listening." : {
+    "When on, Nostalgo silences itself while music or another app's audio is playing, instead of mixing with it. Takes effect immediately, even in an open game. Yields to the microphone whenever a game is actively listening." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wenn eDuo aktiviert ist, schaltet es sich stumm, sobald Musik oder der Ton einer anderen App abgespielt wird, anstatt sich damit zu vermischen. Dies tritt sofort in Kraft, auch in einem laufenden Spiel. Es lässt dem Mikrofon den Vortritt, sobald ein Spiel aktiv zuhört."
+            "value" : "Wenn Nostalgo aktiviert ist, schaltet es sich stumm, sobald Musik oder der Ton einer anderen App abgespielt wird, anstatt sich damit zu vermischen. Dies tritt sofort in Kraft, auch in einem laufenden Spiel. Es lässt dem Mikrofon den Vortritt, sobald ein Spiel aktiv zuhört."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cuando está activado, eDuo se silencia mientras se reproduce música o el audio de otra aplicación, en lugar de mezclarse con él. El efecto es inmediato, incluso en un juego en curso. Da prioridad al micrófono siempre que un juego esté escuchando activamente."
+            "value" : "Cuando está activado, Nostalgo se silencia mientras se reproduce música o el audio de otra aplicación, en lugar de mezclarse con él. El efecto es inmediato, incluso en un juego en curso. Da prioridad al micrófono siempre que un juego esté escuchando activamente."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lorsqu'il est activé, eDuo se met en sourdine pendant la lecture de musique ou du son d'une autre application, au lieu de se superposer à celui-ci. Cette fonction prend effet immédiatement, même dans un jeu en cours. Elle cède la place au microphone dès qu'un jeu est en mode d'écoute active."
+            "value" : "Lorsqu'il est activé, Nostalgo se met en sourdine pendant la lecture de musique ou du son d'une autre application, au lieu de se superposer à celui-ci. Cette fonction prend effet immédiatement, même dans un jeu en cours. Elle cède la place au microphone dès qu'un jeu est en mode d'écoute active."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando è attivo, eDuo disattiva il proprio audio durante la riproduzione di musica o dell'audio di un'altra app, invece di sovrapporsi ad esso. L'effetto è immediato, anche durante una partita in corso. Cede il posto al microfono ogni volta che un gioco è in fase di ascolto attivo."
+            "value" : "Quando è attivo, Nostalgo disattiva il proprio audio durante la riproduzione di musica o dell'audio di un'altra app, invece di sovrapporsi ad esso. L'effetto è immediato, anche durante una partita in corso. Cede il posto al microfono ogni volta che un gioco è in fase di ascolto attivo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuoをオンにすると、音楽や他のアプリの音が再生されている間は、その音と混ざることなく、eDuoの音は自動的にミュートされます。この機能は、ゲームを起動中の場合でも即座に有効になります。ゲームがマイクからの音声をアクティブに受信している間は、マイク音声が優先されます。"
+            "value" : "Nostalgoをオンにすると、音楽や他のアプリの音が再生されている間は、その音と混ざることなく、Nostalgoの音は自動的にミュートされます。この機能は、ゲームを起動中の場合でも即座に有効になります。ゲームがマイクからの音声をアクティブに受信している間は、マイク音声が優先されます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo가 켜져 있을 때, 음악이나 다른 앱의 오디오가 재생 중이면 소리가 섞이지 않고 자동으로 음소거됩니다. 실행 중인 게임 중에도 즉시 적용됩니다. 게임이 마이크 소리를 수신 중일 때는 마이크 소리가 우선적으로 재생됩니다."
+            "value" : "Nostalgo가 켜져 있을 때, 음악이나 다른 앱의 오디오가 재생 중이면 소리가 섞이지 않고 자동으로 음소거됩니다. 실행 중인 게임 중에도 즉시 적용됩니다. 게임이 마이크 소리를 수신 중일 때는 마이크 소리가 우선적으로 재생됩니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando está ativado, o eDuo silencia-se enquanto está a ser reproduzida música ou o áudio de outra aplicação, em vez de se misturar com o som. O efeito é imediato, mesmo num jogo em execução. Cede prioridade ao microfone sempre que um jogo estiver a captar som ativamente."
+            "value" : "Quando está ativado, o Nostalgo silencia-se enquanto está a ser reproduzida música ou o áudio de outra aplicação, em vez de se misturar com o som. O efeito é imediato, mesmo num jogo em execução. Cede prioridade ao microfone sempre que um jogo estiver a captar som ativamente."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Когда функция включена, eDuo отключает свой звук во время воспроизведения музыки или звука из другого приложения, вместо того чтобы смешиваться с ним. Эффект вступает в силу немедленно, даже в запущенной игре. Функция уступает приоритет микрофону всякий раз, когда игра активно прослушивает звук."
+            "value" : "Когда функция включена, Nostalgo отключает свой звук во время воспроизведения музыки или звука из другого приложения, вместо того чтобы смешиваться с ним. Эффект вступает в силу немедленно, даже в запущенной игре. Функция уступает приоритет микрофону всякий раз, когда игра активно прослушивает звук."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "启用后，当音乐或其他应用的音频正在播放时，eDuo会自动静音，而非与之混合播放。该功能立即生效，即使在游戏运行过程中也是如此。当游戏处于主动监听状态时，eDuo会优先让麦克风工作。"
+            "value" : "启用后，当音乐或其他应用的音频正在播放时，Nostalgo会自动静音，而非与之混合播放。该功能立即生效，即使在游戏运行过程中也是如此。当游戏处于主动监听状态时，Nostalgo会优先让麦克风工作。"
           }
         }
       }
@@ -24653,60 +24653,60 @@
         }
       }
     },
-    "While iOS Low Power Mode is on, eDuo caps emulation speed at 1x — even if Fast Forward is held — and lowers the screen's refresh rate. The emulated console itself isn't slowed down or paused." : {
+    "While iOS Low Power Mode is on, Nostalgo caps emulation speed at 1x — even if Fast Forward is held — and lowers the screen's refresh rate. The emulated console itself isn't slowed down or paused." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Solange der iOS-Energiesparmodus aktiviert ist, begrenzt eDuo die Emulationsgeschwindigkeit auf 1x – auch wenn die Schnellvorlauf-Taste gedrückt gehalten wird – und senkt die Bildwiederholfrequenz des Bildschirms. Die emulierte Konsole selbst wird dabei weder verlangsamt noch angehalten."
+            "value" : "Solange der iOS-Energiesparmodus aktiviert ist, begrenzt Nostalgo die Emulationsgeschwindigkeit auf 1x – auch wenn die Schnellvorlauf-Taste gedrückt gehalten wird – und senkt die Bildwiederholfrequenz des Bildschirms. Die emulierte Konsole selbst wird dabei weder verlangsamt noch angehalten."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mientras el modo de bajo consumo de iOS está activado, eDuo limita la velocidad de emulación a 1x —incluso si se mantiene pulsado el botón de avance rápido— y reduce la frecuencia de actualización de la pantalla. La consola emulada en sí no se ralentiza ni se pausa."
+            "value" : "Mientras el modo de bajo consumo de iOS está activado, Nostalgo limita la velocidad de emulación a 1x —incluso si se mantiene pulsado el botón de avance rápido— y reduce la frecuencia de actualización de la pantalla. La consola emulada en sí no se ralentiza ni se pausa."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lorsque le mode Économie d'énergie d'iOS est activé, eDuo limite la vitesse d'émulation à 1x — même si l'on maintient la touche « Avance rapide » enfoncée — et réduit la fréquence de rafraîchissement de l'écran. La console émulée elle-même n'est ni ralentie ni mise en pause."
+            "value" : "Lorsque le mode Économie d'énergie d'iOS est activé, Nostalgo limite la vitesse d'émulation à 1x — même si l'on maintient la touche « Avance rapide » enfoncée — et réduit la fréquence de rafraîchissement de l'écran. La console émulée elle-même n'est ni ralentie ni mise en pause."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando la modalità Risparmio energetico di iOS è attiva, eDuo limita la velocità di emulazione a 1x — anche se tieni premuto il pulsante di avanzamento rapido — e riduce la frequenza di aggiornamento dello schermo. La console emulata non subisce rallentamenti né viene messa in pausa."
+            "value" : "Quando la modalità Risparmio energetico di iOS è attiva, Nostalgo limita la velocità di emulazione a 1x — anche se tieni premuto il pulsante di avanzamento rapido — e riduce la frequenza di aggiornamento dello schermo. La console emulata non subisce rallentamenti né viene messa in pausa."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOSの低電力モードがオンになっている間、eDuoはエミュレーション速度を1xに制限します（「早送り」ボタンを長押ししている場合でも同様です）。また、画面のリフレッシュレートも低下します。ただし、エミュレートされているゲーム機自体の動作が遅くなったり、一時停止したりすることはありません。"
+            "value" : "iOSの低電力モードがオンになっている間、Nostalgoはエミュレーション速度を1xに制限します（「早送り」ボタンを長押ししている場合でも同様です）。また、画面のリフレッシュレートも低下します。ただし、エミュレートされているゲーム機自体の動作が遅くなったり、一時停止したりすることはありません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS 저전력 모드가 켜져 있는 동안, eDuo는 ‘빨리 감기’ 버튼을 길게 누르는 경우에도 에뮬레이션 속도를 1x로 제한하며 화면의 주사율을 낮춥니다. 에뮬레이션되는 콘솔 자체의 속도가 느려지거나 일시 정지되지는 않습니다."
+            "value" : "iOS 저전력 모드가 켜져 있는 동안, Nostalgo는 ‘빨리 감기’ 버튼을 길게 누르는 경우에도 에뮬레이션 속도를 1x로 제한하며 화면의 주사율을 낮춥니다. 에뮬레이션되는 콘솔 자체의 속도가 느려지거나 일시 정지되지는 않습니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enquanto o modo de baixo consumo do iOS estiver ativado, o eDuo limita a velocidade de emulação a 1x — mesmo que se mantenha premido o botão de avanço rápido — e reduz a taxa de atualização do ecrã. A própria consola emulada não fica mais lenta nem é pausada."
+            "value" : "Enquanto o modo de baixo consumo do iOS estiver ativado, o Nostalgo limita a velocidade de emulação a 1x — mesmo que se mantenha premido o botão de avanço rápido — e reduz a taxa de atualização do ecrã. A própria consola emulada não fica mais lenta nem é pausada."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Когда в iOS включен режим энергосбережения, eDuo ограничивает скорость эмуляции до 1x — даже при удерживании кнопки «Ускорение» — и снижает частоту обновления экрана. Сама эмулируемая консоль при этом не замедляется и не приостанавливается."
+            "value" : "Когда в iOS включен режим энергосбережения, Nostalgo ограничивает скорость эмуляции до 1x — даже при удерживании кнопки «Ускорение» — и снижает частоту обновления экрана. Сама эмулируемая консоль при этом не замедляется и не приостанавливается."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "当 iOS 低电量模式开启时，eDuo 会将模拟速度限制在 1x —— 即使长按“快进”按钮也是如此 —— 并降低屏幕刷新率。被模拟的游戏机本身并不会因此变慢或暂停。"
+            "value" : "当 iOS 低电量模式开启时，Nostalgo 会将模拟速度限制在 1x —— 即使长按“快进”按钮也是如此 —— 并降低屏幕刷新率。被模拟的游戏机本身并不会因此变慢或暂停。"
           }
         }
       }
@@ -25179,584 +25179,584 @@
         }
       }
     },
-    "eDuo" : {
+    "Nostalgo" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo"
+            "value" : "Nostalgo"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo"
+            "value" : "Nostalgo"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo"
+            "value" : "Nostalgo"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo"
+            "value" : "Nostalgo"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo"
+            "value" : "Nostalgo"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo"
+            "value" : "Nostalgo"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo"
+            "value" : "Nostalgo"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo"
+            "value" : "Nostalgo"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo"
+            "value" : "Nostalgo"
           }
         }
       }
     },
-    "eDuo PRO" : {
+    "Nostalgo PRO" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO"
+            "value" : "Nostalgo PRO"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO"
+            "value" : "Nostalgo PRO"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO"
+            "value" : "Nostalgo PRO"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO"
+            "value" : "Nostalgo PRO"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO"
+            "value" : "Nostalgo PRO"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO"
+            "value" : "Nostalgo PRO"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO"
+            "value" : "Nostalgo PRO"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO"
+            "value" : "Nostalgo PRO"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO"
+            "value" : "Nostalgo PRO"
           }
         }
       }
     },
-    "eDuo PRO Active" : {
+    "Nostalgo PRO Active" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO aktiv"
+            "value" : "Nostalgo PRO aktiv"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO activo"
+            "value" : "Nostalgo PRO activo"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO actif"
+            "value" : "Nostalgo PRO actif"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO attivo"
+            "value" : "Nostalgo PRO attivo"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PROが有効"
+            "value" : "Nostalgo PROが有効"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO 활성화됨"
+            "value" : "Nostalgo PRO 활성화됨"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO ativo"
+            "value" : "Nostalgo PRO ativo"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO активен"
+            "value" : "Nostalgo PRO активен"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO已激活"
+            "value" : "Nostalgo PRO已激活"
           }
         }
       }
     },
-    "eDuo PRO has been restored. Enjoy!" : {
+    "Nostalgo PRO has been restored. Enjoy!" : {
       "comment" : "Restore success message",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO wurde wiederhergestellt. Viel Spaß!"
+            "value" : "Nostalgo PRO wurde wiederhergestellt. Viel Spaß!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO ya está restaurado. ¡Disfrútalo!"
+            "value" : "Nostalgo PRO ya está restaurado. ¡Disfrútalo!"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO a été restauré. Profitez-en bien !"
+            "value" : "Nostalgo PRO a été restauré. Profitez-en bien !"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO è stato ripristinato. Buon divertimento!"
+            "value" : "Nostalgo PRO è stato ripristinato. Buon divertimento!"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PROを復元しました。お楽しみください！"
+            "value" : "Nostalgo PROを復元しました。お楽しみください！"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO가 복원되었습니다. 즐겁게 이용하세요!"
+            "value" : "Nostalgo PRO가 복원되었습니다. 즐겁게 이용하세요!"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O eDuo PRO foi restaurado. Divirta-se!"
+            "value" : "O Nostalgo PRO foi restaurado. Divirta-se!"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO восстановлен. Приятного пользования!"
+            "value" : "Nostalgo PRO восстановлен. Приятного пользования!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo PRO 已恢复。尽情享受吧！"
+            "value" : "Nostalgo PRO 已恢复。尽情享受吧！"
           }
         }
       }
     },
-    "eDuo and the melonDS core it uses are both released under these terms." : {
+    "Nostalgo and the melonDS core it uses are both released under these terms." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo und der verwendete melonDS-Kern stehen beide unter diesen Bedingungen."
+            "value" : "Nostalgo und der verwendete melonDS-Kern stehen beide unter diesen Bedingungen."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tanto eDuo como el núcleo melonDS que utiliza se publican bajo estos términos."
+            "value" : "Tanto Nostalgo como el núcleo melonDS que utiliza se publican bajo estos términos."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo et le cœur melonDS qu'il utilise sont tous deux distribués selon ces conditions."
+            "value" : "Nostalgo et le cœur melonDS qu'il utilise sont tous deux distribués selon ces conditions."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo e il core melonDS che utilizza sono entrambi distribuiti secondo questi termini."
+            "value" : "Nostalgo e il core melonDS che utilizza sono entrambi distribuiti secondo questi termini."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo と、使用している melonDS コアは、どちらもこの条件のもとで公開されています。"
+            "value" : "Nostalgo と、使用している melonDS コアは、どちらもこの条件のもとで公開されています。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo와 eDuo가 사용하는 melonDS 코어 모두 이 조건에 따라 배포됩니다."
+            "value" : "Nostalgo와 Nostalgo가 사용하는 melonDS 코어 모두 이 조건에 따라 배포됩니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O eDuo e o núcleo melonDS que utiliza são ambos disponibilizados sob estes termos."
+            "value" : "O Nostalgo e o núcleo melonDS que utiliza são ambos disponibilizados sob estes termos."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo и используемое им ядро melonDS распространяются на этих условиях."
+            "value" : "Nostalgo и используемое им ядро melonDS распространяются на этих условиях."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo 及其使用的 melonDS 核心均以这些条款发布。"
+            "value" : "Nostalgo 及其使用的 melonDS 核心均以这些条款发布。"
           }
         }
       }
     },
-    "eDuo is open-source software licensed under the GNU General Public License v3 (GPLv3). It is powered by the melonDS emulation core, © Arisotura and the melonDS team, also GPLv3. eDuo is not affiliated with or endorsed by the melonDS team or by any console manufacturer." : {
+    "Nostalgo is open-source software licensed under the GNU General Public License v3 (GPLv3). It is powered by the melonDS emulation core, © Arisotura and the melonDS team, also GPLv3. Nostalgo is not affiliated with or endorsed by the melonDS team or by any console manufacturer." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo ist Open-Source-Software unter der GNU General Public License v3 (GPLv3). Es basiert auf dem melonDS-Emulationskern, © Arisotura und das melonDS-Team, ebenfalls GPLv3. eDuo ist weder mit dem melonDS-Team noch mit einem Konsolenhersteller verbunden oder von ihnen unterstützt."
+            "value" : "Nostalgo ist Open-Source-Software unter der GNU General Public License v3 (GPLv3). Es basiert auf dem melonDS-Emulationskern, © Arisotura und das melonDS-Team, ebenfalls GPLv3. Nostalgo ist weder mit dem melonDS-Team noch mit einem Konsolenhersteller verbunden oder von ihnen unterstützt."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo es software de código abierto bajo la licencia GNU General Public License v3 (GPLv3). Funciona con el núcleo de emulación melonDS, © Arisotura y el equipo de melonDS, también GPLv3. eDuo no está afiliado ni respaldado por el equipo de melonDS ni por ningún fabricante de consolas."
+            "value" : "Nostalgo es software de código abierto bajo la licencia GNU General Public License v3 (GPLv3). Funciona con el núcleo de emulación melonDS, © Arisotura y el equipo de melonDS, también GPLv3. Nostalgo no está afiliado ni respaldado por el equipo de melonDS ni por ningún fabricante de consolas."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo est un logiciel open source sous licence GNU General Public License v3 (GPLv3). Il repose sur le cœur d'émulation melonDS, © Arisotura et l'équipe melonDS, également GPLv3. eDuo n'est ni affilié ni approuvé par l'équipe melonDS ou par un quelconque fabricant de consoles."
+            "value" : "Nostalgo est un logiciel open source sous licence GNU General Public License v3 (GPLv3). Il repose sur le cœur d'émulation melonDS, © Arisotura et l'équipe melonDS, également GPLv3. Nostalgo n'est ni affilié ni approuvé par l'équipe melonDS ou par un quelconque fabricant de consoles."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo è software open source con licenza GNU General Public License v3 (GPLv3). Si basa sul core di emulazione melonDS, © Arisotura e il team melonDS, anch'esso GPLv3. eDuo non è affiliato né approvato dal team melonDS o da alcun produttore di console."
+            "value" : "Nostalgo è software open source con licenza GNU General Public License v3 (GPLv3). Si basa sul core di emulazione melonDS, © Arisotura e il team melonDS, anch'esso GPLv3. Nostalgo non è affiliato né approvato dal team melonDS o da alcun produttore di console."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo は GNU General Public License v3（GPLv3）のオープンソースソフトウェアです。エミュレーションコアには melonDS（© Arisotura および melonDS チーム、同じく GPLv3）を使用しています。eDuo は melonDS チームおよびゲーム機メーカーとは無関係です。"
+            "value" : "Nostalgo は GNU General Public License v3（GPLv3）のオープンソースソフトウェアです。エミュレーションコアには melonDS（© Arisotura および melonDS チーム、同じく GPLv3）を使用しています。Nostalgo は melonDS チームおよびゲーム機メーカーとは無関係です。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo는 GNU General Public License v3(GPLv3) 오픈 소스 소프트웨어입니다. 에뮬레이션 코어로 melonDS(© Arisotura 및 melonDS 팀, 역시 GPLv3)를 사용합니다. eDuo는 melonDS 팀 또는 게임 콘솔 제조사와 무관합니다."
+            "value" : "Nostalgo는 GNU General Public License v3(GPLv3) 오픈 소스 소프트웨어입니다. 에뮬레이션 코어로 melonDS(© Arisotura 및 melonDS 팀, 역시 GPLv3)를 사용합니다. Nostalgo는 melonDS 팀 또는 게임 콘솔 제조사와 무관합니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O eDuo é software de código aberto sob a licença GNU General Public License v3 (GPLv3). Usa o núcleo de emulação melonDS, © Arisotura e a equipa melonDS, também GPLv3. O eDuo não é afiliado nem aprovado pela equipa melonDS nem por qualquer fabricante de consolas."
+            "value" : "O Nostalgo é software de código aberto sob a licença GNU General Public License v3 (GPLv3). Usa o núcleo de emulação melonDS, © Arisotura e a equipa melonDS, também GPLv3. O Nostalgo não é afiliado nem aprovado pela equipa melonDS nem por qualquer fabricante de consolas."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo — программное обеспечение с открытым кодом под лицензией GNU General Public License v3 (GPLv3). Использует ядро эмуляции melonDS, © Arisotura и команда melonDS, также GPLv3. eDuo не связан с командой melonDS или каким-либо производителем консолей и не одобрен ими."
+            "value" : "Nostalgo — программное обеспечение с открытым кодом под лицензией GNU General Public License v3 (GPLv3). Использует ядро эмуляции melonDS, © Arisotura и команда melonDS, также GPLv3. Nostalgo не связан с командой melonDS или каким-либо производителем консолей и не одобрен ими."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo 是基于 GNU 通用公共许可证 v3（GPLv3）的开源软件。其模拟核心为 melonDS（© Arisotura 及 melonDS 团队，同为 GPLv3）。eDuo 与 melonDS 团队及任何游戏主机厂商均无关联。"
+            "value" : "Nostalgo 是基于 GNU 通用公共许可证 v3（GPLv3）的开源软件。其模拟核心为 melonDS（© Arisotura 及 melonDS 团队，同为 GPLv3）。Nostalgo 与 melonDS 团队及任何游戏主机厂商均无关联。"
           }
         }
       }
     },
-    "eDuo plays game files you legally own. No games are included." : {
+    "Nostalgo plays game files you legally own. No games are included." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo spielt Spieledateien ab, die du legal besitzt. Es sind keine Spiele im Lieferumfang enthalten."
+            "value" : "Nostalgo spielt Spieledateien ab, die du legal besitzt. Es sind keine Spiele im Lieferumfang enthalten."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo reproduce archivos de juegos de los que seas propietario legítimo. No se incluye ningún juego."
+            "value" : "Nostalgo reproduce archivos de juegos de los que seas propietario legítimo. No se incluye ningún juego."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo permet de lire les fichiers de jeux dont vous êtes légalement propriétaire. Aucun jeu n'est fourni."
+            "value" : "Nostalgo permet de lire les fichiers de jeux dont vous êtes légalement propriétaire. Aucun jeu n'est fourni."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo riproduce i file di gioco di cui sei legittimo proprietario. Non sono inclusi giochi."
+            "value" : "Nostalgo riproduce i file di gioco di cui sei legittimo proprietario. Non sono inclusi giochi."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuoは、お客様が合法的に所有しているゲームファイルを実行します。ゲーム本体が同梱されているわけではありません。"
+            "value" : "Nostalgoは、お客様が合法的に所有しているゲームファイルを実行します。ゲーム本体が同梱されているわけではありません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo는 사용자가 합법적으로 소유한 게임 파일만 실행합니다. 게임은 포함되어 있지 않습니다."
+            "value" : "Nostalgo는 사용자가 합법적으로 소유한 게임 파일만 실행합니다. 게임은 포함되어 있지 않습니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O eDuo reproduz ficheiros de jogos que possua legalmente. Não estão incluídos quaisquer jogos."
+            "value" : "O Nostalgo reproduz ficheiros de jogos que possua legalmente. Não estão incluídos quaisquer jogos."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo воспроизводит игровые файлы, права на которые принадлежат вам на законных основаниях. Игры в комплект не входят."
+            "value" : "Nostalgo воспроизводит игровые файлы, права на которые принадлежат вам на законных основаниях. Игры в комплект не входят."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo 可运行你合法拥有的游戏文件。本产品不包含任何游戏。"
+            "value" : "Nostalgo 可运行你合法拥有的游戏文件。本产品不包含任何游戏。"
           }
         }
       }
     },
-    "eDuo reads each cartridge's own banner, so your library shows real game icons and titles." : {
+    "Nostalgo reads each cartridge's own banner, so your library shows real game icons and titles." : {
       "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo liest den Banner jedes Moduls aus, damit deine Bibliothek echte Spielsymbole und -titel zeigt."
+            "value" : "Nostalgo liest den Banner jedes Moduls aus, damit deine Bibliothek echte Spielsymbole und -titel zeigt."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo lee el banner de cada cartucho, así que tu biblioteca muestra los iconos y los títulos reales de los juegos."
+            "value" : "Nostalgo lee el banner de cada cartucho, así que tu biblioteca muestra los iconos y los títulos reales de los juegos."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo lit la bannière de chaque cartouche : votre bibliothèque affiche donc les vraies icônes et les vrais titres des jeux."
+            "value" : "Nostalgo lit la bannière de chaque cartouche : votre bibliothèque affiche donc les vraies icônes et les vrais titres des jeux."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo legge il banner di ogni cartuccia, così nella tua libreria vedi le icone e i titoli originali dei giochi."
+            "value" : "Nostalgo legge il banner di ogni cartuccia, così nella tua libreria vedi le icone e i titoli originali dei giochi."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuoは各カートリッジのバナーを読み取るので、ライブラリには本物のゲームのアイコンとタイトルが並びます。"
+            "value" : "Nostalgoは各カートリッジのバナーを読み取るので、ライブラリには本物のゲームのアイコンとタイトルが並びます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo는 각 카트리지의 배너를 직접 읽어, 라이브러리에 실제 게임 아이콘과 제목을 보여 줍니다."
+            "value" : "Nostalgo는 각 카트리지의 배너를 직접 읽어, 라이브러리에 실제 게임 아이콘과 제목을 보여 줍니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O eDuo lê o banner de cada cartucho, para que a sua biblioteca mostre os ícones e os títulos reais dos jogos."
+            "value" : "O Nostalgo lê o banner de cada cartucho, para que a sua biblioteca mostre os ícones e os títulos reais dos jogos."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo читает баннер каждого картриджа, поэтому в библиотеке отображаются настоящие значки и названия игр."
+            "value" : "Nostalgo читает баннер каждого картриджа, поэтому в библиотеке отображаются настоящие значки и названия игр."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo 会读取每个卡带自带的横幅数据，因此你的游戏库会显示真实的游戏图标和标题。"
+            "value" : "Nostalgo 会读取每个卡带自带的横幅数据，因此你的游戏库会显示真实的游戏图标和标题。"
           }
         }
       }
     },
-    "eDuo — %@" : {
+    "Nostalgo — %@" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo – %@"
+            "value" : "Nostalgo – %@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo — %@"
+            "value" : "Nostalgo — %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo — %@"
+            "value" : "Nostalgo — %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo — %@"
+            "value" : "Nostalgo — %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo — %@"
+            "value" : "Nostalgo — %@"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo — %@"
+            "value" : "Nostalgo — %@"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo — %@"
+            "value" : "Nostalgo — %@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo — %@"
+            "value" : "Nostalgo — %@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo — %@"
+            "value" : "Nostalgo — %@"
           }
         }
       }
     },
-    "iOS is blocking microphone access for eDuo, so games that use the mic won't hear you. Turn it back on in iOS Settings › Privacy & Security › Microphone." : {
+    "iOS is blocking microphone access for Nostalgo, so games that use the mic won't hear you. Turn it back on in iOS Settings › Privacy & Security › Microphone." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS blockiert den Mikrofonzugriff für eDuo, daher können Spiele, die das Mikrofon nutzen, dich nicht hören. Aktiviere ihn wieder unter iOS-Einstellungen › Datenschutz & Sicherheit › Mikrofon."
+            "value" : "iOS blockiert den Mikrofonzugriff für Nostalgo, daher können Spiele, die das Mikrofon nutzen, dich nicht hören. Aktiviere ihn wieder unter iOS-Einstellungen › Datenschutz & Sicherheit › Mikrofon."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS está bloqueando el acceso al micrófono para eDuo, así que los juegos que lo usan no te oirán. Reactívalo en Ajustes de iOS › Privacidad y seguridad › Micrófono."
+            "value" : "iOS está bloqueando el acceso al micrófono para Nostalgo, así que los juegos que lo usan no te oirán. Reactívalo en Ajustes de iOS › Privacidad y seguridad › Micrófono."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS bloque l'accès au micro pour eDuo : les jeux qui l'utilisent ne vous entendront pas. Réactivez-le dans Réglages iOS › Confidentialité et sécurité › Micro."
+            "value" : "iOS bloque l'accès au micro pour Nostalgo : les jeux qui l'utilisent ne vous entendront pas. Réactivez-le dans Réglages iOS › Confidentialité et sécurité › Micro."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS sta bloccando l'accesso al microfono per eDuo, quindi i giochi che lo usano non ti sentiranno. Riattivalo in Impostazioni iOS › Privacy e sicurezza › Microfono."
+            "value" : "iOS sta bloccando l'accesso al microfono per Nostalgo, quindi i giochi che lo usano non ti sentiranno. Riattivalo in Impostazioni iOS › Privacy e sicurezza › Microfono."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOSがeDuoのマイクへのアクセスをブロックしているため、マイクを使うゲームはあなたの声を聞けません。iOSの設定 › プライバシーとセキュリティ › マイク で再度オンにしてください。"
+            "value" : "iOSがNostalgoのマイクへのアクセスをブロックしているため、マイクを使うゲームはあなたの声を聞けません。iOSの設定 › プライバシーとセキュリティ › マイク で再度オンにしてください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS가 eDuo의 마이크 접근을 차단하고 있어 마이크를 사용하는 게임이 소리를 듣지 못합니다. iOS 설정 › 개인정보 보호 및 보안 › 마이크에서 다시 켜세요."
+            "value" : "iOS가 Nostalgo의 마이크 접근을 차단하고 있어 마이크를 사용하는 게임이 소리를 듣지 못합니다. iOS 설정 › 개인정보 보호 및 보안 › 마이크에서 다시 켜세요."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O iOS está a bloquear o acesso ao microfone para o eDuo, por isso os jogos que o usam não o ouvirão. Volte a ativá-lo em Definições do iOS › Privacidade e Segurança › Microfone."
+            "value" : "O iOS está a bloquear o acesso ao microfone para o Nostalgo, por isso os jogos que o usam não o ouvirão. Volte a ativá-lo em Definições do iOS › Privacidade e Segurança › Microfone."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS блокирует доступ eDuo к микрофону, поэтому игры, использующие микрофон, вас не услышат. Включите его снова в Настройках iOS › Конфиденциальность и безопасность › Микрофон."
+            "value" : "iOS блокирует доступ Nostalgo к микрофону, поэтому игры, использующие микрофон, вас не услышат. Включите его снова в Настройках iOS › Конфиденциальность и безопасность › Микрофон."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS正在阻止eDuo使用麦克风，使用麦克风的游戏将听不到你。请在iOS设置 › 隐私与安全性 › 麦克风中重新开启。"
+            "value" : "iOS正在阻止Nostalgo使用麦克风，使用麦克风的游戏将听不到你。请在iOS设置 › 隐私与安全性 › 麦克风中重新开启。"
           }
         }
       }
@@ -29943,60 +29943,60 @@
         }
       }
     },
-    "iOS uses this button for itself (Games app, screenshots). Giving it a job here turns that off while eDuo is open. Some controllers never send it to apps." : {
+    "iOS uses this button for itself (Games app, screenshots). Giving it a job here turns that off while Nostalgo is open. Some controllers never send it to apps." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS belegt diese Taste selbst (Spiele-App, Screenshots). Weist du ihr hier eine Funktion zu, wird das abgeschaltet, solange eDuo geöffnet ist. Manche Controller senden sie nie an Apps."
+            "value" : "iOS belegt diese Taste selbst (Spiele-App, Screenshots). Weist du ihr hier eine Funktion zu, wird das abgeschaltet, solange Nostalgo geöffnet ist. Manche Controller senden sie nie an Apps."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS usa este botón para sí mismo (app Juegos, capturas). Si le das una función aquí, se desactiva mientras eDuo esté abierto. Algunos mandos nunca lo envían a las apps."
+            "value" : "iOS usa este botón para sí mismo (app Juegos, capturas). Si le das una función aquí, se desactiva mientras Nostalgo esté abierto. Algunos mandos nunca lo envían a las apps."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS utilise ce bouton pour lui-même (app Jeux, captures d'écran). Lui donner une fonction ici le désactive tant qu'eDuo est ouvert. Certaines manettes ne l'envoient jamais aux apps."
+            "value" : "iOS utilise ce bouton pour lui-même (app Jeux, captures d'écran). Lui donner une fonction ici le désactive tant qu'Nostalgo est ouvert. Certaines manettes ne l'envoient jamais aux apps."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS usa questo pulsante per sé (app Giochi, screenshot). Assegnargli una funzione qui lo disattiva finché eDuo è aperto. Alcuni controller non lo inviano mai alle app."
+            "value" : "iOS usa questo pulsante per sé (app Giochi, screenshot). Assegnargli una funzione qui lo disattiva finché Nostalgo è aperto. Alcuni controller non lo inviano mai alle app."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このボタンは iOS が使用しています（ゲームApp、スクリーンショットなど）。ここで機能を割り当てると、eDuo を開いている間はその動作がオフになります。コントローラーによってはアプリに信号が届きません。"
+            "value" : "このボタンは iOS が使用しています（ゲームApp、スクリーンショットなど）。ここで機能を割り当てると、Nostalgo を開いている間はその動作がオフになります。コントローラーによってはアプリに信号が届きません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 버튼은 iOS가 직접 사용합니다(게임 앱, 스크린샷). 여기서 기능을 지정하면 eDuo가 열려 있는 동안 해당 동작이 꺼집니다. 일부 컨트롤러는 이 버튼을 앱에 전달하지 않습니다."
+            "value" : "이 버튼은 iOS가 직접 사용합니다(게임 앱, 스크린샷). 여기서 기능을 지정하면 Nostalgo가 열려 있는 동안 해당 동작이 꺼집니다. 일부 컨트롤러는 이 버튼을 앱에 전달하지 않습니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O iOS usa este botão para si próprio (app Jogos, capturas de ecrã). Atribuir-lhe uma função aqui desativa-o enquanto o eDuo estiver aberto. Alguns comandos nunca o enviam às apps."
+            "value" : "O iOS usa este botão para si próprio (app Jogos, capturas de ecrã). Atribuir-lhe uma função aqui desativa-o enquanto o Nostalgo estiver aberto. Alguns comandos nunca o enviam às apps."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iOS занимает эту кнопку под свои нужды (приложение «Игры», скриншоты). Если назначить ей действие здесь, это отключится, пока открыто eDuo. Некоторые контроллеры вообще не передают её приложениям."
+            "value" : "iOS занимает эту кнопку под свои нужды (приложение «Игры», скриншоты). Если назначить ей действие здесь, это отключится, пока открыто Nostalgo. Некоторые контроллеры вообще не передают её приложениям."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这个按键由 iOS 自己使用（游戏 App、截屏）。在这里为它指定功能后，eDuo 打开期间系统的这些操作会失效。部分手柄不会把它传给 App。"
+            "value" : "这个按键由 iOS 自己使用（游戏 App、截屏）。在这里为它指定功能后，Nostalgo 打开期间系统的这些操作会失效。部分手柄不会把它传给 App。"
           }
         }
       }
@@ -30352,60 +30352,60 @@
         }
       }
     },
-    "This game only runs on a DSi, which eDuo does not emulate." : {
+    "This game only runs on a DSi, which Nostalgo does not emulate." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieses Spiel läuft nur auf einem DSi, und eDuo emuliert den DSi nicht."
+            "value" : "Dieses Spiel läuft nur auf einem DSi, und Nostalgo emuliert den DSi nicht."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este juego solo funciona en una DSi, y eDuo no emula la DSi."
+            "value" : "Este juego solo funciona en una DSi, y Nostalgo no emula la DSi."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce jeu ne fonctionne que sur DSi, et eDuo n’émule pas la DSi."
+            "value" : "Ce jeu ne fonctionne que sur DSi, et Nostalgo n’émule pas la DSi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Questo gioco funziona solo su DSi, e eDuo non emula il DSi."
+            "value" : "Questo gioco funziona solo su DSi, e Nostalgo non emula il DSi."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このゲームは DSi 専用で、eDuo は DSi をエミュレートしません。"
+            "value" : "このゲームは DSi 専用で、Nostalgo は DSi をエミュレートしません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 게임은 DSi 전용이며 eDuo는 DSi를 에뮬레이션하지 않습니다."
+            "value" : "이 게임은 DSi 전용이며 Nostalgo는 DSi를 에뮬레이션하지 않습니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este jogo só funciona numa DSi, e o eDuo não emula a DSi."
+            "value" : "Este jogo só funciona numa DSi, e o Nostalgo não emula a DSi."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эта игра работает только на DSi, а eDuo не эмулирует DSi."
+            "value" : "Эта игра работает только на DSi, а Nostalgo не эмулирует DSi."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此游戏仅能在 DSi 上运行，而 eDuo 不模拟 DSi。"
+            "value" : "此游戏仅能在 DSi 上运行，而 Nostalgo 不模拟 DSi。"
           }
         }
       }
@@ -30527,61 +30527,61 @@
         }
       }
     },
-    "This file is not a game eDuo can open." : {
+    "This file is not a game Nostalgo can open." : {
       "comment" : "3DS load error",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Datei ist kein Spiel, das eDuo öffnen kann."
+            "value" : "Diese Datei ist kein Spiel, das Nostalgo öffnen kann."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este archivo no es un juego que eDuo pueda abrir."
+            "value" : "Este archivo no es un juego que Nostalgo pueda abrir."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce fichier n’est pas un jeu qu’eDuo peut ouvrir."
+            "value" : "Ce fichier n’est pas un jeu qu’Nostalgo peut ouvrir."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Questo file non è un gioco che eDuo può aprire."
+            "value" : "Questo file non è un gioco che Nostalgo può aprire."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このファイルは eDuo で開けるゲームではありません。"
+            "value" : "このファイルは Nostalgo で開けるゲームではありません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 파일은 eDuo에서 열 수 있는 게임이 아닙니다."
+            "value" : "이 파일은 Nostalgo에서 열 수 있는 게임이 아닙니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este ficheiro não é um jogo que o eDuo consiga abrir."
+            "value" : "Este ficheiro não é um jogo que o Nostalgo consiga abrir."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Этот файл не является игрой, которую может открыть eDuo."
+            "value" : "Этот файл не является игрой, которую может открыть Nostalgo."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此文件不是 eDuo 可以打开的游戏。"
+            "value" : "此文件不是 Nostalgo 可以打开的游戏。"
           }
         }
       }
@@ -30645,61 +30645,61 @@
         }
       }
     },
-    "This game file is encrypted. eDuo only opens decrypted copies: decrypt it on your own console first." : {
+    "This game file is encrypted. Nostalgo only opens decrypted copies: decrypt it on your own console first." : {
       "comment" : "3DS load error",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Spieldatei ist verschlüsselt. eDuo öffnet nur entschlüsselte Kopien: Entschlüssle sie zuerst auf deiner eigenen Konsole."
+            "value" : "Diese Spieldatei ist verschlüsselt. Nostalgo öffnet nur entschlüsselte Kopien: Entschlüssle sie zuerst auf deiner eigenen Konsole."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este archivo de juego está cifrado. eDuo solo abre copias descifradas: descífralo antes en tu propia consola."
+            "value" : "Este archivo de juego está cifrado. Nostalgo solo abre copias descifradas: descífralo antes en tu propia consola."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce fichier de jeu est chiffré. eDuo n’ouvre que les copies déchiffrées : déchiffrez-le d’abord sur votre propre console."
+            "value" : "Ce fichier de jeu est chiffré. Nostalgo n’ouvre que les copies déchiffrées : déchiffrez-le d’abord sur votre propre console."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Questo file di gioco è cifrato. eDuo apre solo copie decifrate: decifralo prima sulla tua console."
+            "value" : "Questo file di gioco è cifrato. Nostalgo apre solo copie decifrate: decifralo prima sulla tua console."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このゲームファイルは暗号化されています。eDuo は復号済みのコピーのみ開けます。先にご自身の本体で復号してください。"
+            "value" : "このゲームファイルは暗号化されています。Nostalgo は復号済みのコピーのみ開けます。先にご自身の本体で復号してください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 게임 파일은 암호화되어 있습니다. eDuo는 복호화된 사본만 열 수 있습니다. 먼저 본인의 기기에서 복호화하세요."
+            "value" : "이 게임 파일은 암호화되어 있습니다. Nostalgo는 복호화된 사본만 열 수 있습니다. 먼저 본인의 기기에서 복호화하세요."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este ficheiro de jogo está encriptado. O eDuo só abre cópias desencriptadas: desencripte-o primeiro na sua própria consola."
+            "value" : "Este ficheiro de jogo está encriptado. O Nostalgo só abre cópias desencriptadas: desencripte-o primeiro na sua própria consola."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Этот файл игры зашифрован. eDuo открывает только расшифрованные копии: сначала расшифруйте его на своей консоли."
+            "value" : "Этот файл игры зашифрован. Nostalgo открывает только расшифрованные копии: сначала расшифруйте его на своей консоли."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此游戏文件已加密。eDuo 只能打开已解密的副本：请先在你自己的主机上解密。"
+            "value" : "此游戏文件已加密。Nostalgo 只能打开已解密的副本：请先在你自己的主机上解密。"
           }
         }
       }
@@ -30999,61 +30999,61 @@
         }
       }
     },
-    "That isn't a save eDuo can use. Pick the folder your save manager exported, with the save files inside." : {
+    "That isn't a save Nostalgo can use. Pick the folder your save manager exported, with the save files inside." : {
       "comment" : "3DS save import error",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diesen Spielstand kann eDuo nicht verwenden. Wähle den Ordner, den dein Spielstand-Manager exportiert hat, mit den Dateien darin."
+            "value" : "Diesen Spielstand kann Nostalgo nicht verwenden. Wähle den Ordner, den dein Spielstand-Manager exportiert hat, mit den Dateien darin."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo no puede usar esa partida. Elige la carpeta que exportó tu gestor de partidas, con los archivos dentro."
+            "value" : "Nostalgo no puede usar esa partida. Elige la carpeta que exportó tu gestor de partidas, con los archivos dentro."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo ne peut pas utiliser cette sauvegarde. Choisissez le dossier exporté par votre gestionnaire de sauvegardes, avec les fichiers dedans."
+            "value" : "Nostalgo ne peut pas utiliser cette sauvegarde. Choisissez le dossier exporté par votre gestionnaire de sauvegardes, avec les fichiers dedans."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo non può usare questo salvataggio. Scegli la cartella esportata dal tuo gestore di salvataggi, con i file al suo interno."
+            "value" : "Nostalgo non può usare questo salvataggio. Scegli la cartella esportata dal tuo gestore di salvataggi, con i file al suo interno."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このセーブデータは eDuo では使えません。セーブ管理ツールで書き出した、ファイルが入っているフォルダを選んでください。"
+            "value" : "このセーブデータは Nostalgo では使えません。セーブ管理ツールで書き出した、ファイルが入っているフォルダを選んでください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo에서 사용할 수 없는 저장 데이터입니다. 저장 데이터 관리 도구로 내보낸, 파일이 들어 있는 폴더를 선택하세요."
+            "value" : "Nostalgo에서 사용할 수 없는 저장 데이터입니다. 저장 데이터 관리 도구로 내보낸, 파일이 들어 있는 폴더를 선택하세요."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O eDuo não consegue usar essa gravação. Escolha a pasta que o seu gestor de gravações exportou, com os ficheiros lá dentro."
+            "value" : "O Nostalgo não consegue usar essa gravação. Escolha a pasta que o seu gestor de gravações exportou, com os ficheiros lá dentro."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo не может использовать это сохранение. Выберите папку, которую экспортировал ваш менеджер сохранений, с файлами внутри."
+            "value" : "Nostalgo не может использовать это сохранение. Выберите папку, которую экспортировал ваш менеджер сохранений, с файлами внутри."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "eDuo 无法使用该存档。请选择存档管理工具导出的、包含存档文件的文件夹。"
+            "value" : "Nostalgo 无法使用该存档。请选择存档管理工具导出的、包含存档文件的文件夹。"
           }
         }
       }
@@ -31937,61 +31937,61 @@
         }
       }
     },
-    "This save state was made by a different version of eDuo and can't be loaded." : {
+    "This save state was made by a different version of Nostalgo and can't be loaded." : {
       "comment" : "3DS load state error",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieser Spielstand wurde mit einer anderen Version von eDuo erstellt und kann nicht geladen werden."
+            "value" : "Dieser Spielstand wurde mit einer anderen Version von Nostalgo erstellt und kann nicht geladen werden."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este estado guardado se creó con otra versión de eDuo y no se puede cargar."
+            "value" : "Este estado guardado se creó con otra versión de Nostalgo y no se puede cargar."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cet état de sauvegarde a été créé avec une autre version d’eDuo et ne peut pas être chargé."
+            "value" : "Cet état de sauvegarde a été créé avec une autre version d’Nostalgo et ne peut pas être chargé."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Questo stato salvato è stato creato con un'altra versione di eDuo e non può essere caricato."
+            "value" : "Questo stato salvato è stato creato con un'altra versione di Nostalgo e non può essere caricato."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このセーブステートは別のバージョンのeDuoで作成されたため、読み込めません。"
+            "value" : "このセーブステートは別のバージョンのNostalgoで作成されたため、読み込めません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 세이브 스테이트는 다른 버전의 eDuo에서 만들어져 불러올 수 없습니다."
+            "value" : "이 세이브 스테이트는 다른 버전의 Nostalgo에서 만들어져 불러올 수 없습니다."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este estado guardado foi criado com outra versão do eDuo e não pode ser carregado."
+            "value" : "Este estado guardado foi criado com outra versão do Nostalgo e não pode ser carregado."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Это сохранённое состояние создано другой версией eDuo и не может быть загружено."
+            "value" : "Это сохранённое состояние создано другой версией Nostalgo и не может быть загружено."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此保存状态由其他版本的 eDuo 创建，无法加载。"
+            "value" : "此保存状态由其他版本的 Nostalgo 创建，无法加载。"
           }
         }
       }

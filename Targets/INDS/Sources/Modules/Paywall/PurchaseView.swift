@@ -113,7 +113,7 @@ struct PurchaseView: View {
         if let hasTrial = purchaseModel.productDetails.first(where: { $0.productId == selectedProductId })?.hasTrial, hasTrial {
             return NSLocalizedString("Start Free Trial", comment: "")
         }
-        return NSLocalizedString("Unlock eDuo PRO", comment: "Purchase CTA button")
+        return NSLocalizedString("Unlock Nostalgo PRO", comment: "Purchase CTA button")
     }
 
     /// A year of the weekly plan, for the "you'd otherwise pay X" comparison.
@@ -257,7 +257,7 @@ struct PurchaseView: View {
                 .font(.system(size: celebrationIconSize))
                 .foregroundStyle(brandGradient)
 
-            Text(NSLocalizedString("Welcome to eDuo PRO!", comment: "Purchase success title"))
+            Text(NSLocalizedString("Welcome to Nostalgo PRO!", comment: "Purchase success title"))
                 .font(.system(size: celebrationTitleSize, weight: .bold, design: .rounded))
                 .foregroundStyle(brandGradient)
 
@@ -334,7 +334,7 @@ struct PurchaseView: View {
             .opacity(heroOpacity)
 
             VStack(spacing: 6) {
-                Text("eDuo PRO")
+                Text("Nostalgo PRO")
                     .font(.system(size: heroTitleSize, weight: .bold, design: .rounded))
                     .foregroundStyle(brandGradient)
 
@@ -361,7 +361,7 @@ struct PurchaseView: View {
                         .padding(.top, 4)
                         .padding(.horizontal, 12)
                 } else {
-                    Text(NSLocalizedString("Built with care by an independent developer.\nYour support keeps eDuo moving forward.", comment: "Paywall personal message"))
+                    Text(NSLocalizedString("Built with care by an independent developer.\nYour support keeps Nostalgo moving forward.", comment: "Paywall personal message"))
                         .font(.caption)
                         .foregroundColor(.secondary.opacity(0.8))
                         .multilineTextAlignment(.center)
@@ -399,7 +399,7 @@ struct PurchaseView: View {
             Divider().padding(.leading, 52)
             featureRow(icon: "heart.fill", iconColor: .pink,
                        title: NSLocalizedString("Support development", comment: ""),
-                       subtitle: NSLocalizedString("Keep eDuo independent", comment: ""),
+                       subtitle: NSLocalizedString("Keep Nostalgo independent", comment: ""),
                        index: 4)
         }
         .padding(.vertical, 12)
@@ -735,7 +735,7 @@ struct PurchaseView: View {
                     }
                 }
             } message: {
-                Text(NSLocalizedString("eDuo PRO has been restored. Enjoy!", comment: "Restore success message"))
+                Text(NSLocalizedString("Nostalgo PRO has been restored. Enjoy!", comment: "Restore success message"))
             }
 
             // Legal links — same support site as iGBA (one hub for the

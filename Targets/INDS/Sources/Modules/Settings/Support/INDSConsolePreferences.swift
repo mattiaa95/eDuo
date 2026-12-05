@@ -64,7 +64,7 @@ enum INDSConsoleLanguage: Int, CaseIterable, Identifiable {
 enum INDSConsolePreferences {
     /// The firmware stores the name as 10 UTF-16 characters and no more.
     static let maxNicknameLength = 10
-    static let defaultNickname = "eDuo"
+    static let defaultNickname = "Nostalgo"
 
     private static let nicknameKey = "eNDSConsoleNickname"
     private static let languageKey = "eNDSConsoleLanguage"

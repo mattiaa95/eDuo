@@ -227,7 +227,7 @@ final class ScreenshotTests: XCTestCase {
         sleep(2)
         tapAny(app, labels: ["Settings", "gearshape"])
         sleep(1)
-        tapAny(app, labels: ["eDuo PRO"])
+        tapAny(app, labels: ["Nostalgo PRO"])
         sleep(3)
         shoot("paywall")
     }
@@ -243,7 +243,7 @@ final class ScreenshotTests: XCTestCase {
         sleep(2)
         tapAny(app, labels: ["Settings", "gearshape"])
         sleep(1)
-        tapAny(app, labels: ["eDuo PRO"])
+        tapAny(app, labels: ["Nostalgo PRO"])
         sleep(4)
         tapAny(app, labels: ["See all plans"])
         sleep(2)

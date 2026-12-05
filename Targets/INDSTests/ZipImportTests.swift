@@ -87,4 +87,21 @@ final class ZipImportTests: XCTestCase {
         try Data("not a zip at all".utf8).write(to: url)
         XCTAssertThrowsError(try ROMStorageManager.importAny(from: url, replaceExisting: false))
     }
+
+    /// The review attachment as the reviewer gets it (zip next to LICENSE),
+    /// read through the coordinated path. Skipped where the file is absent.
+    func testRealReviewZipImportsJamClown() throws {
+        let real = URL(fileURLWithPath: NSHomeDirectory().components(separatedBy: "/Library/Developer").first! + "/Desktop/eDuo-revision-ROM/JamClown-for-eDuo-review.zip")
+        try XCTSkipUnless(FileManager.default.fileExists(atPath: real.path), "review zip not on this machine")
+        let r = try ROMStorageManager.importAny(from: real, replacePolicy: .always)
+        XCTAssertEqual(imported(r), ["jamclown.nds"])
+        XCTAssertTrue(r.failureMessages.isEmpty)
+    }
+
+    func testMissingFileReportsRealError() throws {
+        let url = work.appendingPathComponent("gone.zip")
+        XCTAssertThrowsError(try ROMStorageManager.importAny(from: url, replaceExisting: false)) { error in
+            if case ROMStorageError.zipContainsNoSupportedFiles = error { XCTFail("misleading error: \(error)") }
+        }
+    }
 }

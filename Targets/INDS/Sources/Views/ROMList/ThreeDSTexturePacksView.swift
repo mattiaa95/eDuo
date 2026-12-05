@@ -35,7 +35,7 @@ struct ThreeDSTexturePacksView: View {
                         Button("Open Pack Folder") { open(folder, create: true) }
                     }
                 } footer: {
-                    Text("Textures live in Files › eDuo › System › load › textures › \(idText). Edit them there and start the game again.")
+                    Text("Textures live in Files › Nostalgo › System › load › textures › \(idText). Edit them there and start the game again.")
                 }
                 Section {
                     Toggle("Dump Textures", isOn: $dumping)

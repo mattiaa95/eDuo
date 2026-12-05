@@ -323,7 +323,7 @@ struct ButtonMappingView: View {
     private func note(for key: String, current: INDSMappingTarget) -> String? {
         switch key {
         case "Home", "Share":
-            return NSLocalizedString("iOS uses this button for itself (Games app, screenshots). Giving it a job here turns that off while eDuo is open. Some controllers never send it to apps.", comment: "Mapping note for Home/Share")
+            return NSLocalizedString("iOS uses this button for itself (Games app, screenshots). Giving it a job here turns that off while Nostalgo is open. Some controllers never send it to apps.", comment: "Mapping note for Home/Share")
         case "Menu" where INDSMappingLogic.menuEscapeApplies(mapping):
             return NSLocalizedString("Hold it for a moment and it still opens the pause menu.", comment: "Mapping note: remapped Menu button")
         case let direction where INDSPhysicalKey.directions.contains(direction) && !current.isDirection:
@@ -534,7 +534,7 @@ struct ButtonMappingView: View {
         // A pad whose buttons do nothing is otherwise a dead end for support:
         // this is the one place a tester can read back what iOS handed the app.
         if let controller {
-            DisclosureGroup(NSLocalizedString("What eDuo detects", comment: "Controller diagnostics disclosure")) {
+            DisclosureGroup(NSLocalizedString("What Nostalgo detects", comment: "Controller diagnostics disclosure")) {
                 Text(detected(controller))
                     .font(.system(.caption, design: .monospaced))
                     .textSelection(.enabled)

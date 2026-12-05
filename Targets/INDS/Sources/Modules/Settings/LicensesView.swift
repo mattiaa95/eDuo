@@ -39,7 +39,7 @@ struct LicensesView: View {
             } header: {
                 Text("GNU General Public License v3")
             } footer: {
-                Text("eDuo and the melonDS core it uses are both released under these terms.")
+                Text("Nostalgo and the melonDS core it uses are both released under these terms.")
             }
 
             // BSD/MIT/zlib/LGPL all require their notice to accompany binary

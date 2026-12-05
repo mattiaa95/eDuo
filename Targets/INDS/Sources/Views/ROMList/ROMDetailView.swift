@@ -69,7 +69,7 @@ struct ROMDetailView: View {
                             ? NSLocalizedString("Present", comment: "ROM preview stat value: the game has save data (in-game save)")
                             : NSLocalizedString("None", comment: "ROM preview stat value: the game has no save data yet"),
                          detail: hasSave
-                            ? NSLocalizedString("Files › eDuo › Saves", comment: "ROM preview: where the save file is, in the Files app")
+                            ? NSLocalizedString("Files › Nostalgo › Saves", comment: "ROM preview: where the save file is, in the Files app")
                             : nil)
             }
 

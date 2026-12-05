@@ -1,10 +1,12 @@
-# eDuo
+# Nostalgo
+
+*Formerly eDuo. Renamed to Nostalgo in build 91 (December 2026).*
 
 A retro game emulator for iPhone and iPad, built on the
 [melonDS](https://github.com/melonDS-emu/melonDS) emulation core, with a
 second handheld format built on [Azahar](https://github.com/azahar-emu/azahar).
 
-This repository contains the complete source code of the eDuo app as it is
+This repository contains the complete source code of the Nostalgo app as it is
 built and distributed. It is published under the **GNU GPLv3** (see
 `LICENSE`) — the same license as melonDS, and compatible with Azahar's
 GPLv2-or-later — so that anyone who receives the
@@ -13,7 +15,7 @@ app can study, build and modify exactly what runs on their device.
 ## Try the beta
 
 The newest builds go to a public TestFlight beta before the App Store:
-**[join the eDuo beta on TestFlight](https://testflight.apple.com/join/2CtyRYet)**
+**[join the Nostalgo beta on TestFlight](https://testflight.apple.com/join/2CtyRYet)**
 (iPhone or iPad, free; the TestFlight app is required). Each beta build has
 its own tag here (`v1.2.0-b72`, …) with the exact source it was built from.
 
@@ -30,11 +32,11 @@ What that does **not** cover: the emulation cores. `Vendor/melonDS` is
 unmodified upstream melonDS, written by Arisotura and the melonDS team, and
 `Vendor/azahar` is upstream Azahar, written by the Citra and Azahar teams;
 no AI touched either. The only changes to Azahar are the small integration
-patches in `Native3DS/patches/` (iOS paths, the eDuo frontend hook, the
+patches in `Native3DS/patches/` (iOS paths, the Nostalgo frontend hook, the
 embedded MoltenVK framework, preferring a user-dumped system font), which
-are part of the eDuo code described above.
+are part of the Nostalgo code described above.
 
-## What eDuo adds on top of melonDS
+## What Nostalgo adds on top of melonDS
 
 - A native SwiftUI/UIKit iOS frontend: game library (with each game's
   real banner icon), dual-screen layouts, an on-screen controller with a
@@ -51,7 +53,7 @@ are part of the eDuo code described above.
 ## Credits
 
 - **[melonDS](https://melonds.org)** — © Arisotura and the melonDS team,
-  GPLv3. eDuo uses the core unmodified (see `Vendor/melonDS`, pinned as a
+  GPLv3. Nostalgo uses the core unmodified (see `Vendor/melonDS`, pinned as a
   submodule to the upstream commit each release builds against).
 - **FreeBIOS** — the built-in BIOS replacement inside melonDS, © Gilead
   Kutnick (BSD). No proprietary console BIOS, firmware or keys are included anywhere
@@ -80,11 +82,11 @@ your own team.
 
 ## Releases
 
-Every build of eDuo that leaves this machine gets a tag here — `v1.0-b29`,
+Every build of Nostalgo that leaves this machine gets a tag here — `v1.0-b29`,
 `v1.0-b30`, … — and each tag is the complete corresponding source for that
 exact binary. Since build 53 (`v1.0.3-b53`) the tag also pins
 `Vendor/azahar` and carries the patches applied to it. The current one has release notes on the [releases
-page](https://github.com/mattiaa95/eDuo/releases). `main` may carry later
+page](https://github.com/mattiaa95/Nostalgo/releases). `main` may carry later
 work (comment translations, docs) that is not in any binary yet; when in
 doubt, build a tag.
 
@@ -112,15 +114,15 @@ it is not a lock.
 
 ## Legal
 
-- eDuo is an unofficial project. It is **not** affiliated with, or endorsed
+- Nostalgo is an unofficial project. It is **not** affiliated with, or endorsed
   by, the melonDS team, and **not** affiliated with any game console
   manufacturer. All related console names are trademarks of their respective
   owners and are used here only to describe compatibility.
 - **On the `INDS` prefix you will see everywhere in this source**: the
   project was started under the working name *iNDS* and the class prefix,
   folder names, bundle id (`com.mls.inds`) and StoreKit product ids were
-  never renamed when the app became eDuo. It is a leftover, and it is the
-  obvious thing to be suspicious about, so: eDuo shares no code and no
+  never renamed when the app became Nostalgo. It is a leftover, and it is the
+  obvious thing to be suspicious about, so: Nostalgo shares no code and no
   authorship with the earlier nds4ios/iNDS project for iOS. That one wrapped
   DeSmuME; this one is a SwiftUI/UIKit frontend over melonDS, and every line
   of it is in this repository for comparison.
@@ -128,5 +130,5 @@ it is not a lock.
   ported from **iGBA**, the author's other emulator, and the
   comment headers of those files say so. That code is the author's own and
   is published here under the GPLv3.
-- eDuo does not include any games and does not link to ROM sites. Play only
+- Nostalgo does not include any games and does not link to ROM sites. Play only
   backups of cartridges you legally own.

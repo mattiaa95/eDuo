@@ -7,22 +7,36 @@ import Foundation
 /// (the host keyboard registers as a connected gamepad and would hide the
 /// touch overlay in every capture).
 enum INDSLaunchFlags {
+    // Capture/layout flags exist only in Debug builds: Release binaries carry no
+    // screenshot mode (App Review 5.6 hygiene).
+    #if DEBUG
     static let screenshotHarness =
         ProcessInfo.processInfo.arguments.contains("-eNDSScreenshotHarness")
+    #else
+    static let screenshotHarness = false
+    #endif
 
     /// `-eNDSOpenMapping`: starts straight on the controller mapping screen,
     /// for simulator captures (no way to tap through Settings headless).
+    #if DEBUG
     static let openMapping =
         ProcessInfo.processInfo.arguments.contains("-eNDSOpenMapping")
+    #else
+    static let openMapping = false
+    #endif
 
     /// `-eNDSAutoOpen <text>`: opens the first library game whose name contains
     /// `text` as soon as the library shows. Only for the layout checks
     /// (`scripts/duo_layout_check.sh`), which cannot tap the inner display.
+    #if DEBUG
     static let autoOpen: String? = {
         let args = ProcessInfo.processInfo.arguments
         guard let i = args.firstIndex(of: "-eNDSAutoOpen"), i + 1 < args.count else { return nil }
         return args[i + 1]
     }()
+    #else
+    static let autoOpen: String? = nil
+    #endif
 }
 
 /// Opens the game named by `-eNDSAutoOpen` once the library has it. Inert

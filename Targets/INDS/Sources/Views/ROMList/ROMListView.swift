@@ -65,7 +65,7 @@ struct ROMListView: View {
                 }
             }
             .modifier(INDSAutoOpenModifier(roms: viewModel.filteredROMs))
-            .navigationTitle("eDuo")
+            .navigationTitle("Nostalgo")
             .navigationBarTitleDisplayMode(.inline)
             .overlay(alignment: .top) {
                 importSuccessToast
@@ -502,7 +502,7 @@ struct ROMListView: View {
             VStack(spacing: 8) {
                 Text("Add your first game")
                     .font(.title2.bold())
-                Text("Import your own legal game backups — or .zip/.7z archives containing them — from the Files app to start building your eDuo library.")
+                Text("Import your own legal game backups — or .zip/.7z archives containing them — from the Files app to start building your Nostalgo library.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
@@ -534,7 +534,7 @@ struct ROMListView: View {
             }
             .padding(.horizontal, 32)
 
-            Text("1. Download a game file (.nds, .3ds, .zip…) in Safari — it goes to Files > Downloads.\n2. Tap Import ROMs.\n3. Pick the file. Or open the file in Files and share it to eDuo.")
+            Text("1. Download a game file (.nds, .3ds, .zip…) in Safari — it goes to Files > Downloads.\n2. Tap Import ROMs.\n3. Pick the file. Or open the file in Files and share it to Nostalgo.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.leading)
@@ -622,6 +622,12 @@ struct ROMListView: View {
     /// Downloads a game (demo menu / pasted link) and feeds it to `runImport`,
     /// so dedupe, toast and error handling are the same as the file picker.
     private func downloadAndImport(_ url: URL) {
+        if let local = ROMDownloader.bundledCopy(for: url) {
+            importProgressLabel = "Importing…"
+            withMotion(INDSMotion.gentle) { importInProgress = true }
+            runImport([local], replaceExisting: false)
+            return
+        }
         importProgressLabel = "Downloading…"
         withMotion(INDSMotion.gentle) { importInProgress = true }
         Task {

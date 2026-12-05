@@ -278,7 +278,7 @@ private struct NDSCheatEditorView: View {
                     case .codeBreaker:
                         Text(NSLocalizedString("CodeBreaker/CodeFreak code detected. It will be saved as the equivalent Action Replay code.", comment: "Cheat editor note"))
                     case .codeBreakerUnsupported:
-                        Text(NSLocalizedString("This CodeBreaker/CodeFreak code uses a code type eDuo can't convert to Action Replay.", comment: "Cheat code validation error"))
+                        Text(NSLocalizedString("This CodeBreaker/CodeFreak code uses a code type Nostalgo can't convert to Action Replay.", comment: "Cheat code validation error"))
                             .foregroundColor(.red)
                     case .actionReplay, nil:
                         if !code.isEmpty && !isCodeValid {

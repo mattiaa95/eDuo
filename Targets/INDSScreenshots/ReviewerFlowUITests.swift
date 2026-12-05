@@ -1,11 +1,11 @@
 import XCTest
 
-/// What a user does with a game delivered as a .zip (Safari download, Files, eDuo import).
-/// Needs `python3 -m http.server 8099` serving JamClown-for-eDuo-review.zip on the Mac
+/// What a user does with a game delivered as a .zip (Safari download, Files, Nostalgo import).
+/// Needs `python3 -m http.server 8099` serving JamClown-for-Nostalgo-review.zip on the Mac
 /// (the simulator shares the host's localhost). Screens land in /tmp/zip-flow-ui.
 final class ReviewerFlowUITests: XCTestCase {
     let out = "/tmp/zip-flow-ui"
-    let zipName = "JamClown-for-eDuo-review.zip"
+    let zipName = "JamClown-for-Nostalgo-review.zip"
 
     override func setUpWithError() throws {
         continueAfterFailure = false
@@ -62,7 +62,7 @@ final class ReviewerFlowUITests: XCTestCase {
         shoot("f3-after-tap"); dump(files, "f3")
     }
 
-    /// Flow 2: eDuo "+" > Import from Files > the .zip.
+    /// Flow 2: Nostalgo "+" > Import from Files > the .zip.
     func test3EDuoImportZipFromFiles() throws {
         let app = XCUIApplication()
         app.launchArguments = ["-eNDSHasSeenWelcome", "YES"]

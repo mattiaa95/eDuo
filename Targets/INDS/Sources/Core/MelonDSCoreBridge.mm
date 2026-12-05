@@ -1054,7 +1054,7 @@ static void ApplyConsoleProfile(melonDS::Firmware &firmware, NSString *nickname,
     // DSi-only carts (unit code 3) need DSi mode, its BIOS and a NAND dump:
     // in DS mode they hang on the first frame.
     if (romLength > 0x12 && romData[0x12] == 0x03) {
-        if (error) *error = MakeError(9, @"This game only runs on a DSi, which eDuo does not emulate.");
+        if (error) *error = MakeError(9, @"This game only runs on a DSi, which Nostalgo does not emulate.");
         return NO;
     }
 

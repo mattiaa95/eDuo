@@ -567,7 +567,7 @@ final class ThreeDSGameViewController: GCEventViewController {
                     case 0:
                         E3DSSetPaused(false)
                     case -6:
-                        self.notice(NSLocalizedString("This save state was made by a different version of eDuo and can't be loaded.", comment: "3DS load state error"))
+                        self.notice(NSLocalizedString("This save state was made by a different version of Nostalgo and can't be loaded.", comment: "3DS load state error"))
                     default:
                         self.notice(mode == .save
                             ? NSLocalizedString("The state couldn't be saved. Try again in a moment.", comment: "3DS save state error")
@@ -622,11 +622,11 @@ final class ThreeDSGameViewController: GCEventViewController {
         case E3DSResultSuccess.rawValue, E3DSResultShutdownRequested.rawValue:
             return nil
         case E3DSResultErrorEncrypted.rawValue:
-            return NSLocalizedString("This game file is encrypted. eDuo only opens decrypted copies: decrypt it on your own console first.", comment: "3DS load error")
+            return NSLocalizedString("This game file is encrypted. Nostalgo only opens decrypted copies: decrypt it on your own console first.", comment: "3DS load error")
         case E3DSResultErrorSystemFiles.rawValue:
             return NSLocalizedString("This game needs system files from your own console.", comment: "3DS load error")
         case E3DSResultErrorGetLoader.rawValue, E3DSResultErrorInvalidFormat.rawValue:
-            return NSLocalizedString("This file is not a game eDuo can open.", comment: "3DS load error")
+            return NSLocalizedString("This file is not a game Nostalgo can open.", comment: "3DS load error")
         default:
             return NSLocalizedString("This game could not be started.", comment: "3DS load error")
         }

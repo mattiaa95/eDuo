@@ -237,7 +237,7 @@ struct WelcomeView: View {
 
             Spacer().frame(height: 36)
 
-            Text("Welcome to eDuo")
+            Text("Welcome to Nostalgo")
                 .font(.system(size: welcomeTitleSize, weight: .bold, design: .rounded))
                 .foregroundColor(.white)
                 .opacity(animatedPages.contains(0) ? 1 : 0)
@@ -320,7 +320,7 @@ struct WelcomeView: View {
 
             benefitRow(
                 icon: "photo.on.rectangle.angled",
-                text: "eDuo reads each cartridge's own banner, so your library shows real game icons and titles."
+                text: "Nostalgo reads each cartridge's own banner, so your library shows real game icons and titles."
             )
             .padding(.horizontal, 28)
             .opacity(animatedPages.contains(1) ? 1 : 0)
@@ -328,7 +328,7 @@ struct WelcomeView: View {
 
             Spacer()
 
-            Text("eDuo plays game files you legally own. No games are included.")
+            Text("Nostalgo plays game files you legally own. No games are included.")
                 .font(.caption)
                 .foregroundColor(.white.opacity(0.4))
                 .multilineTextAlignment(.center)

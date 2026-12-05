@@ -61,4 +61,13 @@ final class ROMDownloaderTests: XCTestCase {
             XCTAssertEqual(Stub.hits, 1)
         }
     }
+
+    /// The demo imports from the app bundle with no network involved.
+    func testDemoImportsFromBundleWithoutNetwork() throws {
+        let local = try XCTUnwrap(ROMDownloader.bundledCopy(for: ROMDownloader.jamClown), "jamclown.nds missing from bundle")
+        XCTAssertEqual(local.lastPathComponent, "jamclown.nds")
+        let r = try ROMStorageManager.importAny(from: local, replacePolicy: .always)
+        XCTAssertEqual(r.importedROMURLs.map(\.lastPathComponent), ["jamclown.nds"])
+        XCTAssertNil(ROMDownloader.bundledCopy(for: ROMDownloader.game2048))
+    }
 }

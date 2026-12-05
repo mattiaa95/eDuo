@@ -35,7 +35,7 @@ struct AppearanceSettingsView: View {
             } header: {
                 Text("🎨 Accent Color")
             } footer: {
-                Text("Sets the tint used for buttons, links and highlights across eDuo.")
+                Text("Sets the tint used for buttons, links and highlights across Nostalgo.")
             }
 
             Section {
@@ -54,7 +54,7 @@ struct AppearanceSettingsView: View {
             } footer: {
                 Text(isEntitled
                      ? "Pick a photo to sit behind the screens and the controls. Each orientation has its own image, and it changes as soon as you rotate. The background colour above shows through wherever no image is set."
-                     : "Set your own photo behind the screens and the controls, with a separate image for portrait and landscape. Included in eDuo PRO.")
+                     : "Set your own photo behind the screens and the controls, with a separate image for portrait and landscape. Included in Nostalgo PRO.")
             }
         }
         .navigationTitle("Appearance")

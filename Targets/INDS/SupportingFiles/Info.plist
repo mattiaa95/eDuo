@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>eDuo</string>
+	<string>Nostalgo</string>
 	<key>CFBundleDocumentTypes</key>
 	<array>
 		<dict>
@@ -68,13 +68,13 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>eDuo</string>
+	<string>Nostalgo</string>
 	<key>CFBundlePackageType</key>
 	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
 	<key>CFBundleShortVersionString</key>
 	<string>1.2.0</string>
 	<key>CFBundleVersion</key>
-	<string>90</string>
+	<string>91</string>
 	<key>GCSupportedGameControllers</key>
 	<array>
 		<dict>
@@ -89,9 +89,9 @@
 	<key>LSSupportsOpeningDocumentsInPlace</key>
 	<true/>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>eDuo uses the microphone only to let games hear you — blowing or speaking when a game asks for it. Audio never leaves your device.</string>
+	<string>Nostalgo uses the microphone only to let games hear you — blowing or speaking when a game asks for it. Audio never leaves your device.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>eDuo asks only when you choose to save a gameplay clip, so the video lands in your photo library. It never reads or browses your photos.</string>
+	<string>Nostalgo asks only when you choose to save a gameplay clip, so the video lands in your photo library. It never reads or browses your photos.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

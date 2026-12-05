@@ -8,6 +8,29 @@ enum ROMDownloader {
     static let jamClown = URL(string: "https://github.com/lorenzolanglois/JamClown/releases/download/v1.0/jamclown.nds")!
     static let game2048 = URL(string: "https://github.com/0rientd/2048-port-3ds/releases/download/v1.1.1/2048-port-3ds.3dsx")!
 
+    /// The JamClown demo ships inside the app (gitignored resource, see
+    /// BUILDING.md) so the demo button works with no network at all: App Review
+    /// networks can block GitHub's release host. `nil` if the resource is absent.
+    static var bundledJamClown: URL? {
+        Bundle.main.url(forResource: "jamclown", withExtension: "nds")
+    }
+
+    /// A fresh temp copy of the bundled game for `url` when `url` is the demo
+    /// and it is in the bundle; `nil` means "download it".
+    static func bundledCopy(for url: URL) -> URL? {
+        guard url == jamClown, let source = bundledJamClown else { return nil }
+        do {
+            let dir = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+            try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+            let dest = dir.appendingPathComponent("jamclown.nds")
+            try FileManager.default.copyItem(at: source, to: dest)
+            return dest
+        } catch {
+            debugLog("Bundled demo copy failed, falling back to download: \(error.localizedDescription)")
+            return nil
+        }
+    }
+
     enum DownloadError: LocalizedError {
         case http(Int)
         case invalidLink

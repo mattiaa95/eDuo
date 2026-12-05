@@ -19,11 +19,11 @@ enum SaveTransferError: LocalizedError {
         case .notFormatted:
             return NSLocalizedString("Start the game and save once, then import your save.", comment: "3DS save import: the game has no save yet")
         case .unusable:
-            return NSLocalizedString("That isn't a save eDuo can use. Pick the folder your save manager exported, with the save files inside.", comment: "3DS save import error")
+            return NSLocalizedString("That isn't a save Nostalgo can use. Pick the folder your save manager exported, with the save files inside.", comment: "3DS save import error")
         case .notASav:
             return NSLocalizedString("Pick a .sav file (or a .zip with one inside) for this game.", comment: "DS save import error")
         case .rawCardSave:
-            return NSLocalizedString("This is an encrypted card save image (.sav), not a save eDuo can read. In GodMode9 mount the save and copy out its files (or use Checkpoint / JKSM to back up the save as a folder), then import that folder.", comment: "3DS save import error: GodMode9 .sav / .dec.sav picked")
+            return NSLocalizedString("This is an encrypted card save image (.sav), not a save Nostalgo can read. In GodMode9 mount the save and copy out its files (or use Checkpoint / JKSM to back up the save as a folder), then import that folder.", comment: "3DS save import error: GodMode9 .sav / .dec.sav picked")
         case .tooLarge:
             return NSLocalizedString("That save is too large to be a game save.", comment: "Save import error")
         case .gameRunning:

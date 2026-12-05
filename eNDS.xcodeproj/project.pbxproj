@@ -96,10 +96,12 @@
 		8C815AE8E50E83F08DAE233A /* INDSGamepadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBBEE702CB715FEE662A096 /* INDSGamepadManager.swift */; };
 		8D6DB4270D99C1BED1AFF0A5 /* Notification+Names.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E55426D1400B9517D4B9755 /* Notification+Names.swift */; };
 		8DBF4BFC4DE61BF985550F23 /* NOTICES.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4FF202E13D8BAA3947A37FC2 /* NOTICES.txt */; };
+		8DF981FBBD5CC6B2D1194B7D /* jamclown.nds in Resources */ = {isa = PBXBuildFile; fileRef = 6EF62DD4E29E606DF3EB012E /* jamclown.nds */; };
 		8E8A9641AB30DFDD13B32A31 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 113122488150D7EDA8E05D17 /* AudioToolbox.framework */; };
 		8FD34C6471E67D87EBDDDF81 /* 7zArcIn.c in Sources */ = {isa = PBXBuildFile; fileRef = 44497849F70DBBB6CB1AC685 /* 7zArcIn.c */; };
 		900D59A822F56C2E53B3C24F /* BIOSSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CB281A6629714C604286E2F /* BIOSSetupView.swift */; };
 		93327EEADB6D2C3100E72AF7 /* INDSSpeedPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF93AF9A9B668F16F548652 /* INDSSpeedPreferences.swift */; };
+		937332E42EDB68C9C3C6A00C /* JamClown-LICENSE-MIT.txt in Resources */ = {isa = PBXBuildFile; fileRef = 5652E50FF675E306C03B7213 /* JamClown-LICENSE-MIT.txt */; };
 		938D8A2423FA8CCA7E67E3ED /* NDSHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76E7016BB1B280EC4B4EF169 /* NDSHeader.swift */; };
 		951CBA995A5BF2A1918ACCA5 /* AppearanceSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3BCE58A586A486147D93F9 /* AppearanceSettingsView.swift */; };
 		9608F0EAFDF1A987E12EFB60 /* ScreensSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE5A1654FBF63E78AD0A4A90 /* ScreensSettingsView.swift */; };
@@ -266,6 +268,7 @@
 		4FF202E13D8BAA3947A37FC2 /* NOTICES.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = NOTICES.txt; sourceTree = "<group>"; };
 		5341F365B8B21AF49BE96BF2 /* ROMFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ROMFile.swift; sourceTree = "<group>"; };
 		55AF19BE6740F2C40E41E8C1 /* INDSAudioPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = INDSAudioPreferences.swift; sourceTree = "<group>"; };
+		5652E50FF675E306C03B7213 /* JamClown-LICENSE-MIT.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "JamClown-LICENSE-MIT.txt"; sourceTree = "<group>"; };
 		567D81E1C1BE496C8A347266 /* DSDualScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DSDualScreenView.swift; sourceTree = "<group>"; };
 		59C6AF4A1F010932AAE0AA51 /* ControlsSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsSettingsView.swift; sourceTree = "<group>"; };
 		5A8419AE9ABE89601263FE3A /* PurchaseProductDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseProductDetails.swift; sourceTree = "<group>"; };
@@ -279,6 +282,7 @@
 		6AF4B43544BFE7B25FCE44A4 /* NDSSaveStateSlotsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NDSSaveStateSlotsView.swift; sourceTree = "<group>"; };
 		6C7AB6C7D9A4914C9F23B046 /* ROMSaveTransferController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ROMSaveTransferController.swift; sourceTree = "<group>"; };
 		6D0BF3C246ADD1320E8093E9 /* eNDSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = eNDSApp.swift; sourceTree = "<group>"; };
+		6EF62DD4E29E606DF3EB012E /* jamclown.nds */ = {isa = PBXFileReference; path = jamclown.nds; sourceTree = "<group>"; };
 		713DD5B57D680F322DBF3CCE /* ROMIconStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ROMIconStore.swift; sourceTree = "<group>"; };
 		735843C4C8E17E1C9A4F95D1 /* NDSRomViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NDSRomViewController.swift; sourceTree = "<group>"; };
 		74336AADBA8EFD1E5EB9EB00 /* ROMListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ROMListView.swift; sourceTree = "<group>"; };
@@ -611,6 +615,7 @@
 		800BCE0B7C1A23395F3559AD /* Resources */ = {
 			isa = PBXGroup;
 			children = (
+				BA6542CDAC7D79916037C886 /* Demo */,
 				12FAD3802119634DE735D656 /* Legal */,
 				8EBC2B6BCAE919D63D3BF3FB /* Assets.xcassets */,
 				69EED5FB442C79C67F3A2C99 /* InfoPlist.xcstrings */,
@@ -678,6 +683,15 @@
 				CDA5E0F40B465E480ED7B8C5 /* unzip.c */,
 			);
 			path = minizip;
+			sourceTree = "<group>";
+		};
+		BA6542CDAC7D79916037C886 /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				5652E50FF675E306C03B7213 /* JamClown-LICENSE-MIT.txt */,
+				6EF62DD4E29E606DF3EB012E /* jamclown.nds */,
+			);
+			path = Demo;
 			sourceTree = "<group>";
 		};
 		BCAF8DF9842C5C3E225DB07C /* Model */ = {
@@ -907,6 +921,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 17D5FDD8294DD2AE4D660D5A /* Build configuration list for PBXNativeTarget "eNDS" */;
 			buildPhases = (
+				8325BAA865C3A889CD93B3BE /* Check bundled demo ROM */,
 				00922842865CE8479E27B5AD /* Sources */,
 				644DADCF8C319DE322C7DBCB /* Resources */,
 				21124A6B3C8127FD962592A8 /* Embed Frameworks */,
@@ -989,6 +1004,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				FF031F0B6CA360423440F38B /* Assets.xcassets in Resources */,
+				937332E42EDB68C9C3C6A00C /* JamClown-LICENSE-MIT.txt in Resources */,
+				8DF981FBBD5CC6B2D1194B7D /* jamclown.nds in Resources */,
 				F5C2A862773F40D053B5D99D /* InfoPlist.xcstrings in Resources */,
 				C0188919BBEB81A154527FAA /* LaunchScreen.storyboard in Resources */,
 				85264C5F012C01E964450C72 /* GPLv3.txt in Resources */,
@@ -1007,6 +1024,27 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		8325BAA865C3A889CD93B3BE /* Check bundled demo ROM */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Check bundled demo ROM";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "[ -s \"$SRCROOT/Targets/INDS/Resources/Demo/jamclown.nds\" ] || { echo \"error: Targets/INDS/Resources/Demo/jamclown.nds is missing - see BUILDING.md (Demo ROM)\"; exit 1; }";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		00922842865CE8479E27B5AD /* Sources */ = {

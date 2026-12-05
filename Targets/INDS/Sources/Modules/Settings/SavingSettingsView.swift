@@ -31,7 +31,7 @@ struct SavingSettingsView: View {
             } header: {
                 Text("💾 Saving")
             } footer: {
-                Text("When on, eDuo saves a snapshot automatically whenever you leave a game or the app goes to the background, and offers to resume from it next time. The save indicator briefly shows \"Auto-saved\" on screen whenever that happens; turn it off to save silently.\n\nThis is separate from a game's own battery save (.sav) — the in-game save system, written when you save inside the game itself, exactly like a real cartridge. Save states are manual snapshots you create anytime from the pause menu and can return to instantly, even mid-level; autosave is just one save state eDuo keeps up to date for you automatically.")
+                Text("When on, Nostalgo saves a snapshot automatically whenever you leave a game or the app goes to the background, and offers to resume from it next time. The save indicator briefly shows \"Auto-saved\" on screen whenever that happens; turn it off to save silently.\n\nThis is separate from a game's own battery save (.sav) — the in-game save system, written when you save inside the game itself, exactly like a real cartridge. Save states are manual snapshots you create anytime from the pause menu and can return to instantly, even mid-level; autosave is just one save state Nostalgo keeps up to date for you automatically.")
             }
 
             Section {

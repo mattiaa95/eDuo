@@ -37,7 +37,7 @@ struct AboutSettingsView: View {
                 Button {
                     requestReview()
                 } label: {
-                    Label("Rate eDuo", systemImage: "star.fill")
+                    Label("Rate Nostalgo", systemImage: "star.fill")
                 }
                 Link(destination: INDSConstants.supportURL) {
                     Label("Support", systemImage: "questionmark.circle")
@@ -79,7 +79,7 @@ struct AboutSettingsView: View {
             } header: {
                 Text("Open Source")
             } footer: {
-                Text("eDuo is open-source software licensed under the GNU General Public License v3 (GPLv3). It is powered by the melonDS emulation core, © Arisotura and the melonDS team, also GPLv3. eDuo is not affiliated with or endorsed by the melonDS team or by any console manufacturer.")
+                Text("Nostalgo is open-source software licensed under the GNU General Public License v3 (GPLv3). It is powered by the melonDS emulation core, © Arisotura and the melonDS team, also GPLv3. Nostalgo is not affiliated with or endorsed by the melonDS team or by any console manufacturer.")
             }
         }
         .navigationTitle("About")

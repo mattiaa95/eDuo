@@ -96,7 +96,7 @@ struct SplashScreenView: View {
                 Spacer().frame(height: 28)
 
                 // App name
-                Text("eDuo")
+                Text("Nostalgo")
                     .font(.system(size: 46, weight: .bold, design: .rounded))
                     .foregroundStyle(.white)
                     .offset(y: titleOffset)

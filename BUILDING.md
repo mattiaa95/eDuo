@@ -78,3 +78,18 @@ xcodebuild -workspace eNDS.xcworkspace -scheme eNDS \
 
 or just open `eNDS.xcworkspace` in Xcode and run the `eNDS` scheme. To run
 on a device, set your own development team in Signing & Capabilities.
+
+## Demo ROM (required for the offline demo button)
+
+"Try a Free Demo Game" imports JamClown (MIT, Lorenzo Langlois) from the app
+bundle, so it works without network. ROMs are never committed: the file is
+gitignored and the build fails (pre-build phase "Check bundled demo ROM") if it
+is missing.
+
+```sh
+mkdir -p Targets/INDS/Resources/Demo
+curl -L -o Targets/INDS/Resources/Demo/jamclown.nds \
+  https://github.com/lorenzolanglois/JamClown/releases/download/v1.0/jamclown.nds
+# license text (tracked): Targets/INDS/Resources/Demo/JamClown-LICENSE-MIT.txt
+tuist generate   # only needed when the file list changes
+```

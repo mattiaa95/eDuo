@@ -75,7 +75,7 @@ struct ScreensSettingsView: View {
                         DSScreenLayoutPreferences.swapEnabled = newValue
                     }
             } footer: {
-                Text("These are the defaults used the next time you open a game that has no layout of its own yet. You can always change the layout in-game from the pause menu or the HUD's layout button — eDuo remembers your choice per game.")
+                Text("These are the defaults used the next time you open a game that has no layout of its own yet. You can always change the layout in-game from the pause menu or the HUD's layout button — Nostalgo remembers your choice per game.")
             }
 
             Section {

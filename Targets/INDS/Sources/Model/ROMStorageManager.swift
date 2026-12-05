@@ -198,6 +198,31 @@ enum ROMStorageManager {
     /// existing one under `.always` (the user's explicit "Replace").
     @discardableResult
     static func importAny(from sourceURL: URL, replacePolicy: ROMReplacePolicy) throws -> ROMImportResult {
+        // Files on iCloud Drive (a fresh iPad keeps "Downloads" there) can be
+        // dataless placeholders: a plain read fails until the provider has
+        // materialised them. A coordinated read downloads the file first.
+        // The scope must be open around the coordination itself.
+        let scoped = sourceURL.startAccessingSecurityScopedResource()
+        defer { if scoped { sourceURL.stopAccessingSecurityScopedResource() } }
+        var result: Result<ROMImportResult, Error>?
+        var coordError: NSError?
+        NSFileCoordinator(filePresenter: nil).coordinate(readingItemAt: sourceURL, options: [.withoutChanges], error: &coordError) { readURL in
+            result = Result { try importAnyUncoordinated(from: readURL, replacePolicy: replacePolicy) }
+        }
+        if let outcome = result {
+            if case .failure(let error) = outcome {
+                debugLog("importAny(\(sourceURL.lastPathComponent)) failed: \((error as NSError).domain) \((error as NSError).code) \(error.localizedDescription)")
+            }
+            return try outcome.get()
+        }
+        // Coordination itself failed (provider could not deliver the file):
+        // report the real error, then still try a direct read.
+        if let coordError { debugLog("importAny(\(sourceURL.lastPathComponent)) coordination failed: \(coordError.domain) \(coordError.code) \(coordError.localizedDescription)") }
+        do { return try importAnyUncoordinated(from: sourceURL, replacePolicy: replacePolicy) }
+        catch { throw coordError ?? error }
+    }
+
+    private static func importAnyUncoordinated(from sourceURL: URL, replacePolicy: ROMReplacePolicy) throws -> ROMImportResult {
         switch sourceURL.pathExtension.lowercased() {
         case "nds":
             let url = try importROM(from: sourceURL, replacePolicy: replacePolicy)
@@ -502,6 +527,17 @@ enum ROMStorageManager {
         }
         guard hasRoom(forBytes: archiveSize) else { throw ROMStorageError.notEnoughSpace }
 
+        // Surface the real reason when the archive cannot even be read, instead
+        // of the misleading "no game files" message below.
+        let readScope = sourceURL.startAccessingSecurityScopedResource()
+        defer { if readScope { sourceURL.stopAccessingSecurityScopedResource() } }
+        do {
+            let handle = try FileHandle(forReadingFrom: sourceURL)
+            try handle.close()
+        } catch {
+            debugLog("Archive \(sourceURL.lastPathComponent) unreadable: \(error)")
+            throw error
+        }
         let extracted = extract(sourceURL, zipROMExtensions.union(zipSaveExtensions), tmpDir)
         guard !extracted.isEmpty else {
             throw ROMStorageError.zipContainsNoSupportedFiles

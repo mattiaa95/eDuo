@@ -13,6 +13,14 @@ let project = Project(
             infoPlist: .file(path: "Targets/INDS/SupportingFiles/Info.plist"),
             sources: ["Targets/INDS/Sources/**"],
             resources: ["Targets/INDS/Resources/**"],
+            scripts: [
+                // The offline demo ROM is gitignored (see BUILDING.md): fail the
+                // build rather than ship an app whose demo button needs the network.
+                .pre(
+                    script: "[ -s \"$SRCROOT/Targets/INDS/Resources/Demo/jamclown.nds\" ] || { echo \"error: Targets/INDS/Resources/Demo/jamclown.nds is missing - see BUILDING.md (Demo ROM)\"; exit 1; }",
+                    name: "Check bundled demo ROM"
+                )
+            ],
             dependencies: [
                 .sdk(name: "AVFoundation", type: .framework),
                 .sdk(name: "ReplayKit", type: .framework),

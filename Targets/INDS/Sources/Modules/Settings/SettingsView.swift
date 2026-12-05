@@ -136,7 +136,7 @@ struct SettingsView: View {
                                        title: "BIOS", subtitle: "Optional firmware files")
                     }
                 } footer: {
-                    Text("Optional — eDuo boots games without BIOS files; add them only if a specific game needs them.")
+                    Text("Optional — Nostalgo boots games without BIOS files; add them only if a specific game needs them.")
                 }
 
                 Section {
@@ -195,7 +195,7 @@ struct SettingsView: View {
                 Section {
                     HStack {
                         Spacer()
-                        Text("eDuo — \(appVersion)")
+                        Text("Nostalgo — \(appVersion)")
                             .font(.footnote)
                             .foregroundColor(.secondary)
                         Spacer()
@@ -249,7 +249,7 @@ struct SettingsView: View {
                         }
 
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("eDuo PRO")
+                            Text("Nostalgo PRO")
                                 .font(.headline.weight(.bold))
                                 .foregroundColor(.primary)
                             Text("Unlock all PRO features")
@@ -287,7 +287,7 @@ struct SettingsView: View {
                         }
 
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("eDuo PRO Active")
+                            Text("Nostalgo PRO Active")
                                 .font(.headline.weight(.bold))
                                 .foregroundColor(.primary)
                             Group {
