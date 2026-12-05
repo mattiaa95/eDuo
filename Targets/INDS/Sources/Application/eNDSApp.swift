@@ -7,7 +7,9 @@ struct eNDSApp: App {
 
     var body: some Scene {
         WindowGroup {
-            if INDSLaunchFlags.openMapping {
+            if INDSLaunchFlags.openLayoutEditor {
+                NavigationStack { INDSLayoutEditorView() }
+            } else if INDSLaunchFlags.openMapping {
                 NavigationStack { ButtonMappingView() }
             } else {
                 ContentView()

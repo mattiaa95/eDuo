@@ -67,11 +67,10 @@ final class NDSRomViewController: GCEventViewController {
     private var sessionPlayed: TimeInterval = 0
     private var sessionResumedAt: Date?
 
-    private var turboHeld: Set<INDSButton> = []
-    private var turboTimer: Timer?
-    private var turboPhaseOn = true
-    /// A controller's «Rapid fire on/off»: for this session only.
-    private var turboSuspended = false
+    /// Rapid fire (shared with the 3DS screen, see `INDSTurboEngine`).
+    private lazy var turbo = INDSTurboEngine { [weak self] button, pressed in
+        self?.core.setButton(button, pressed: pressed)
+    }
     /// Joins touch, controller and keyboard before `applyButton`.
     private var pressMerger = INDSPressMerger()
 
@@ -1117,7 +1116,9 @@ final class NDSRomViewController: GCEventViewController {
         // Pausing while a turbo button was held used to leave the key down
         // inside the emulator: touches are cancelled when the menu appears,
         // but the pulse stayed alive and the last phase could be left "on".
-        releaseTurboButtons()
+        turbo.releaseAll()
+        // Latched (Toggle) buttons are let go too: pausing must never leave one down.
+        controllerView.releaseAllActiveInputs()
         // presentFrame won't tick again to notice pauseEmulation/
         // stopEmulation already silenced the mic (both do, synchronously,
         // before every call site that stops the display link) — clear the
@@ -1271,9 +1272,9 @@ final class NDSRomViewController: GCEventViewController {
             setFastForwardHold(!isFastForwardHeld)
             if isFastForwardHeld { warnIfSpeedClamped() }
         case .turboToggle:
-            releaseTurboButtons()
-            turboSuspended.toggle()
-            hudView.showToast(turboSuspended
+            turbo.releaseAll()
+            turbo.suspended.toggle()
+            hudView.showToast(turbo.suspended
                 ? NSLocalizedString("Rapid fire off", comment: "")
                 : NSLocalizedString("Rapid fire on", comment: ""))
         case .rewind:
@@ -1592,71 +1593,7 @@ final class NDSRomViewController: GCEventViewController {
     /// handling for exactly that reason: a button marked as turbo auto-fires
     /// whichever way it is being driven.
     private func applyButton(_ button: INDSButton, pressed: Bool) {
-        guard !turboSuspended, INDSTurboPreferences.isTurbo(button) else {
-            core.setButton(button, pressed: pressed)
-            return
-        }
-        // Latch mode: a press starts firing, the next press stops it, and
-        // releases do nothing.
-        if INDSTurboPreferences.toggleMode {
-            guard pressed else { return }
-            if turboHeld.contains(button) {
-                turboHeld.remove(button)
-                core.setButton(button, pressed: false)
-                if turboHeld.isEmpty { stopTurboTimer() }
-                return
-            }
-        }
-        if pressed {
-            turboHeld.insert(button)
-            // The first press goes in immediately: waiting for the first
-            // pulse feels like the button did not respond. The WHOLE chord is
-            // re-pressed, not just the new button: if the phase was OFF, the
-            // ones already on turbo would sit released until the next tick.
-            turboPhaseOn = true
-            for held in turboHeld { core.setButton(held, pressed: true) }
-            startTurboTimer()
-        } else {
-            turboHeld.remove(button)
-            core.setButton(button, pressed: false)
-            if turboHeld.isEmpty { stopTurboTimer() }
-        }
-    }
-
-    /// `INDSTurboPreferences.rateHz` pulses per second (15 by default: each
-    /// phase lasts ~2 of the 60 frames at which the game reads the keypad).
-    /// 30/s is one frame on, one off — the most a game can see.
-    // Note: a Timer, not the display link — frame accuracy is not needed
-    // here and coupling it to the video loop complicates it for nothing.
-    private func startTurboTimer() {
-        guard turboTimer == nil else { return }
-        let phase = 1.0 / Double(2 * INDSTurboPreferences.rateHz)
-        // The first pulse is held `firstPulseHold` before the blinking starts
-        // (`INDSTurboPattern.isOn`): firing at once, a normal tap went
-        // ON-OFF-ON and the game counted two presses.
-        let timer = Timer(fire: Date().addingTimeInterval(INDSTurboPattern.firstPulseHold),
-                          interval: phase, repeats: true) { [weak self] _ in
-            guard let self else { return }
-            self.turboPhaseOn.toggle()
-            for button in self.turboHeld {
-                self.core.setButton(button, pressed: self.turboPhaseOn)
-            }
-        }
-        RunLoop.main.add(timer, forMode: .common)
-        turboTimer = timer
-    }
-
-    private func stopTurboTimer() {
-        turboTimer?.invalidate()
-        turboTimer = nil
-    }
-
-    /// Releases everything that was on turbo. Without this, pausing with a
-    /// button held leaves the key down inside the emulator forever.
-    private func releaseTurboButtons() {
-        stopTurboTimer()
-        for button in turboHeld { core.setButton(button, pressed: false) }
-        turboHeld.removeAll()
+        turbo.apply(button, pressed: pressed)
     }
 
     /// Saves the top screen's frame next to the slot's `.mln`. Four identical

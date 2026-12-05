@@ -25,6 +25,24 @@ enum INDSLaunchFlags {
     static let openMapping = false
     #endif
 
+    /// `-eNDSOpenLayoutEditor`: starts on the layout editor (captures only). Optional
+    /// `-eNDSEditorToggle a,b` turns Toggle on for those buttons, `-eNDSEditorSelect a` selects one.
+    #if DEBUG
+    static let openLayoutEditor = ProcessInfo.processInfo.arguments.contains("-eNDSOpenLayoutEditor")
+    static func argument(after flag: String) -> String? {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: flag), i + 1 < args.count else { return nil }
+        return args[i + 1]
+    }
+    /// `-eNDSNo3DSCore`: the 3DS screen draws its controls but never boots the core (the
+    /// Azahar core cannot run in the simulator's Metal), so layout captures work there.
+    static let no3DSCore = ProcessInfo.processInfo.arguments.contains("-eNDSNo3DSCore")
+    #else
+    static let openLayoutEditor = false
+    static let no3DSCore = false
+    static func argument(after flag: String) -> String? { nil }
+    #endif
+
     /// `-eNDSAutoOpen <text>`: opens the first library game whose name contains
     /// `text` as soon as the library shows. Only for the layout checks
     /// (`scripts/duo_layout_check.sh`), which cannot tap the inner display.

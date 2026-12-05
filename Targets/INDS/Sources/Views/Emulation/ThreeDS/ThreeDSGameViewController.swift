@@ -23,6 +23,15 @@ final class ThreeDSGameViewController: GCEventViewController {
     private let topView = MetalLayerView()
     private let bottomView = MetalLayerView()
     private let controllerView = NDSControllerView()
+    /// Layout / Menu / Speed pills in landscape, placed from the same controller layout the
+    /// editor edits (what the editor shows is what is drawn). Portrait keeps the two corner
+    /// icons below: there the Circle Pad owns the column the pills would sit in.
+    private let hudView = NDSHUDView()
+    /// Rapid fire, shared with the DS screen (`INDSTurboEngine`).
+    private let turbo = INDSTurboEngine { button, pressed in
+        let code = ThreeDSGameViewController.code(for: button)
+        if code >= 0 { E3DSSetButton(code, pressed) }
+    }
     private let gamepadManager = INDSGamepadManager()
     private let menuButton = UIButton(type: .system)
     /// Same Speed latch as the DS HUD: each tap steps through `INDSSpeedPreferences.fastForwardSpeeds`
@@ -85,6 +94,13 @@ final class ThreeDSGameViewController: GCEventViewController {
         controllerView.delegate = self
         controllerView.showsCirclePad = true
         view.addSubview(controllerView)
+        hudView.setLayoutIcon(.stacked)
+        hudView.showsCirclePad = true
+        hudView.onPauseTapped = { [weak self] in self?.showMenu() }
+        hudView.onCycleLayoutTapped = { [weak self] in self?.showScreenOptionsFromHUD() }
+        hudView.onFastForwardTapped = { [weak self] in self?.cycleSpeed() }
+        view.addSubview(hudView)
+        hudView.revealChrome()
         gamepadManager.delegate = self
         // The left stick is the Circle Pad (pollStick); don't also press the D-pad.
         gamepadManager.stickDrivesDPad = { INDSControllerOverlayPreferences.stickAlsoMovesDPad3DS }
@@ -119,6 +135,11 @@ final class ThreeDSGameViewController: GCEventViewController {
         speedButton.addAction(UIAction { [weak self] _ in self?.cycleSpeed() }, for: .touchUpInside)
         view.addSubview(speedButton)
 
+        // Way back to the menu when the Menu pill is hidden in the layout editor (as on the DS).
+        let menuHold = UILongPressGestureRecognizer(target: self, action: #selector(topHeld(_:)))
+        menuHold.minimumPressDuration = 0.8
+        topView.addGestureRecognizer(menuHold)
+
         let touch = UILongPressGestureRecognizer(target: self, action: #selector(bottomTouched(_:)))
         touch.minimumPressDuration = 0
         bottomView.addGestureRecognizer(touch)
@@ -131,7 +152,15 @@ final class ThreeDSGameViewController: GCEventViewController {
         topView.frame = top
         bottomView.frame = bottom
         controllerView.frame = view.bounds
-        controllerView.screenLayoutMode = bounds.width > bounds.height ? .sideBySide : .stacked
+        let landscape = bounds.width > bounds.height
+        controllerView.screenLayoutMode = landscape ? .sideBySide : .stacked
+        hudView.frame = view.bounds
+        hudView.setLayoutIcon(landscape ? .sideBySide : .stacked)
+        // The pills are landscape-only (see `hudView`); portrait uses the corner icons.
+        hudView.chromeInSystemBar = !landscape
+        let cornerIcons = !landscape && !(controllerView.isHidden && INDSControllerOverlayPreferences.hidesHUDWithGamepad)
+        menuButton.isHidden = !cornerIcons
+        speedButton.isHidden = !cornerIcons
         menuButton.frame = CGRect(x: bounds.maxX - 44, y: bounds.minY + 4, width: 40, height: 40)
         speedButton.frame = CGRect(x: bounds.maxX - 44 - 64, y: bounds.minY + 4, width: 60, height: 40)
         pushLayers()
@@ -173,7 +202,7 @@ final class ThreeDSGameViewController: GCEventViewController {
     }
 
     private func startIfNeeded() {
-        guard emulationThread == nil, !runEnded, topView.bounds.width > 0 else { return }
+        guard emulationThread == nil, !runEnded, topView.bounds.width > 0, !INDSLaunchFlags.no3DSCore else { return }
         try? AVAudioSession.sharedInstance().setCategory(.playback, options: [.mixWithOthers])
         try? AVAudioSession.sharedInstance().setActive(true)
         let path = rom.fileURL.path
@@ -239,6 +268,19 @@ final class ThreeDSGameViewController: GCEventViewController {
         E3DSSetStick(Int32(E3DSStickCircle.rawValue), Float(p.x), Float(p.y))
     }
 
+    @objc private func topHeld(_ gesture: UILongPressGestureRecognizer) {
+        if gesture.state == .began { showMenu() }
+    }
+
+    /// The Layout pill: the screen arrangement options (orientation, landscape stacked or side
+    /// by side, resolution) instead of the DS's cycle-through, since 3DS has more than one knob.
+    private func showScreenOptionsFromHUD() {
+        E3DSSetPaused(true)
+        turbo.releaseAll()
+        controllerView.releaseAllActiveInputs()
+        showScreenOptions()
+    }
+
     @objc private func bottomTouched(_ gesture: UILongPressGestureRecognizer) {
         let scale = bottomView.metalLayer.contentsScale
         let p = gesture.location(in: bottomView)
@@ -289,6 +331,8 @@ final class ThreeDSGameViewController: GCEventViewController {
     /// in progress keeps the core running until it ends, hence the generous wait; a normal
     /// park takes a frame or two.
     @objc private func appWillResignActive() {
+        turbo.releaseAll()
+        controllerView.releaseAllActiveInputs()
         guard E3DSIsRunning() else { return }
         if !pausedByLifecycle, presentedViewController == nil {
             pausedByLifecycle = true
@@ -310,6 +354,9 @@ final class ThreeDSGameViewController: GCEventViewController {
 
     private func showMenu() {
         E3DSSetPaused(true)
+        // Pausing never leaves a button down: rapid fire stops, Toggle latches let go.
+        turbo.releaseAll()
+        controllerView.releaseAllActiveInputs()
         let sheet = UIAlertController(title: rom.displayName, message: nil, preferredStyle: .actionSheet)
         sheet.addAction(UIAlertAction(title: NSLocalizedString("Resume", comment: ""), style: .cancel) { _ in
             E3DSSetPaused(false)
@@ -393,6 +440,7 @@ final class ThreeDSGameViewController: GCEventViewController {
         let speed = heldSpeed ?? latchedSpeed
         E3DSSetSpeed(speed ?? 1)
         speedButton.setTitle(speed.map { " " + INDSSpeedPreferences.label($0) }, for: .normal)
+        hudView.setFastForwardSpeed(speed)
         speedButton.tintColor = speed == nil ? .white.withAlphaComponent(0.7) : .systemYellow
         speedButton.accessibilityValue = speed.map(INDSSpeedPreferences.label)
     }
@@ -681,9 +729,9 @@ final class ThreeDSGameViewController: GCEventViewController {
         }
     }
 
+    /// Every source ends here; rapid fire may pulse it before it reaches the core.
     private func apply(_ button: INDSButton, pressed: Bool) {
-        let code = Self.code(for: button)
-        if code >= 0 { E3DSSetButton(code, pressed) }
+        turbo.apply(button, pressed: pressed)
     }
 }
 
@@ -750,7 +798,12 @@ extension ThreeDSGameViewController {
         if hide { controllerView.releaseAllActiveInputs() }
         controllerView.isHidden = hide
         // "Also Hide the HUD": the controller's Menu button still opens the pause menu.
-        menuButton.isHidden = hide && INDSControllerOverlayPreferences.hidesHUDWithGamepad
+        let hideHUD = hide && INDSControllerOverlayPreferences.hidesHUDWithGamepad
+        hudView.setChromeHidden(hideHUD)
+        hudView.setGamepadConnected(gamepadManager.isConnected, controlsHidden: hide)
+        menuButton.isHidden = hideHUD
+        speedButton.isHidden = hideHUD
+        view.setNeedsLayout()
     }
 
     @objc fileprivate func gamepadOverlayPreferenceChanged() {

@@ -55,6 +55,16 @@ public enum INDSControllerButtonID: String, Codable, CaseIterable, Hashable {
     /// move, resize and hide it like everything else.
     case circlePad
 
+    /// Buttons that can be latched with a tap: the face buttons and shoulders. Not the
+    /// d-pad / Circle Pad (analog or multi-direction) and not START/SELECT (a latched
+    /// START would pause-flicker the game).
+    public var supportsToggle: Bool {
+        switch self {
+        case .a, .b, .x, .y, .l, .r: return true
+        default: return false
+        }
+    }
+
     /// Menu, Layout and Fast Forward are HUD chrome, not engine inputs: they
     /// live in this model so the layout editor can move and hide them like
     /// everything else, but they are drawn and hit-tested by `NDSHUDView`
@@ -173,18 +183,25 @@ public struct INDSButtonLayoutEntry: Codable, Equatable {
     /// Optional per-button visual style. `nil` uses the default vector look.
     public var style: INDSButtonStyle?
 
+    /// «Toggle (tap to hold)»: one tap latches the button down, the next tap lets it go.
+    /// Only meaningful for `INDSControllerButtonID.supportsToggle` buttons; older saved
+    /// layouts decode as false.
+    public var isToggle: Bool
+
     public init(id: INDSControllerButtonID, normalizedX: CGFloat, normalizedY: CGFloat,
-                scale: CGFloat = 1.0, isVisible: Bool = true, style: INDSButtonStyle? = nil) {
+                scale: CGFloat = 1.0, isVisible: Bool = true, style: INDSButtonStyle? = nil,
+                isToggle: Bool = false) {
         self.id = id
         self.normalizedX = normalizedX
         self.normalizedY = normalizedY
         self.scale = max(0.5, min(2.0, scale))
         self.isVisible = isVisible
         self.style = style
+        self.isToggle = isToggle
     }
 
     private enum CodingKeys: String, CodingKey {
-        case id, normalizedX, normalizedY, scale, isVisible, style
+        case id, normalizedX, normalizedY, scale, isVisible, style, isToggle
     }
 
     /// Backward-compatible decoding: clamps every numeric field so a
@@ -201,6 +218,7 @@ public struct INDSButtonLayoutEntry: Codable, Equatable {
         self.scale = max(0.5, min(2.0, rawScale))
         self.isVisible = (try? c.decode(Bool.self, forKey: .isVisible)) ?? true
         self.style = try? c.decode(INDSButtonStyle.self, forKey: .style)
+        self.isToggle = (try? c.decode(Bool.self, forKey: .isToggle)) ?? false
     }
 
     /// Pixel frame given the container size and the (already-scaled) base size.
@@ -680,3 +698,30 @@ public extension INDSCustomControllerLayout {
 /// Local alias so the default-layout factory reads naturally without
 /// repeating the `INDS` prefix on every line.
 private typealias ControllerLayout = INDSControllerLayout
+
+// MARK: - Toggle (tap to hold)
+
+/// The bookkeeping behind «Toggle (tap to hold)» buttons, free of UIKit so it can be tested:
+/// feed it what the fingers hold now and which buttons are in toggle mode, and it returns
+/// what the game should see as pressed. A toggle button flips on every fresh touch and
+/// ignores the release; every other button just follows the fingers.
+struct INDSToggleLatch {
+    private(set) var latched: Set<INDSButton> = []
+    private var touching: Set<INDSButton> = []
+
+    mutating func update(touching now: Set<INDSButton>, toggles: Set<INDSButton>) -> Set<INDSButton> {
+        for button in now.subtracting(touching) where toggles.contains(button) {
+            if latched.contains(button) { latched.remove(button) } else { latched.insert(button) }
+        }
+        touching = now
+        // A button taken out of toggle mode (layout edit) must not stay latched.
+        latched.formIntersection(toggles)
+        return now.subtracting(toggles).union(latched)
+    }
+
+    /// Pause, hide, rebuild, quit: nothing stays down.
+    mutating func reset() {
+        latched.removeAll()
+        touching.removeAll()
+    }
+}

@@ -29,6 +29,11 @@ final class NDSHUDView: UIView {
         didSet { if chromeInSystemBar != oldValue { setNeedsLayout() } }
     }
 
+    /// 3DS games draw the Circle Pad, so its frame is room the pills must not grow into.
+    var showsCirclePad = false {
+        didSet { if showsCirclePad != oldValue { setNeedsLayout() } }
+    }
+
     var onPauseTapped: (() -> Void)?
     var onCycleLayoutTapped: (() -> Void)?
     var onErrorBackTapped: (() -> Void)?
@@ -329,7 +334,7 @@ final class NDSHUDView: UIView {
         // caption is whatever these leave free, see `fitPill`.
         let globalScale = CGFloat(max(0.5, min(2.0, UserDefaults.standard.object(forKey: "eNDSControllerScale") as? Double ?? 1.0)))
         let occupied: [(id: INDSControllerButtonID, frame: CGRect)] = layout.buttons
-            .filter { $0.isVisible && $0.id != .circlePad }   // 3DS-only, never drawn here
+            .filter { $0.isVisible && ($0.id != .circlePad || showsCirclePad) }   // 3DS-only: drawn only in 3DS games
             .map { other in
                 var frame = other.clampedFrame(in: content.size)
                 if !other.id.isHUDChrome {

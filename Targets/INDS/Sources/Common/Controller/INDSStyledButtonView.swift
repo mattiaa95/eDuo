@@ -73,6 +73,26 @@ final class INDSStyledButtonView: UIView {
         addSubview(label)
     }
 
+    /// «Toggle» buttons that are latched down: a bright ring (the controller view also lifts its opacity).
+    private(set) var isLatched = false
+    private var restingBorder: (color: CGColor?, width: CGFloat)?
+
+    func setLatched(_ on: Bool) {
+        guard on != isLatched else { return }
+        isLatched = on
+        if on {
+            restingBorder = (layer.borderColor, layer.borderWidth)
+            layer.borderColor = UIColor.systemYellow.cgColor
+            layer.borderWidth = max(3, layer.borderWidth + 1.5)
+        } else {
+            if let resting = restingBorder {
+                layer.borderColor = resting.color
+                layer.borderWidth = resting.width
+            }
+            restingBorder = nil
+        }
+    }
+
     /// Called by `NDSControllerView.updateButtonFrames` whenever the frame
     /// changes so size-dependent properties (font size, corner radius) stay
     /// in sync without rebuilding the whole layout.

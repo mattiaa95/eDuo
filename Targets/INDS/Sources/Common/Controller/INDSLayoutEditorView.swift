@@ -36,8 +36,12 @@ struct INDSLayoutEditorView: View {
     @State private var layout = INDSControllerLayoutManager.shared.activeLayout
     @State private var initialLayout = INDSControllerLayoutManager.shared.activeLayout
     @State private var referenceSizes = INDSControllerLayout.referenceContainerSizes()
-    @State private var isPortrait = true
-    @State private var selectedButton: INDSControllerButtonID?
+    @State private var isPortrait = INDSLaunchFlags.argument(after: "-eNDSEditorOrientation") != "landscape"
+    @State private var selectedButton: INDSControllerButtonID? =
+        INDSLaunchFlags.argument(after: "-eNDSEditorSelect").flatMap(INDSControllerButtonID.init(rawValue:))
+    /// The Circle Pad is 3DS-only: with no 3DS game in the library it is neither drawn nor listed
+    /// (a DS-only player was editing a control no game draws).
+    @State private var showsCirclePad = ((try? ROMStorageManager.listROMs()) ?? []).contains(where: \.isThreeDS)
     @State private var showResetAlert = false
     @State private var showStyleSheet = false
     /// Set by "Reset to Defaults" so `save()` can tell a reset apart from a
@@ -46,6 +50,15 @@ struct INDSLayoutEditorView: View {
 
     private var currentLayout: Binding<INDSControllerLayout> {
         isPortrait ? $layout.portrait : $layout.landscape
+    }
+
+    private func applyDebugToggles() {
+        guard let list = INDSLaunchFlags.argument(after: "-eNDSEditorToggle") else { return }
+        for raw in list.split(separator: ",") {
+            guard let id = INDSControllerButtonID(rawValue: String(raw)) else { continue }
+            layout.portrait.updateEntry(for: id) { $0.isToggle = true }
+            layout.landscape.updateEntry(for: id) { $0.isToggle = true }
+        }
     }
 
     var body: some View {
@@ -61,7 +74,7 @@ struct INDSLayoutEditorView: View {
 
                     ForEach(currentLayout.wrappedValue.buttons.indices, id: \.self) { index in
                         let entry = currentLayout.wrappedValue.buttons[index]
-                        if entry.isVisible {
+                        if entry.isVisible, entry.id != .circlePad || showsCirclePad {
                             buttonView(for: entry, index: index, in: size)
                         }
                     }
@@ -81,6 +94,7 @@ struct INDSLayoutEditorView: View {
                 }
             }
         }
+        .onAppear { applyDebugToggles() }
         .navigationTitle("Customize Layout")
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(true)
@@ -104,11 +118,13 @@ struct INDSLayoutEditorView: View {
                     Section("Buttons") {
                         ForEach(currentLayout.wrappedValue.buttons.indices, id: \.self) { idx in
                             let entry = currentLayout.wrappedValue.buttons[idx]
+                            if entry.id != .circlePad || showsCirclePad {
                             Button {
                                 toggleVisibility(of: entry.id)
                             } label: {
                                 Label(entry.id.defaultStyleLabel,
                                       systemImage: entry.isVisible ? "checkmark.circle.fill" : "circle")
+                            }
                             }
                         }
                     }
@@ -280,6 +296,14 @@ struct INDSLayoutEditorView: View {
                     .padding(3)
             }
         }
+        .overlay(alignment: .topTrailing) {
+            if entry.isToggle && entry.id.supportsToggle {
+                Image(systemName: "pin.fill")
+                    .font(.system(size: 9))
+                    .foregroundColor(.yellow)
+                    .padding(2)
+            }
+        }
         .frame(width: frame.width, height: frame.height)
         .contentShape(Rectangle())
         .position(x: frame.midX, y: frame.midY)
@@ -340,6 +364,27 @@ struct INDSLayoutEditorView: View {
                     Image(systemName: "eye.slash").foregroundColor(.red)
                 }
                 .accessibilityLabel(Text("Hide button"))
+
+                if buttonID.supportsToggle {
+                    let on = currentLayout.wrappedValue.entry(for: buttonID)?.isToggle ?? false
+                    Button {
+                        // Per button, not per orientation: both layouts follow.
+                        for keyPath in [\INDSCustomControllerLayout.portrait, \INDSCustomControllerLayout.landscape] {
+                            layout[keyPath: keyPath].updateEntry(for: buttonID) { $0.isToggle = !on }
+                        }
+                        INDSHaptics.light()
+                    } label: {
+                        VStack(spacing: 1) {
+                            Image(systemName: on ? "pin.fill" : "pin")
+                            Text("Toggle")
+                                .font(.system(size: 9, weight: .semibold))
+                        }
+                        .foregroundColor(on ? .yellow : .accentColor)
+                    }
+                    .accessibilityLabel(Text("Toggle (tap to hold)"))
+                    .accessibilityValue(Text(on ? "On" : "Off"))
+                    .accessibilityIdentifier("layout-editor-toggle")
+                }
 
                 if buttonID == .dpad {
                     Button {

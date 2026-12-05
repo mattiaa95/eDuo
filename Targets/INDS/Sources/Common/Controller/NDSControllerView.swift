@@ -82,6 +82,14 @@ final class NDSControllerView: UIView {
     /// of every live touch's set. Diffed in `syncHeldButtons`, so a button
     /// held by two fingers stays down until the last one lifts.
     private var heldTouchButtons: Set<INDSButton> = []
+    /// «Toggle (tap to hold)» buttons that are latched down (see `INDSToggleLatch`).
+    private var toggleLatch = INDSToggleLatch()
+    /// Buttons currently in toggle mode, from the layout being shown.
+    private var toggleButtons: Set<INDSButton> {
+        Set(currentLayout.buttons.compactMap { entry in
+            entry.isVisible && entry.isToggle && entry.id.supportsToggle ? entry.id.indsButton : nil
+        })
+    }
     private var currentJoystickDirections: Set<INDSButton> = []
 
     /// Last layout actually laid out, kept so touch handling reads exactly the
@@ -419,6 +427,7 @@ final class NDSControllerView: UIView {
                 view.alpha = skinOpacity
             }
         }
+        updateLatchedLook()
     }
 
     // MARK: - Input Cleanup
@@ -435,6 +444,7 @@ final class NDSControllerView: UIView {
 
         touchButtons.removeAll()
         touchControls.removeAll()
+        toggleLatch.reset()
         syncHeldButtons()
 
         joystickView?.cancelTracking()
@@ -514,17 +524,29 @@ final class NDSControllerView: UIView {
     /// button is released only when no finger holds it any more — a per-touch
     /// diff released it as soon as either of two fingers on it lifted.
     private func syncHeldButtons() {
-        var held: Set<INDSButton> = []
-        for buttons in touchButtons.values { held.formUnion(buttons) }
+        var touching: Set<INDSButton> = []
+        for buttons in touchButtons.values { touching.formUnion(buttons) }
+        // Toggle buttons are latched, not followed: what the game sees is not what the fingers hold.
+        let toggles = toggleButtons
+        let held = toggleLatch.update(touching: touching, toggles: toggles)
 
         let released = heldTouchButtons.subtracting(held)
         let pressed = held.subtracting(heldTouchButtons)
         heldTouchButtons = held
 
         for button in released { delegate?.controllerView(self, setButton: button, pressed: false) }
-        if !pressed.isEmpty {
-            INDSHaptics.light()
-            for button in pressed { delegate?.controllerView(self, setButton: button, pressed: true) }
+        if !pressed.isEmpty || !released.isDisjoint(with: toggles) { INDSHaptics.light() }
+        for button in pressed { delegate?.controllerView(self, setButton: button, pressed: true) }
+        updateLatchedLook()
+    }
+
+    /// A latched button looks pushed in: brighter, with a bright ring.
+    private func updateLatchedLook() {
+        for (id, view) in buttonViews {
+            guard let styled = view as? INDSStyledButtonView else { continue }
+            let on = id.indsButton.map { toggleLatch.latched.contains($0) } ?? false
+            styled.setLatched(on)
+            styled.alpha = on ? min(1, skinOpacity + 0.35) : skinOpacity
         }
     }
 
